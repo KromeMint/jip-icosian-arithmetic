@@ -26,3 +26,9 @@ Every equation must carry its exact definitions, assumptions, derivation, releva
 
 ## Incomplete work
 The complete unabridged document sources, all historical proof ladders and corrections, every string-mathematics branch, and a full proof-by-proof synthesis are not yet complete. The corpus currently contains selected historical transcriptions and the original seven String Mathematics course source files; the archive inventory is broader than the imported contents. No claim of global verification is made.
+
+## Book I: Native Mathematics, working first edition
+
+The first full-length integrated treatment of the native value/process mathematics is now in [Book I Part A — Golden Arithmetic and String Processes](seven-books/books/01-mathematics/chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md). It derives golden integer lanes, exact φ and φ-inverse transforms, norms and field boundaries, dyadic scales and exponent worlds, Prime/String/Base/Direct/Comparative/Split operations, root and reconstruction theorems, tuned golden operators, Fibonacci factorization, and noncommutative ordered-product differences. Full self-contained copies also appear in Book II and Bridge I where the mathematics is substantively shared. The independent exact regression witness is [verification/book1_golden_string_exact.py](verification/book1_golden_string_exact.py).
+
+This is an incremental working edition; historical full-module recovery remains open, and no derived physics claim is presumed from the arithmetic alone.
