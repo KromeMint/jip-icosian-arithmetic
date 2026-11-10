@@ -270,6 +270,18 @@ def golden_edge_continuation_audit(V):
         w = tuple(sub(mul(phi, x), y) for x, y in zip(s, u))
         return s, w
     assert {step(x) for x in H} == H
+    # Native conserved pair form without renormalizing the edge states.
+    def J(pair):
+        u,s=pair
+        return sub(add(dot_numer4(u,u), dot_numer4(s,s)),
+                   mul(phi, dot_numer4(u,s)))
+    assert all(J(pair)==J(step(pair)) for pair in H)
+    # Ancestor+self+child = phi^2*self at all 1440 directed histories.
+    phi_squared = mul(phi, phi)
+    for u,s in H:
+        child=step((u,s))[1]
+        assert all(add(add(u[i],s[i]),child[i])==mul(phi_squared,s[i])
+                   for i in range(4))
     seen = set()
     cycle_sizes = Counter()
     for pair in H:
@@ -291,7 +303,17 @@ def golden_edge_continuation_audit(V):
         assert cur == pair
         cycle_sizes[n] += 1
     assert len(seen) == 1440 and cycle_sizes == Counter({10:144})
+    # Reversal swaps cycles and conjugates the continuation to its inverse.
+    for pair in H:
+        u,s=pair
+        reverse=(s,u)
+        assert step(reverse) == (u,tuple(sub(mul(phi,x),y) for x,y in zip(u,s)))
+        cur=pair
+        for _ in range(10):
+            assert cur != reverse
+            cur=step(cur)
     print("PASS golden continuation 1440 edges, 144 decagons, T^5=-I and T^10=I")
+    print("PASS pair form and 3-value identity; reversal pairs 144 cycles into 72")
 
 def algebra_audit():
     # Chebyshev: x^2=2/3, T5(x)/x=16x^4-20x^2+5
