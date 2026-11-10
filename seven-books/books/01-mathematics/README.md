@@ -51,3 +51,7 @@ The h30 equatorial band and its four native clocks are not **defined** by `C(q)=
 ## The rational 24-core and native golden shadow theorem
 
 - [Full native 216-core Galois/mirror and temporal trit mathematics](chapters/NATIVE_24_CORE_SHADOW_TRIT_THEOREM.md): independent complete derivation of the nine 24-seat cosets, inverse-side C6 intersections, the Q8 three-by-eight gate grammar, 96 paired 24-cell triangle faces, exact golden local reflection, second-order rank-22 gate comparison, two noncommuting involutions generating S3, four local order-three drivers, and the zero ancestor/self/child String terminator. Preserves proven boundaries and negative controls. The mathematical text is **reproduced in full here**, not replaced with links to another book. Provenance: \`corpus/provenance/NATIVE_216_SHADOW_TRIT_PROOF_MANIFEST_2026-11-10.md\`.
+
+## Native Galois-shadow phase II — exact subgroup selection and comparative Strings
+
+- [Complete proof of H12/H24 four-spoke selection, h5/h6 preservation, 32 nine-gate histories, and fourth-order gate String](chapters/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2.md) — standalone full mathematics including the five-class multiplication table, exact rank-18 witness, six/fourteen kernel dimensions, negative controls, and explicit distinction between the derived G=Jσ and the author's actual h30 four-clock architecture. Full executed sources and stdout are archived in `native_shadow_holonomy_phase2_2026-11-10.zip` within the current research conversation.
