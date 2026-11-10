@@ -23,3 +23,10 @@ If a mathematical result or derivation belongs to both connected books, it appea
 
 ## Current state
 A mathematical work package, not a completed connection. The full historical derivation census is ongoing. Preserve earlier valid intermediate mathematics even where later physical interpretation changed.
+
+## Native foundational chapters — 2026-11-10
+
+- [Golden directed-edge continuation: complete proof](chapters/NATIVE_GOLDEN_CONTINUATION.md) — exact 144 ten-cycles, preserved pair form, ancestor/self/child identity and 72 reversal-paired cycles.
+- [Native golden error signatures: complete proof](chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md) — signed-binomial damage wedge, golden three-value residual and exact error-support calculation.
+
+These chapters are deliberately **reproduced in full in every relevant book and Bridge I**. The complete text, not a cross-book link, carries the mathematical proof. No physical identification or hardware model is assumed by their inclusion.
