@@ -190,6 +190,40 @@ def transport_triangle_audit(V):
 
 
 
+
+def order_and_character_audit(V):
+    """Exact order census and conjugation character on the 12 neighbor class."""
+    ident = (ONE2, Z, Z, Z)
+    neighbor_class = [v for v in V if v[0] == PHI2]
+    assert len(neighbor_class) == 12
+    order_counts = Counter()
+    chars_by_order = {}
+    for g in V:
+        p = ident
+        order = None
+        for n in range(1, 121):
+            p = quat_mul(p, g)
+            if p == ident:
+                order = n
+                break
+        assert order is not None
+        order_counts[order] += 1
+        fixed = sum(quat_mul(quat_mul(g, v), conj(g)) == v
+                    for v in neighbor_class)
+        chars_by_order.setdefault(order, Counter())[fixed] += 1
+    assert order_counts == Counter({1:1,2:1,3:20,4:30,5:24,6:20,10:24})
+    assert all(len(v) == 1 for v in chars_by_order.values())
+    assert {k:next(iter(v)) for k,v in chars_by_order.items()} == {
+        1:12, 2:12, 3:0, 4:0, 5:2, 6:0, 10:2
+    }
+    print("PASS element-order census and exact 12-neighbor conjugation character")
+    # For each vertex v, v alone is adjacent to all twelve of its neighbors.
+    neighbors = [set(j for j,w in enumerate(V)
+                     if dot_numer4(v,w) == (0,2)) for v in V]
+    assert all([j for j in range(120) if neighbors[i] <= neighbors[j]] == [i]
+               for i in range(120))
+    print("PASS unique twelve-neighbor common-incidence center for all vertices")
+
 def edge_link_transport_audit(V):
     """Exhaustive five-cycle census around all 720 undirected edges."""
     neighbors = [set(j for j, w in enumerate(V)
@@ -264,6 +298,7 @@ def algebra_audit():
 
 if __name__ == "__main__":
     V = geometry_audit()
+    order_and_character_audit(V)
     arbiter_tilt_audit(V)
     transport_triangle_audit(V)
     edge_link_transport_audit(V)
