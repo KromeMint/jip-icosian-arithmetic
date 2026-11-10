@@ -188,6 +188,7 @@ Two executable standard-library programs accompany this chapter:
 
 - `test_native_fib_coordinates.py`: 7,220 checks of arbitrary signed Fibonacci-seed recurrence, 6,480 seed-normalization checks, 83,521 exact golden product/norm/inverse-shift checks, 14,641 independent matrix-product checks, 1,507 distinct primitive positive tree addresses, an exact Horner evaluation and explicit counterexamples to the incorrectly assumed identifications.
 - `test_product_lineages.py`: independently constructs \(P_k\) by multiplying golden-pair root factors for k=1,…,6 and verifies the resulting **integer coefficient recurrences** on 45 varied k-tuple seed sets each, for 4,185 checked placements; independently checks the two-factor theorem on 6,561 ordinary-integer seed quadruples and verifies the named user's two-seed golden-valued example.
+- `test_quaternion_product_lineages.py`: independently generates genuinely noncommuting integer-quaternion Fibonacci Strings and evaluates pointwise **ordered** products of k=2,3,4 factors. The exact respective recurrence operators passed 900, 800, and 700 separate placements (2,400 total); an explicit `ij≠ji` control verifies that these are not disguised commutative scalars.
 
 The integer-root coefficient lists from low to high degree are:
 
