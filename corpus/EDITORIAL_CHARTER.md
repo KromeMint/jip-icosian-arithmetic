@@ -23,3 +23,17 @@ String mathematics → arithmetic and field extensions → quaternion and icosia
 
 ## Current status
 Partial reconstruction. Imported text mirrors are not byte-identical substitutes for the originating DOCX files. The source archives and proof reconciliation remain incomplete.
+
+## Native mathematical and physical development rule (2026-11-10)
+
+The active IAM corpus is developed *from its own stated mathematical objects and constructions*: recursively generated strings, complete comparative lineages, the golden ring, quaternion products, the finite icosian carrier and structures derived from them.
+
+- **Do not use mass–energy equivalence** as a premise, translation rule, shortcut or supporting derivation.
+- **Do not normalize, fit, or rescale** a computed quantity to force a desired measured value or structural identity. The explicit *unit* quaternion definition of the 600-cell is a native geometric definition, not a post-hoc adjustment of an observed result.
+- **Do not import a physical equation or Standard Model representation** and retrospectively call it a native derivation. An external calculation may be examined in a separate comparison or historical branch only when distinctly marked as an external input, not inserted into the native books or bridges as a premise.
+- **Do not suppress ordinary algebraic tools** (e.g. exact polynomial factorization, induction, finite-group character arithmetic, exact enumeration) merely because mathematics was developed elsewhere. Here 'native' refers to the derivation's *hypotheses and objects*, not a ban on valid mathematical reasoning.
+- **Do not assign physics terminology policing or inherited reviewer grades** to the new mathematical narrative. Every native term gets an explicit definition, its complete derivation and an independently checkable mathematical consequence.
+- **Do pursue new discoveries**: new exact invariants, reversible operations, compositions and contradictions are independently derived, tested and marked as new synthesis rather than misattributed to historical source text.
+- **Self-contained overlapping books**: the whole proof is reproduced in every materially relevant book and bridge; tracking IDs synchronize substantive corrections but are not required by readers.
+
+The audit gate for each claim is explicit: original hypotheses, exact domain, definitions, full derivation, reproducible checks and counterexamples. A bridge is complete only if the connecting mathematical map is demonstrated.
