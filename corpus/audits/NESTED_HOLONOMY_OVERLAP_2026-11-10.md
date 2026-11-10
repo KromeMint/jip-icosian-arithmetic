@@ -79,3 +79,13 @@ Against the 240 original h30 supports: shadow h5 overlaps have counts `0:25920,1
 ## Reproducibility and boundaries
 
 The source and logs were independently executed in the research environment as `native_icosian_exact.py` plus `test_nested_loops.py`. All coefficients are exact. This census completely covers the specified native 5-/6-cyclic coset supports and the 480 two-sided 30-cycle clock maps; it does **not** enumerate every graph-theoretic closed walk or prove a physical force/field/clock. The existing 600-cell coordinate construction, including its original halves, is a geometric definition rather than a fitted normalization.
+
+## Verified graph-adjacency boundary
+
+The native 600-cell graph edge criterion is `⟨u,v⟩=φ/2`, which in the doubled-coordinate integer-pair implementation corresponds to dot numerator `(0,2)` (the raw dot numerator must be divided by four). A separate exact test checked whether the algebraic ring supports consist of graph-edge paths:
+
+- **h5 and h6 cyclic rings:** no two distinct vertices of an individual ring are immediate 600-cell graph neighbors. They are algebraic coset circulations, not paths of nearest-neighbor graph edges.
+- **h30 two-sided generator-step census:** 480 generator pairs ×120 starting vertices = 57,600 directed step instances. Exactly **7,200** meet the true `φ/2` nearest-neighbor criterion (**12.5%**). The remaining 50,400 are not nearest-neighbor graph edges. This is an aggregate and does not imply identical proportions in every individual h30 loop.
+- Exact doubled-coordinate step dot products (with counts): `(-2,0):14400`, `(0,0):14400`, `(-2,2):7200`, `(0,2):7200`, `(0,-2):7200`, `(2,-2):7200`.
+
+Thus two intersecting ring supports cannot be interpreted as sharing a **directed traversal edge** without a separately specified edge transport. The two-vertex intersections of distinct h6 supports are antipodal pairs rather than nearest-neighbor shared edges. The comparison is reproduced by `test_graph_vs_group.py` in the updated execution archive.
