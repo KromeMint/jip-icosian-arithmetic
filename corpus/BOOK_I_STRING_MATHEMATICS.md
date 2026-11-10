@@ -1,68 +1,126 @@
-# Book I — String Mathematics: initial formal foundation
+# Book I — String Mathematics: reconstructed mathematical foundations
 
-**Editorial status:** original exposition drafted from the previously discussed string framework; **NOT** yet the full unabridged transcription of the historical source corpus. This is a mathematically checkable starting point, pending source collation.
+**Edition:** IAM foundational reconstruction, 2026-11-10.  
+**Status:** first recovered mathematical chapter, **not** a declaration that the historical books have been exhaustively consolidated. The general definitions below are reconstructed from String Mathematics v4 and its v5 extension, not merely from finite-difference calculus.
 
-## I.1. Domain and string definition
+## I. Prime Strings: general recursive construction
 
-Let `R` be a commutative ring, and let `f: N₀ → R` define an indexed string `S_f = (f(0),f(1),…)`. A finite observation window of length `m` is `S_f[m]=(f(0),…,f(m-1))`. For the most basic theorems, `R=Z`.
+Let `X` be a set, let `f:X→X` be a function, and choose a seed `s∈X`. The **Prime String** of the data `(s,f)` is the indexed sequence `P_n=f^n(s)`, for `n=0,1,2,…`; thus
 
-**Forward difference:**
 ```
-(Δf)(n) = f(n+1) − f(n).
-Δ⁰f = f,   Δᵏ⁺¹f = Δ(Δᵏf).
+P_0=s;  P_{n+1}=f(P_n).
 ```
-For finite windows, a difference shortens the window by one. Infinite strings do not need a terminal index.
 
-**Base power string:** `B^d(n)=n^d` for integer `d≥0`. The `k`th substring is `ΔᵏB^d`. For `d≥1`, the `d`th substring is called the root string in the original terminology; `Δᵈ⁺¹B^d` is the zero terminator, and higher differences are ghost zero strings. The degree-zero case is constant from the start.
+The familiar natural-number Prime String is the instance `X=N₀`, `s=0`, `f(x)=x+1`, for which `P_n=n`.
 
-## I.2. Exact binomial representation
+**Uniqueness proof.** Given `s,f`, the zeroth value is prescribed. Suppose `P_n` is unique. Then `P_{n+1}=f(P_n)` is unique. Induction determines every value. The sequence need not be injective, monotonic, polynomial, or numerical in the general definition.
 
-For all `k≥0` and `n≥0`,
+The historical use of the word *Prime* names this recursive foundational string; it should not silently be replaced by a statement solely about number-theoretic prime integers.
+
+## II. Base Strings
+
+Let `b_k:X→Y` be a chosen **base operation of order k**. The Base String is `B^{k|f}_n=b_k(P_n)`.
+
+For numerical `X=Y`, the standard power base takes `b_k(x)=x^k`. When `P_n=n`, this becomes `B_n^{k|f}=n^k`. The power base is one instance; it is **not** the definition of every Base String.
+
+## III. Substring lineages: direct and comparative constructions
+
+A substring is generated from a parent string using an explicitly named rule. The lineage depth `j` counts generations of descendants, not necessarily forward differences.
+
+### Direct substrings
+Given a unary map `g:Y→Z` and a parent `S`:
 ```
-Δᵏf(n) = Σ[j=0..k] (−1)^(k−j) C(k,j) f(n+j).
+D_g(S)_n = g(S_n).
 ```
-**Proof.** At `k=0` the sum equals `f(n)`. Assume it for `k`. Subtract the formula at `n` from that at `n+1`; shifting the first sum's index and applying Pascal's identity `C(k,j−1)+C(k,j)=C(k+1,j)` yields the formula for `k+1`. □
+Identity, negation, squaring and absolute value are examples when the codomain supports them. A direct child does not require a second sample.
 
-In particular, every finite-difference operator is an exact integer-linear combination of samples, without limits or approximation.
-
-## I.3. Root/terminator theorem
-
-For each integer `d≥0`,
+### Comparative substrings
+Given `h:Y×Y→Z`:
 ```
-Δᵈ(n^d) = d!    for all n≥0,
-Δᵈ⁺¹(n^d) = 0   for all n≥0.
+C_h(S)_n = h(S_n,S_{n+1}).
 ```
-**Proof.** The binomial theorem gives `(n+1)^d−n^d = d n^(d−1) +` terms of degree at most `d−2`. Thus Δ lowers the degree of any nonconstant polynomial by exactly one, multiplying its leading coefficient by its old degree. Repeating `d` times gives constant `d(d−1)…1=d!`. The next difference of a constant is zero; subsequent differences remain zero. □
+When defined, `h(a,b)=b−a` gives the ordinary forward-difference child; `a+b`, `ab`, and `b/a` give distinct lineages. The original framework also allows comparisons of more than two samples.
 
-For example:
+### Comparative split substrings
+A comparison may return a structured pair rather than a single combined scalar: e.g. for real nonzero difference `d=b−a`, the pair `(sgn(d),|d|)`; the zero case requires a separately specified sign convention. This retains direction and magnitude independently. The reverse reconstruction `d=sgn(d)|d|` requires the associated conventions and cannot be silently applied to arbitrary split comparators.
+
+**Scope:** none of the finite-difference root theorems below are claimed for arbitrary `g` or `h`.
+
+## IV. Finite-difference lineage
+
+Let `R` be a commutative ring, and `S:N₀→R`. Define `ΔS(n)=S(n+1)−S(n)`, `Δ⁰S=S`, `Δ^{j+1}S=Δ(Δ^j S)`.
+
+For each `j≥0`:
 ```
-B³:   n³
-ΔB³:  3n² + 3n + 1
-Δ²B³: 6n + 6
-Δ³B³: 6
-Δ⁴B³: 0
+ΔʲS(n) = Σ[r=0..j] (-1)^(j-r) C(j,r) S(n+r).
 ```
-These equations use zero-based indexing. If a historical string uses positions `1,2,…`, its displayed first-difference formulas shift. Both conventions must be preserved and converted explicitly during corpus collation.
 
-## I.4. Newton reconstruction
+**Induction proof.** The case `j=0` is immediate. Assume the formula at `j`. Apply `Δ` by evaluating at `n+1` and subtracting the value at `n`. Relabel the first sum and combine adjacent coefficients via Pascal's rule `C(j,r-1)+C(j,r)=C(j+1,r)`. The alternating signs give the formula at `j+1`.
 
-Let `f` be a polynomial over a characteristic-zero field of degree at most `d`. Then
+This proof also holds for strings in any abelian group, using repeated integer addition, including quaternion-valued strings under their additive structure.
+
+## V. Root, terminator and ghost strings for a power base
+
+Consider the **specific** standard sequence `P_n=n`, the power base `B_n=n^k`, and the difference comparator `Δ`.
+
+For integer `k≥0`:
 ```
-f(n) = Σ[k=0..d] C(n,k) Δᵏf(0)   (n∈N₀).
+Δᵏ(nᵏ)=k!,
+Δᵏ⁺¹(nᵏ)=0,
+Δᵏ⁺ʳ(nᵏ)=0  (r≥1).
 ```
-**Proof.** The falling-factorial basis `C(n,k)` obeys `Δ C(n,k)=C(n,k−1)` (with the `k=0` case giving 0). The right-hand polynomial has `k`th forward difference at zero equal to `Δᵏf(0)`. Its difference table matches that of `f` through degree `d`, hence both polynomials coincide. □
 
-**Boundary:** finite data can be reconstructed uniquely only after a degree bound or another reconstruction hypothesis is supplied; otherwise infinitely many continuations fit a finite prefix.
+**Proof.** For any polynomial `p(n)=a_dn^d+…` with `d≥1`, `p(n+1)−p(n)` is of degree `d−1` and leading coefficient `da_d` by the binomial theorem. Repeating from `n^k` yields `k!` after `k` steps; the next step differences a constant to zero, and zero remains zero. For `k=0` the base is already constant `1=0!`.
 
-## I.5. What does and does not extend immediately
+In the historical nomenclature the constant `k`th-difference descendant is the **Root String**; the next zero descendant is its **Terminator**, and later zero descendants are **Ghost Strings**.
 
-The forward-difference and binomial identities extend componentwise to strings valued in any abelian group or module where the integer coefficients act. For quaternions, additive finite differences are unproblematic.
+For `k=3`:
+```
+B³(n)    = n³
+ΔB³(n)   = 3n²+3n+1
+Δ²B³(n)  = 6n+6
+Δ³B³(n)  = 6
+Δ⁴B³(n)  = 0.
+```
 
-However, products of quaternion-valued strings live in a noncommutative algebra. Scalar polynomial identities and arbitrary reorderings of factors do **not** automatically transfer to quaternion products. Their ordering and multiplication convention are separate theorems to establish in later books.
+The formulas above start at index `n=0`. Reindexing to `n=1` changes displayed formulas, not the root/terminator theorem.
 
-## I.6. Open items for the unabridged edition
-- Collate historically defined Prime String, Base String, Root String, Terminator and Ghost definitions against the original manuscript.
-- Determine precise scope and definition of prime-related claims, including any finite versus infinite string distinctions.
-- Preserve the full sequences, examples, formulas and proof attempts, including failed extensions to noninteger exponents.
-- Reproduce source-specific string identities in native notation, with both indexing conventions tracked.
-- Establish the bridge from discrete strings to golden algebra, quaternion strings, and then icosian geometry **without** assuming physical interpretation.
+## VI. Reconstruction from difference data
+
+Let `p` be a polynomial of degree at most `d` over a characteristic-zero field. Then for all nonnegative integers `n`:
+```
+p(n)=Σ[k=0..d] C(n,k) Δᵏp(0).
+```
+
+**Proof.** The binomial polynomial basis obeys `Δ C(n,k)=C(n,k−1)` for `k≥1` and zero for `k=0`. The right side has the same iterated difference values at zero as `p` through degree `d`. Their difference is a degree-at-most-`d` polynomial with vanishing Newton coefficients; it is zero.
+
+**Boundary:** no finite prefix determines a unique infinite continuation absent a degree restriction or another hypothesis.
+
+## VII. Quaternion-valued strings and ordered computation
+
+A quaternion sequence `q_n=w_n+x_ni+y_nj+z_nk` supports all additive difference identities above, component by component.
+
+But product lineage is ordered:
+
+```
+q_n q_{n+1} ≠ q_{n+1} q_n  (in general),
+overline(pq)=overline(q) overline(p),
+(pq)⁻¹=q⁻¹p⁻¹  (for p,q nonzero).
+```
+
+**Conjugation is not string reversal**. Reversing a string and conjugating its elements are different operations; for ordered products both may appear together because quaternion conjugation is an anti-automorphism. The norm `N(q)=q q̄` is multiplicative and positive for nonzero real quaternions.
+
+The historical v5 source separately proposes four choices for what the quaternion scalar component represents: local value, reconstruction/boundary seed, root/structural invariant, or a derived quantity. These are distinct models and must remain explicit until a selection theorem or operational criterion exists.
+
+The v6 source studies a specific order-six action `T(q)=g₆q` with `g₆=(1−i−j−k)/2`. From unit norm, `N(Tq)=N(q)`; because `g₆³=−1`, `T³(q)=−q`, `T⁶(q)=q`. These are consequences of the chosen generator. Whether the general three-order substring calculus selects this particular generator uniquely remains a distinct derivation to establish.
+
+## VIII. Dependency spine and work remaining
+
+1. Recover general recursion and comparator operators before specializing to differences.
+2. Distinguish the finite-difference factorial theorem from proposed general string relations.
+3. Reconstruct v5's full scalar-placement cases and v6's transformation experiments in full, with original tables and counterexamples.
+4. Reconcile ratio lineage, tuned comparisons, number-without-base, sum/product and digit-set modules from the separate historical mathematics repository.
+5. Derive the bridge from string operators to golden/icosian quaternion algebra; do not assume a mapping solely because they share a three-order or six-order pattern.
+6. Proceed to the 600-cell and field equations only with explicitly identified mathematical dependencies.
+
+**Historical source paths:** `Compute Model/String Mathematics/String_Mathematics_Foundations_v4.docx`, `String_Mathematics_Foundations_and_Quaternion_Transform_v5.docx`, `..._v6.docx`. Source-text transcriptions are preserved separately and are not replaced by this manuscript.
