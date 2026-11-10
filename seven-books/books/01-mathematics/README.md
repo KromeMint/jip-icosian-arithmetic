@@ -43,3 +43,7 @@ The h30 equatorial band and its four native clocks are not **defined** by `C(q)=
 ## Native mathematics: full first installment
 
 - [Book I native mathematics, Part A — Golden Arithmetic and String Processes](chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md). A complete standalone working chapter deriving the golden coefficient algebra, Galois and multiplicative norm, dyadic carrier, exponent domain, Prime/Base/Direct/Comparative/Split lineages, exact root and reconstruction, tuned operators, noncommutative quaternion string product identities, and their use as general mathematics. Includes independently checkable examples and explicit boundaries. Reproduced in full wherever substantively shared.
+
+## Native incidence-string calculus — verified research installment
+
+- [Complete H24–H12 incidence-string derivation](chapters/NATIVE_INCIDENCE_STRING_CALCULUS.md) — exact 120-icosian and all-subgroup reconstruction; five-by-ten integer incidence; \(\;M^2=3M+4J\;\), \(\;4P=M^2-7M+4I\;\), a complete second-order comparative String, the exact three-stage root, the five-generator integer-golden kernel, native conjugation actions and the exhaustive incidence-cycle census. This entire mathematical treatment is reproduced in this book or bridge, not replaced with a cross-book pointer. Standalone exact verification is available under \`verification/native_incidence_string_independent.py\` and the session reproduction package.
