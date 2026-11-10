@@ -31,3 +31,5 @@ These linked documents have not yet been reconciled into a complete unabridged e
 - [Native golden error signatures: complete proof](chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md) — signed-binomial damage wedge, golden three-value residual and exact error-support calculation.
 
 These chapters are deliberately **reproduced in full in every relevant book and Bridge I**. The complete text, not a cross-book link, carries the mathematical proof. No physical identification or hardware model is assumed by their inclusion.
+
+- [Native h30 second-order scope, higher-pair orbits, and Galois shadow](chapters/H30_SECOND_ORDER_CENSUS.md) — full independent proof and census, reproduced inside this book/bridge; includes the 24 shared and 216 union structure and its unresolved transport questions.
