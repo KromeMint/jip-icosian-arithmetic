@@ -14,7 +14,7 @@ Begins with original String Mathematics and exact number-field/algebraic definit
 Supplies [Bridge 1](../../bridges/01-math-to-lattice/README.md) to Book 2.
 
 ## Living chapters
-New complete proofs and derivations belong in this book when their assumptions and conclusions stay within this domain. List chapter source paths and stable proof IDs as they are admitted. Existing historical material is referenced, not automatically endorsed.
+New complete proofs and derivations belong in this book whenever the work materially addresses this domain, **including when the same work appears in another book**. Every such work must be reproduced here with its full definitions, intermediate steps, proof, calculations and necessary context so this book stands alone; cross-book links may be supplemental but must never replace content. List chapter source paths and stable internal proof IDs in the editorial register. The between-domain derivation should also be examined for the relevant bridge. Historical materials are sources, not automatically adopted conclusions.
 
 ### Already written in `corpus/`
 - [Book I — String Mathematics](../../../corpus/BOOK_I_STRING_MATHEMATICS.md)
