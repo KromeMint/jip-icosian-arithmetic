@@ -189,6 +189,38 @@ def transport_triangle_audit(V):
     print("PASS exact transport triangle: proper holonomy 1; index product Re=phi/2")
 
 
+
+def edge_link_transport_audit(V):
+    """Exhaustive five-cycle census around all 720 undirected edges."""
+    neighbors = [set(j for j, w in enumerate(V)
+                     if dot_numer4(v, w) == (0, 2)) for v in V]
+    identity = (ONE2, Z, Z, Z)
+    count = 0
+    for i in range(120):
+        for j in sorted(neighbors[i]):
+            if j <= i:
+                continue
+            common = neighbors[i] & neighbors[j]
+            assert len(common) == 5
+            assert all(len(neighbors[k] & common) == 2 for k in common)
+            start = min(common)
+            nxt = min(neighbors[start] & common)
+            loop = [start, nxt]
+            while len(loop) < 5:
+                previous, now = loop[-2], loop[-1]
+                candidates = (neighbors[now] & common) - {previous}
+                assert len(candidates) == 1
+                loop.append(next(iter(candidates)))
+            assert loop[0] in neighbors[loop[-1]]
+            qs = [quat_mul(V[loop[(n + 1) % 5]], conj(V[loop[n]]))
+                  for n in range(5)]
+            assert chain(reversed(qs)) == identity
+            assert chain(qs)[0] == (-1, 0)  # Re = -1/2
+            count += 1
+    assert count == 720
+    print("PASS R12: all 720 edge-links have five-cycle neighborhoods,")
+    print("     proper holonomy identity, index product Re=-1/2")
+
 def algebra_audit():
     # Chebyshev: x^2=2/3, T5(x)/x=16x^4-20x^2+5
     coefficient = 16*Q(4,9)-20*Q(2,3)+5
@@ -234,5 +266,6 @@ if __name__ == "__main__":
     V = geometry_audit()
     arbiter_tilt_audit(V)
     transport_triangle_audit(V)
+    edge_link_transport_audit(V)
     algebra_audit()
     print("ALL EXACT FOUNDATION AUDITS PASSED")
