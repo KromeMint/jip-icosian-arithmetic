@@ -54,3 +54,7 @@ The h30 equatorial band and its four native clocks are not **defined** by `C(q)=
 ## Native Galois-shadow phase II — exact subgroup selection and comparative Strings
 
 - [Complete proof of H12/H24 four-spoke selection, h5/h6 preservation, 32 nine-gate histories, and fourth-order gate String](chapters/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2.md) — standalone full mathematics including the five-class multiplication table, exact rank-18 witness, six/fourteen kernel dimensions, negative controls, and explicit distinction between the derived G=Jσ and the author's actual h30 four-clock architecture. Full executed sources and stdout are archived in `native_shadow_holonomy_phase2_2026-11-10.zip` within the current research conversation.
+
+## Native Fibonacci coordinates and product-string calculus — proved and tested
+
+- [Full Golden Arithmetic / String Mathematics derivation](chapters/NATIVE_FIBONACCI_COORDINATE_AND_PRODUCT_STRING_CALCULUS.md) — preserves the original two-seed form, proves componentwise φ normalization and its crucial boundary, develops a reversible golden-pair multiplication representation, gives a positive primitive navigable L/R tree with magnitude/content, derives exact two-factor and general k-factor (degree ≤k+1) comparative product Strings, and supplies tested examples and counterexamples. Complete standalone chapter reproduced in this book or bridge; execution manifests under `corpus/provenance/NATIVE_FIBONACCI_COORDINATE_STRING_PROOF_MANIFEST_2026-11-10.md`.
