@@ -1,5 +1,7 @@
 # The shortest-adjacency qualifier: exact native loop-step classification
 
+> **Clock-definition correction (2026-11-10).** The two-sided map `C_{a,b}(q)=a q b`, `ord(a)=5`, `ord(b)=6`, is a **specific test family / candidate realization** of 30-step carrier permutations. **It is not the definition of the Prime Framework's native clock architecture.** The author's clock model concerns an h30 equatorial band coordinating four distinct clocks, with inverse/orthogonal-shadow relations and nested servicing holonomies; its complete native transition/transport rule remains under reconstruction. All enumerations below are conditional on the explicit `C_{a,b}` construction, never asserted to exhaust the author's clocks. A 30-cycle orbit in `Sym(V)` must also not be confused with an element of order 30 in `2I` or with a particular H12/H24 subgroup. Do not transfer the parameterized census to the four-clock architecture without deriving an exact correspondence.
+
 **2026-11-10 • Book I / Book II / Bridge I shared complete mathematical chapter.** The same independent derivation is reproduced in full in each relevant book. This chapter uses only native golden-ring quaternions, 600-cell adjacency, and integer path counting. No normalization fitted to observations; no imported physical equation.
 
 ## Definition and proof of finiteness
