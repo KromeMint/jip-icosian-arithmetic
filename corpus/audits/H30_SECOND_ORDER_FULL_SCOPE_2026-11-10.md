@@ -1,5 +1,7 @@
 # Native h30 second-order holonomy census — exact sweep 01
 
+> **Clock-definition correction (2026-11-10).** The two-sided map `C_{a,b}(q)=a q b`, `ord(a)=5`, `ord(b)=6`, is a **specific test family / candidate realization** of 30-step carrier permutations. **It is not the definition of the Prime Framework's native clock architecture.** The author's clock model concerns an h30 equatorial band coordinating four distinct clocks, with inverse/orthogonal-shadow relations and nested servicing holonomies; its complete native transition/transport rule remains under reconstruction. All enumerations below are conditional on the explicit `C_{a,b}` construction, never asserted to exhaust the author's clocks. A 30-cycle orbit in `Sym(V)` must also not be confused with an element of order 30 in `2I` or with a particular H12/H24 subgroup. Do not transfer the parameterized census to the four-clock architecture without deriving an exact correspondence.
+
 **Date:** 2026-11-10  
 **Domain:** Book I (exact icosian mathematics), Book II (orthogonal-neighborhood transport) and Bridge I (mathematics → registration).  
 **Arithmetic:** `Z[φ]` coefficient pairs and native 120 unit icosian quaternions; no numeric fitting, physical normalization, imported physical equation or SM premise.  
@@ -9,7 +11,7 @@
 
 Take `V=2I` in its explicit 120 unit-icosian realization, and `O(q)={w∈V:Re(conj(q)w)=0}`. **Every q has exactly 30 orthogonal partners.**
 
-For every pair `a,b∈V` with `ord(a)=5` and `ord(b)=6`, the native two-sided clock map `C(q)=a q b` is a permutation of V with **four disjoint cycles of 30**. There are `24·20=480` such generator pairs, hence `480·4=1920` primary h30 circuits in this parameterized census (not necessarily 1920 *distinct vertex-cycle sets*). Each circuit was included in the sweep; all 120 vertex states and all 30 orthogonal partners at each state can be inspected.
+For every pair `a,b∈V` with `ord(a)=5` and `ord(b)=6`, the tested two-sided h30 permutation map `C(q)=a q b` is a permutation of V with **four disjoint cycles of 30**. There are `24·20=480` such generator pairs, hence `480·4=1920` primary h30 circuits in this parameterized census (not necessarily 1920 *distinct vertex-cycle sets*). Each circuit was included in the sweep; all 120 vertex states and all 30 orthogonal partners at each state can be inspected.
 
 Because `a^15=1` and `b^15=-1`, `C^15(q)=-q` and `C^30(q)=q` exactly. These are left/right group identities, not approximated angular velocities.
 
