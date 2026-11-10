@@ -32,3 +32,5 @@ A mathematical work package, not a completed connection. The full historical der
 These chapters are deliberately **reproduced in full in every relevant book and Bridge I**. The complete text, not a cross-book link, carries the mathematical proof. No physical identification or hardware model is assumed by their inclusion.
 
 - [Native h30 second-order scope, higher-pair orbits, and Galois shadow](chapters/H30_SECOND_ORDER_CENSUS.md) — full independent proof and census, reproduced inside this book/bridge; includes the 24 shared and 216 union structure and its unresolved transport questions.
+
+- [Native shortest-adjacency step qualifier: exact geodesic-hop classification](chapters/NATIVE_HOP_QUALIFIER.md) — full self-contained proof and 120-vertex, h5/h6, 480-family h30 and shadow-distance census; preserves both hop minimum and shortest-route multiplicity as distinct native quantities.
