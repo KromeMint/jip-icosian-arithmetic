@@ -37,6 +37,21 @@ for i in range(10):
         assert M2[i][j]==3*M[i][j]+4
         assert M2[i][j]-7*M[i][j]+4*(i==j)==4*P[i][j]
 
+# Complementary exact string lineage and a required noncommuting-action null control.
+P2=[[sum(P[i][k]*P[k][j] for k in range(10)) for j in range(10)] for i in range(10)]
+P3=[[sum(P2[i][k]*P[k][j] for k in range(10)) for j in range(10)] for i in range(10)]
+MP=[[sum(M[i][k]*P[k][j] for k in range(10)) for j in range(10)] for i in range(10)]
+PM=[[sum(P[i][k]*M[k][j] for k in range(10)) for j in range(10)] for i in range(10)]
+assert MP==PM
+for i in range(10):
+    for j in range(10):
+        assert P2[i][j]==2*(i==j)-P[i][j]+1
+        assert P3[i][j]==2*P2[i][j]+5*P[i][j]-6*(i==j)
+for i in range(10):
+    p0=tuple(int(j==i) for j in range(10))
+    p1=mv(P,p0);p2=mv(P,p1);p3=mv(P,p2)
+    assert tuple(p3[j]-2*p2[j]-5*p1[j]+6*p0[j] for j in range(10))==(0,)*10
+
 # All ten one-hot strings: exact 2nd-order P response, 3rd-order root.
 for i in range(10):
     x=tuple(int(j==i) for j in range(10))
