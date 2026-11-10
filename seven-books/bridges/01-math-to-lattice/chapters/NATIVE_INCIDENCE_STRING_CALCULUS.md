@@ -219,3 +219,35 @@ Two independent implementations passed:
 - Any source–response, charge, quantum or field interpretation requires an additional native definition and derivation.
 
 **Conclusion:** The order-24 and order-12 native subgroup hierarchy supplies a completely specified five-state/ten-connection comparison calculus. The first-order incidence operator generates, by a verified second-order string identity, its complementary connection relation; it also has an exact three-stage terminating comparison and a five-generator integral kernel. The loop census is richer than the original h5/h6 coset inventory, but it is a separate incidence geometry until transport is defined.
+
+## 13. A second native three-stage lineage—and an exact null result (ISC-008)
+
+The complementary/disjointness operator P has three nonzero entries in every row, because an unordered pair {i,j} leaves three other H24 labels, and the disjoint H12 pairs are the three pairs among those remaining labels. Count two-step routes on this ten-state graph:
+
+- Starting and ending at the same edge label, there are three two-step returns.
+- If two distinct edge labels are disjoint, there are **zero** common disjoint neighbors: their union uses four of the five H24 labels, leaving only one, not enough to form another edge.
+- If two distinct edge labels meet at one endpoint, their union uses three of the five H24 labels. The other two form the **unique** H12 edge disjoint from both; there is exactly one two-step path.
+
+Therefore the integer entrywise identity is
+
+    P² = 2I₁₀ − P + J₁₀.                       (I)
+
+Every row sum of P is three, so PJ₁₀=3J₁₀. From (I), J₁₀=P²+P−2I. Multiply by P:
+
+    P³ = 2P − P² + 3J₁₀
+       = 2P − P² + 3(P²+P−2I)
+       = 2P² + 5P − 6I.
+
+Thus a String zₙ=Pⁿz₀ obeys the exact *other* three-stage comparison
+
+    zₙ₊₃ − 2zₙ₊₂ − 5zₙ₊₁ + 6zₙ = 0,
+
+or, by direct integer multiplication of shift factors,
+
+    (E−3)(E−1)(E+2) z = 0.
+
+The negative factor −2 is a genuine algebraic sign-alternating contrast response of this named incidence process; it is not a measured physical oscillation.
+
+**Important negative result.** Formula (D) makes P a polynomial in M over the fraction field: 4P=M²−7M+4I. Therefore MP=PM exactly. These two natural *aggregate* operators give complementary comparison information, but **they do not supply a noncommuting holonomy commutator**. Any noncommuting higher-order native action will require additional *ordered* or *orientation-sensitive* transport maps, not merely repeated M and P. This is a mathematical restriction, not a discarded hypothesis.
+
+The independent K5-only verifier checks (I), its cubic consequence, the ten P-generated basis strings, and MP=PM without any floating-point computation.
