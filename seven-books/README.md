@@ -2,7 +2,7 @@
 
 This is the **author-defined seven-section structure** of the Prime Framework, adopted for General Icosian Compute on 2026-11-10.
 
-The **seven books** are substantial mathematical and physical bodies of knowledge. Each of the **six bridges** contains the actual definitions, lemmas, transformations, equations, intermediate derivations and reproducible calculations needed to connect one adjacent pair of books. A bridge is not an analogy or a summary: it must make the connection checkable.
+The **seven books** are substantial mathematical and physical bodies of knowledge. Each of the **six bridges** contains the actual definitions, lemmas, transformations, equations, intermediate derivations and reproducible calculations needed to connect one adjacent pair of books. A bridge is not an analogy, summary, or link collection: it must make the connection checkable, including the complete shared mathematics needed to read it independently.
 
 This map is an **editorial organization**, not a new physical theorem and not a claim that the historical seven-book tree already used these exact seven published titles. Names and internal chapter boundaries may evolve; the seven-domain sequence is the organizing spine chosen by the author.
 
@@ -28,9 +28,11 @@ This map is an **editorial organization**, not a new physical theorem and not a 
 ## Rules for growth
 
 - Books and bridges are living; add new derivations as they are established. Preserve complete earlier derivations in historical sources with version and equation IDs.
-- Classify a piece of work by its **primary mathematical question**, not by the number of topics it touches. A theorem can be cited from multiple books without duplicating independently evolving proofs.
-- Put a proof **within a book** when all required objects live in that book. Put it **in a bridge** when it defines and proves the passage between adjacent books.
-- If a result connects nonadjacent domains, write an explicit multi-bridge dependency path; never silently skip an intermediate connection.
+- **Each book stands alone.** If a derivation belongs substantially to two or more books, carry its **complete text, definitions, assumptions, intermediate algebra, proof and relevant tests in each book**, even when this creates intentional duplication. Do not substitute a pointer to another book for the mathematics.
+- **Bridge the actual overlap.** Shared or cross-domain work is an especially important candidate for the bridge between those books. The bridge must develop its own complete explanation and any additional derivation needed to establish the transition; it must not merely refer the reader to one or both books.
+- **More than one domain is legitimate.** A result may have a home in multiple books even when they are not adjacent. Its complete content stays in every substantially relevant book. For nonadjacent domains, examine all intermediate bridges for useful mathematical structure; do not invent an unproved intermediate connection.
+- **Independent text does not mean untracked versions.** Assign each duplicated result a stable internal claim ID and source lineage in the project's separate editorial records. When the result is corrected or extended, update and recheck **each self-contained instance** as part of one change. The published book remains readable without consulting the registry or other books.
+- Book authors may restate complete mathematics in domain-appropriate language without altering its hypotheses, proof or conclusions. Any divergent domain-specific assumptions must be explained and proved within the affected book.
 - Each proof records its original source and version, precise algebraic domains, statement, derivation, counterexamples, independent verification and links to downstream equations.
 - Historical referee opinions are not editorial rules in the new authored books. Source originals remain intact; rigor depends on the mathematics.
 - Do not insert externally supplied collaborator names or identifiers in newly authored IAM documents.
@@ -40,7 +42,7 @@ This map is an **editorial organization**, not a new physical theorem and not a 
 
 ## Existing material and priority
 
-Start with Books 1 and 2 and Bridge 1, since their definitions control what can be derived later. Audit the F1–F19 equation family as a distributed dependency graph across Books 2–7 and Bridges 2–6 rather than forcing all field equations into one chapter. The complete field-equation proof ladder remains a unified index across books.
+Start with Books 1 and 2 and Bridge 1, since their definitions control what can be derived later. Audit the F1–F19 equation family as a distributed dependency graph across Books 2–7 and Bridges 2–6 rather than forcing all field equations into one chapter. The complete field-equation proof ladder remains an editorial reconciliation index; every published book and bridge carries all proofs it actually relies on in full.
 
 ### Corpus integrity
 
