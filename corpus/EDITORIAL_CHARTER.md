@@ -37,3 +37,7 @@ The active IAM corpus is developed *from its own stated mathematical objects and
 - **Self-contained overlapping books**: the whole proof is reproduced in every materially relevant book and bridge; tracking IDs synchronize substantive corrections but are not required by readers.
 
 The audit gate for each claim is explicit: original hypotheses, exact domain, definitions, full derivation, reproducible checks and counterexamples. A bridge is complete only if the connecting mathematical map is demonstrated.
+
+## Canonical clock-definition discipline
+
+The author's h30 equatorial coordination with four clock circulations is not defined by the convenient two-sided permutation `C(q)=aqb`. Restrict all calculated 480-pair h30 tests explicitly to their candidate model. Preserve the distinctions among cyclic-subgroup order, a 30-vertex ordered path, a two-sided permutation, a transported orthogonal neighborhood and a genuine closed-loop return map. See [native clock definition scope](definitions/NATIVE_CLOCK_SCOPE.md).
