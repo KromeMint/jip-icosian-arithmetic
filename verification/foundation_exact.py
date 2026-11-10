@@ -255,6 +255,44 @@ def edge_link_transport_audit(V):
     print("PASS R12: all 720 edge-links have five-cycle neighborhoods,")
     print("     proper holonomy identity, index product Re=-1/2")
 
+
+def golden_edge_continuation_audit(V):
+    """All 1,440 directed edges: exact phi-step, half-period and 144 decagons."""
+    phi = (0, 1)
+    H = set()
+    for a in V:
+        for b in V:
+            if dot_numer4(a, b) == (0, 2):
+                H.add((a, b))
+    assert len(H) == 1440
+    def step(pair):
+        u, s = pair
+        w = tuple(sub(mul(phi, x), y) for x, y in zip(s, u))
+        return s, w
+    assert {step(x) for x in H} == H
+    seen = set()
+    cycle_sizes = Counter()
+    for pair in H:
+        cur = pair
+        for _ in range(5):
+            cur = step(cur)
+        assert cur == (tuple(map(neg, pair[0])), tuple(map(neg, pair[1])))
+        for _ in range(5):
+            cur = step(cur)
+        assert cur == pair
+        if pair in seen:
+            continue
+        cur = pair
+        n = 0
+        while cur not in seen:
+            seen.add(cur)
+            n += 1
+            cur = step(cur)
+        assert cur == pair
+        cycle_sizes[n] += 1
+    assert len(seen) == 1440 and cycle_sizes == Counter({10:144})
+    print("PASS golden continuation 1440 edges, 144 decagons, T^5=-I and T^10=I")
+
 def algebra_audit():
     # Chebyshev: x^2=2/3, T5(x)/x=16x^4-20x^2+5
     coefficient = 16*Q(4,9)-20*Q(2,3)+5
@@ -302,5 +340,6 @@ if __name__ == "__main__":
     arbiter_tilt_audit(V)
     transport_triangle_audit(V)
     edge_link_transport_audit(V)
+    golden_edge_continuation_audit(V)
     algebra_audit()
     print("ALL EXACT FOUNDATION AUDITS PASSED")
