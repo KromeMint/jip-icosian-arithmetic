@@ -1,35 +1,26 @@
-# Proof and derivation protocol
+# IAM — mathematical proof and reconstruction protocol
 
-## Claim grading
-- **DEFINITION:** vocabulary/construction, not evidence of physical truth.
-- **THEOREM:** proof follows stated axioms with a checkable chain.
-- **PROVED-CONDITIONAL:** valid only under enumerated assumptions.
-- **COMPUTATIONALLY-VERIFIED:** finite exhaustive check or numerical witness, with method, range and code.
-- **IDENTIFICATION:** interpretive map between mathematical objects and physical quantities; requires explicit justification.
-- **HYPOTHESIS:** testable unproved claim.
-- **COMPARISON:** agreement with independent data; not a derivation.
-- **OPEN:** not yet proved, undecidable from available evidence, or pending experiment.
-- **RETRACTED:** incorrect or superseded statement retained with exact reason.
+This document specifies checkability, not a hierarchy of opinions about the acceptability of physics vocabulary.
 
-## Required record for each statement
-`ID | exact statement | domain | hypotheses | dependencies | derivation steps | edge cases | units/conventions | falsification/negative control | source reference | status`.
+## Every proposition requires
+1. Exact statement with defined symbols and domain.
+2. Explicit hypotheses, field/ring and multiplication convention.
+3. Full derivation including intermediate equalities and why each follows.
+4. All dependencies with full local proofs in the finished authoritative edition.
+5. Edge cases, counterexamples, known failure modes and alternative conventions.
+6. Exact calculations or reproducible witnesses where applicable; record the test range and negative controls.
+7. If a mathematical object is identified with an observable quantity, specify the identification map and observations supporting it.
 
-A physically meaningful equation also records:
-- mathematical objects and their domains;
-- what is constrained versus free/empirical;
-- units and frame conventions;
-- gauge/coordinate dependence;
-- whether existence/uniqueness/normalization are actually established;
-- comparison and calibration datasets kept distinct;
-- competing readings and known counterexamples.
+There is no imported external-critic grading system in new IAM documents. When a derivation is incomplete, say precisely what remains to be shown in ordinary language. When a test supports a result but does not prove it, describe that limitation precisely. A native object can carry familiar physical terminology without being renamed.
 
-## Ladder principle
-A theorem is a conclusion, **not** a label bestowed by a result file. The proof ladder must separate (a) formal implication, (b) exhaustive discrete census, (c) numerical measurement, (d) physical identification. A claim may occupy more than one category but cannot upgrade itself through terminology.
+## Historical source workflow
+Keep original text mirrors immutable and eventually add full original files with byte hashes and dates. Give each recurring mathematical statement a stable ID. Record variants and reconstruct the dependency graph. A later source does not erase a proof; an earlier source does not overrule a correction. Resolve with an actual derivation.
 
-## Three distinctions never to erase
-1. Quaternion conjugate `conj(q)` versus inverse `q⁻¹ = conj(q)/N(q)` for nonzero q; equal only for unit norm.
-2. Conjugation of each quaternion in a product versus reversal of product factors: `conj(ab)=conj(b)conj(a)`.
-3. Algebraic correspondence with a familiar physical law versus an independent derivation and experimental test of that law.
+## Quaternion discipline
+Conjugation, multiplicative inversion, factor reversal, path reversal, Galois conjugation and antipodal negation are distinct operators. Never substitute one for another without written hypotheses and proof.
 
-## Editorial fidelity
-No abridgment of an authoritative source during import. A new exposition can be written separately with a strict pointer to the original. Historical errors and corrections remain discoverable and citeable.
+## Separation of corpus and research comparisons
+The foundational exposition is built internally. Comparisons with external physical models can be studied separately and cannot veto the framework's vocabulary. Empirical implications and the evidence required to establish them still receive complete mathematical treatment.
+
+## Stage gate
+No node ID decisions, six-orientation hardware arrangement, plate topology, or computational semantics until the entire mathematical and field-equation foundation and its conflicts have been reconstructed.
