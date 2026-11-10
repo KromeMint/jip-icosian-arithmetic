@@ -38,3 +38,7 @@ These chapters are deliberately **reproduced in full in every relevant book and 
 ## Clock-definition boundary
 
 The h30 equatorial band and its four native clocks are not **defined** by `C(q)=aqb`. Previous two-sided h30 results are mathematically conditional candidate-family calculations, not a full reconstruction of the clock architecture. The complete correction and reconstruction obligations are collected in [native clock scope](../../../corpus/definitions/NATIVE_CLOCK_SCOPE.md). All chapters here also state the correction in full.
+
+## Native mathematics: full first installment
+
+- [Complete foundational mathematical bridge — Golden Arithmetic and String Processes](chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md). A complete standalone working chapter deriving the golden coefficient algebra, Galois and multiplicative norm, dyadic carrier, exponent domain, Prime/Base/Direct/Comparative/Split lineages, exact root and reconstruction, tuned operators, noncommutative quaternion string product identities, and their use as general mathematics. Includes independently checkable examples and explicit boundaries. Reproduced in full wherever substantively shared.
