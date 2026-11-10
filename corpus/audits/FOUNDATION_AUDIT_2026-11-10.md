@@ -112,13 +112,13 @@ This matrix describes what the existing sources supply and what this audit indep
 | F5 Clifford/transport | R11 | maintain distinct imaginary-part and full relative-quaternion operators |
 | F6 developments | R12–R13 | exact triangle worked; **720/720 five-link products independently verified** |
 | F7 radicals/11 | R16–R17 | **printed Chebyshev identity repaired** |
-| F8 colour/flavour | R18–R20 | distinguish complex phase field and real golden field; Lie closure proof needs independent matrix calculation |
+| F8 colour/flavour | R18–R20 | numerical principal-log Lie closure reproduced at dimension 8; exact proof and complex phase-field domain remain to formalize |
 | F9 amplitude quadrature | R24 | C3 trigonometric identity sound; mapping of within-vector norm to amplitude is a separate definition to show |
 | F10 curvature | R14 | numeric `κ=π²/9` exact; relation of Milnor factor to discrete development requires explicit map |
 | F11 three-field coupling | R15/R40 | numeric coupling exact; source-response derivation still missing |
-| F12 matter link | R25 | dimension 1+3+3+5=12; independent character decomposition remains to check |
+| F12 matter link | R25 | **exact group conjugation census reproduced:** character values by element order 1/2→12, 3/4/6→0, 5/10→2; matches 1⊕3⊕3′⊕5 on A5 |
 | F13 dual actions | R21–R23 | central Z₂ quotient and left-action choice need precision |
-| F14 fractional grading | R27 | fraction identity algebraically coherent; multiplet/convention and anomaly sums need independent enumeration |
+| F14 fractional grading | R27 | given five source multiplet classes with multiplicities (6,2,3,3,1) and Y₆=(1,−3,−4,2,6), exact linear and cubic weighted sums both equal 0; the assignment itself remains an independent construction to justify |
 | F15 mass/register | R25–R26/R40 | retain full register spectrum and restricted matter-lattice spectrum as distinct sets; fix R40 general pair-law scope |
 | F16 phase | R29a/b | **R29a full 120-pair construction recovered and checked**; phase-role map remains explicit |
 | F17 numerical forms | R24–R29 | algebraic forms distinguished from measured comparisons; independently regenerate input values before comparing |
@@ -139,7 +139,7 @@ This matrix describes what the existing sources supply and what this audit indep
 - Full source-to-source alignment of 141 historical files, **plus** the String Mathematics source branch and later findings.
 - Independent algebraic reconstruction of all R1–R40, every added case, all F1–F19, every operator domain, and counterexample.
 - Canonical symbol glossary including field extensions, product order, Galois versus quaternion conjugation.
-- F8 exact matrix closure, F12 character decomposition, F14 multiplet/constraint review, F19 belt trichotomy and all newer clock/orientation material. **F6 five-link census completed in this pass**.
+- F8 exact matrix closure beyond numerical rank, F14 multiplet-assignment derivation beyond verified anomaly sums, F19 belt trichotomy and all newer clock/orientation material. **F6 five-link census and F12 conjugation character completed in this pass**.
 - Do not move into node ordering, physical plate architecture, or computation until this work has been reconciled.
 
 ## Source map
