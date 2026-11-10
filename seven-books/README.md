@@ -1,0 +1,47 @@
+# Seven Books and Six Bridges
+
+This is the **author-defined seven-section structure** of the Prime Framework, adopted for General Icosian Compute on 2026-11-10.
+
+The **seven books** are substantial mathematical and physical bodies of knowledge. Each of the **six bridges** contains the actual definitions, lemmas, transformations, equations, intermediate derivations and reproducible calculations needed to connect one adjacent pair of books. A bridge is not an analogy or a summary: it must make the connection checkable.
+
+This map is an **editorial organization**, not a new physical theorem and not a claim that the historical seven-book tree already used these exact seven published titles. Names and internal chapter boundaries may evolve; the seven-domain sequence is the organizing spine chosen by the author.
+
+## The seven books
+
+1. **[Mathematics and Geometry](books/01-mathematics/README.md)** — Prime Strings, tuned differences, native golden ring, quaternion algebra, group actions, 2I / 600-cell and exact geometry.
+2. **[Information Lattice](books/02-information-lattice/README.md)** — Registration, distinguishability, observer constructions, adjacency, clocks and holonomies, lattice states, propagation, persistence and temporal structure.
+3. **[Forces and Fields](books/03-forces-fields/README.md)** — Native field definitions, transport, phase, charge, force structures, gauge and curvature constructions, coupling mechanisms and equations.
+4. **[Quantum Structure](books/04-quantum/README.md)** — Amplitude, interference, spinor and Clifford structure, conjugacy, probability mappings, phase, generations, parity and spectral observables.
+5. **[Atomic and Material Physics](books/05-atomic/README.md)** — Atomic, molecular, nuclear and material-scale constructions, charge/mass relationships, bound-state structure and spectra.
+6. **[General Physics](books/06-general-physics/README.md)** — Mechanics, thermodynamics, fluids, electromagnetism, gravity, conservation, dynamics and multibody laws as native framework expressions.
+7. **[Relativity and Astrophysics](books/07-relativity-astrophysics/README.md)** — Relativistic kinematics, spacetime, large-scale gravity, orbits, celestial dynamics, cosmological extensions and observational comparisons.
+
+## Six bridges
+
+1. **[Mathematics → Information Lattice](bridges/01-math-to-lattice/README.md)** — Exact passage from recursive strings, number fields, quaternions and 600-cell incidence to registration operators, observables and temporal continuation.
+2. **[Information Lattice → Forces](bridges/02-lattice-to-forces/README.md)** — Derive field operators, conserved quantities, source terms, force gradients and couplings from lattice registration and transport.
+3. **[Forces → Quantum](bridges/03-forces-to-quantum/README.md)** — Connect native field degrees of freedom and interactions to amplitude, spin, Clifford structure, phase, and reproducible quantum rules.
+4. **[Quantum → Atomic](bridges/04-quantum-to-atomic/README.md)** — Construct bound-state, charge, mass, spectra and multiplet relationships from quantum/field structures.
+5. **[Atomic → General Physics](bridges/05-atomic-to-general/README.md)** — Explain emergence/closure of macroscopic dynamics, collective phenomena and conservation from atomic-scale constructs.
+6. **[General Physics → Relativity and Astrophysics](bridges/06-general-to-relativity/README.md)** — Establish reference frames, invariant propagation, relativistic structure, gravitational dynamics and astronomical regimes.
+
+## Rules for growth
+
+- Books and bridges are living; add new derivations as they are established. Preserve complete earlier derivations in historical sources with version and equation IDs.
+- Classify a piece of work by its **primary mathematical question**, not by the number of topics it touches. A theorem can be cited from multiple books without duplicating independently evolving proofs.
+- Put a proof **within a book** when all required objects live in that book. Put it **in a bridge** when it defines and proves the passage between adjacent books.
+- If a result connects nonadjacent domains, write an explicit multi-bridge dependency path; never silently skip an intermediate connection.
+- Each proof records its original source and version, precise algebraic domains, statement, derivation, counterexamples, independent verification and links to downstream equations.
+- Historical referee opinions are not editorial rules in the new authored books. Source originals remain intact; rigor depends on the mathematics.
+- Do not insert externally supplied collaborator names or identifiers in newly authored IAM documents.
+- No assumption that the most recent version always contains the fullest or strongest proof.
+- The existing root `corpus/BOOK_*.md` documents are **current first drafts / foundations**. They remain in place and are linked from Book 1; they should be split only when chapter genealogy and cross-links are preserved.
+- 'Information Lattice' is a mathematical and physical subject book, **not permission to begin hardware or data-processing architecture** while Book 1 and bridge mathematics still need reconstruction.
+
+## Existing material and priority
+
+Start with Books 1 and 2 and Bridge 1, since their definitions control what can be derived later. Audit the F1–F19 equation family as a distributed dependency graph across Books 2–7 and Bridges 2–6 rather than forcing all field equations into one chapter. The complete field-equation proof ladder remains a unified index across books.
+
+### Corpus integrity
+
+The original historical DOCX files remain authoritative historical sources. Imported text sidecars are only reading aids. Do not silently rewrite, abridge, or overwrite historical source files. Mathematical corrections go in contemporary derivations and the reconciliation ledger. No book's current contents are claimed to be exhaustive yet.
