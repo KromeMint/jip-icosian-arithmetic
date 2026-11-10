@@ -24,3 +24,10 @@ New complete proofs and derivations belong in this book whenever the work materi
 - [Native Arithmetic](../../../corpus/FOUNDATION_0_NATIVE_ARITHMETIC.md)
 
 These linked documents have not yet been reconciled into a complete unabridged edition.
+
+## Native foundational chapters — 2026-11-10
+
+- [Golden directed-edge continuation: complete proof](chapters/NATIVE_GOLDEN_CONTINUATION.md) — exact 144 ten-cycles, preserved pair form, ancestor/self/child identity and 72 reversal-paired cycles.
+- [Native golden error signatures: complete proof](chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md) — signed-binomial damage wedge, golden three-value residual and exact error-support calculation.
+
+These chapters are deliberately **reproduced in full in every relevant book and Bridge I**. The complete text, not a cross-book link, carries the mathematical proof. No physical identification or hardware model is assumed by their inclusion.
