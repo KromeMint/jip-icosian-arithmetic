@@ -18,7 +18,7 @@ A separate numerical diagonalization of the **exactly constructed** adjacency ma
 
 An independent exact checker also verifies the R29a within-pair construction: 30 order-four elements, 120 ordered orthogonal pairs, all 120 constructed `w=(-1+e_A+e_B+e_Ae_B)/2` present in 2I and satisfying `w³=1`; the outputs comprise 20 distinct elements of multiplicity 6 each. Its tilt is `arcsin(1/√3)` by orthogonality of the imaginary triple. This **recovers an important full construction** otherwise easy to lose when only the later phase expression is retained.
 
-An explicit exact triangle verifies that the proper transport product telescopes to identity while the forward index product has real part `φ/2`, yielding a 72° SO(3) rotation. All triangle/edge-link exhaustive transport products have NOT yet been independently reproduced in this audit.
+An explicit exact triangle verifies that the proper transport product telescopes to identity while the forward index product has real part `φ/2`, yielding a 72° SO(3) rotation. Additionally, an exact exhaustive check of **all 720 five-link cycles** confirms each edge has five common neighbors forming a 5-cycle, every properly ordered holonomy equals the identity and each index-ordered product has real part exactly −1/2. The canonical tangent SO(3) angle therefore has magnitude 120°. This removes the earlier outstanding five-link census from the reconstruction list.
 
 ## 2. Specific mathematical defects and necessary repairs
 
@@ -95,6 +95,10 @@ F11 gives `(curv_e−Λ)=G_nat ρ̂_e`; the arithmetic identity `G_nat=κ/(1−�
 
 The String Mathematics v6 document tests `T(q)=g₆q` with `g₆=(1−i−j−k)/2` and `g₆³=−1`. Norm conservation follows rigorously from unit-quaternion multiplication, and the order-six closure follows from the chosen element. The additional identification of that selected `g₆` with the **unique string-derived three-order transform** requires an explicit construction from the direct/comparative string operations, or a criterion selecting it. Restore the v5 alternative quaternion encodings (scalar role A–D) rather than silently treating one choice as inevitable.
 
+### A-10 — Early First Principles branch does not imply additivity for arbitrary intermediate states
+
+The older logarithmic distinguishability construction includes an additive chain law. For arbitrary normalized vectors, this is false without a special composition or conditional-independence assumption. Let p=r=(1,0), q=(1,1)/√2: then I(p,r)=0 while I(p,q)+I(q,r)=2 bits for I=−log₂|⟨.,.⟩|². Tensor-product additivity still holds. The original proof is archived for scoped recovery (see EARLY_FIRST_PRINCIPLES_AUDIT.md).
+
 ## 3. Field-equation proof dependency matrix — first pass
 
 This matrix describes what the existing sources supply and what this audit independently checked; it does NOT assign external judgments about scientific terminology.
@@ -106,7 +110,7 @@ This matrix describes what the existing sources supply and what this audit indep
 | F3 relaxation/time | R6–R9 | shell depths and nontrivial eigenvalue checked; cross-scale dynamics need standalone map |
 | F4 generation | R10 | 40 disjoint order-three cycles follow if chosen order-three element acts by left multiplication; recheck operator selection |
 | F5 Clifford/transport | R11 | maintain distinct imaginary-part and full relative-quaternion operators |
-| F6 developments | R12–R13 | exact triangle worked; five-link exhaustive product still owed |
+| F6 developments | R12–R13 | exact triangle worked; **720/720 five-link products independently verified** |
 | F7 radicals/11 | R16–R17 | **printed Chebyshev identity repaired** |
 | F8 colour/flavour | R18–R20 | distinguish complex phase field and real golden field; Lie closure proof needs independent matrix calculation |
 | F9 amplitude quadrature | R24 | C3 trigonometric identity sound; mapping of within-vector norm to amplitude is a separate definition to show |
@@ -135,7 +139,7 @@ This matrix describes what the existing sources supply and what this audit indep
 - Full source-to-source alignment of 141 historical files, **plus** the String Mathematics source branch and later findings.
 - Independent algebraic reconstruction of all R1–R40, every added case, all F1–F19, every operator domain, and counterexample.
 - Canonical symbol glossary including field extensions, product order, Galois versus quaternion conjugation.
-- Rebuilt F6 five-link census, F8 matrix closure, F12 character decomposition, F14 anomaly constraints, F19 belt trichotomy and all newer clock/orientation material.
+- F8 exact matrix closure, F12 character decomposition, F14 multiplet/constraint review, F19 belt trichotomy and all newer clock/orientation material. **F6 five-link census completed in this pass**.
 - Do not move into node ordering, physical plate architecture, or computation until this work has been reconciled.
 
 ## Source map
