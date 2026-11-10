@@ -17,3 +17,10 @@ Supplies [Bridge 2](../../bridges/02-lattice-to-forces/README.md) to Book 3.
 New complete proofs and derivations belong in this book whenever the work materially addresses this domain, **including when the same work appears in another book**. Every such work must be reproduced here with its full definitions, intermediate steps, proof, calculations and necessary context so this book stands alone; cross-book links may be supplemental but must never replace content. List chapter source paths and stable internal proof IDs in the editorial register. The between-domain derivation should also be examined for the relevant bridge. Historical materials are sources, not automatically adopted conclusions.
 
 The chapter table of contents is intentionally provisional. Include overlapping derivations in full wherever they belong, even if they also appear in another book. The editorial registry tracks the copies for synchronized corrections; readers of this book need no other book to follow a proof. Do not claim historical work is reconstructed until its full mathematics is present and audited.
+
+## Native foundational chapters — 2026-11-10
+
+- [Golden directed-edge continuation: complete proof](chapters/NATIVE_GOLDEN_CONTINUATION.md) — exact 144 ten-cycles, preserved pair form, ancestor/self/child identity and 72 reversal-paired cycles.
+- [Native golden error signatures: complete proof](chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md) — signed-binomial damage wedge, golden three-value residual and exact error-support calculation.
+
+These chapters are deliberately **reproduced in full in every relevant book and Bridge I**. The complete text, not a cross-book link, carries the mathematical proof. No physical identification or hardware model is assumed by their inclusion.
