@@ -1,12 +1,14 @@
 # Native nested-loop overlap census: h30, h5, h6, inverse and Galois shadow
 
+> **Clock-definition correction (2026-11-10).** The two-sided map `C_{a,b}(q)=a q b`, `ord(a)=5`, `ord(b)=6`, is a **specific test family / candidate realization** of 30-step carrier permutations. **It is not the definition of the Prime Framework's native clock architecture.** The author's clock model concerns an h30 equatorial band coordinating four distinct clocks, with inverse/orthogonal-shadow relations and nested servicing holonomies; its complete native transition/transport rule remains under reconstruction. All enumerations below are conditional on the explicit `C_{a,b}` construction, never asserted to exhaust the author's clocks. A 30-cycle orbit in `Sym(V)` must also not be confused with an element of order 30 in `2I` or with a particular H12/H24 subgroup. Do not transfer the parameterized census to the four-clock architecture without deriving an exact correspondence.
+
 **Date 2026-11-10.** A full finite enumeration in exact integer-pair golden quaternion arithmetic. The self-contained execution code and raw log are in the current session artifact `holonomy_nested_overlap_2026-11-10.zip`, alongside a more extensive report. This chapter is a **standalone mathematical reference**, repeated inside every materially relevant book and bridge; no imported physical equations or numerical fitting enter its derivation.
 
 ## Construction
 
 Let `V=2I` be the native 120-element group of unit icosian quaternions, defined with coordinates in `Q(φ)`, `φ²=φ+1`. A cyclic ring of size `k` is the **unoriented vertex support** `gH` or `Hg`, where `H=⟨h⟩≤V` and `ord(h)=k`, `k∈{5,6}`. The six order-5 subgroups produce **144 distinct h5 ring supports**, and the ten order-6 subgroups produce **200 distinct h6 supports**. The families of all left and all right coset **supports are identical**, although orientation and chosen generators can differ. Quaternion inversion maps each of these ring families to itself.
 
-The primary clock under examination is `C(q)=a q b` with `ord(a)=5`, `ord(b)=6`. Across all 480 ordered choices, there are four 30-step circuits per choice: 1920 parameterized circuits, or **240 distinct unordered 30-vertex supports**. The census exhausts this particular h30 family but does not exhaust all closed graph walks.
+The two-sided candidate primary permutation under examination is `C(q)=a q b` with `ord(a)=5`, `ord(b)=6`. Across all 480 ordered choices, there are four 30-step circuits per choice: 1920 parameterized circuits, or **240 distinct unordered 30-vertex supports**. The census exhausts this particular h30 family but does not exhaust all closed graph walks.
 
 An overlap count `|A∩B|` means shared quaternion **vertices**, not a common directed edge or a proven physical interaction.
 
