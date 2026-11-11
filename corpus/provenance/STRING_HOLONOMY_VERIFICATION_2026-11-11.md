@@ -39,7 +39,7 @@ Run `./RUN_ALL.sh` in an isolated copy of these files, with `PYTHONHASHSEED=0` a
 | `verification_summary.json` | `87fc79e2bf6f15be31afc6008115184e47aa0c76fcd8430fd3b86f3904c2e3a0` |
 | `interface_23_cycle_witness.csv` | `05a4dfc18dfd327aea7d4f1d0c718a1586ef81b530a03a257a1de75cfb46bff2` |
 
-All 17 fixed research payloads have individually recorded SHA-256 fingerprints in `SHA256SUMS.txt`. The ZIP archive contains the manifest, hash ledger, both audit programs and logs, both exact quaternion implementations, and complete standalone research chapters. Never claim numerical agreement in place of the formal proofs written in the chapters.
+All 22 fixed research payloads have individually recorded SHA-256 fingerprints in `SHA256SUMS.txt`. The ZIP archive contains the manifest, hash ledger, both audit programs and logs, both exact quaternion implementations, and complete standalone research chapters. Never claim numerical agreement in place of the formal proofs written in the chapters.
 
 ## Boundaries
 
@@ -47,3 +47,14 @@ All 17 fixed research payloads have individually recorded SHA-256 fingerprints i
 - All 23 interface holonomies are mathematically allowed for the specified abstract gluing; none is claimed observed in hardware or physically mandated.
 - Galois σ is an algebraic automorphism into the conjugate carrier, but it is **not** an intrinsic-nearest-edge graph automorphism between the two metric carriers; do not promote an edge transport theorem for model S to model M.
 - The sign pair recurrence in the quotient lift, the author's sign trit and a physics charge/force are three different potential objects until proved otherwise.
+## Supplementary full-path reproducibility
+
+The initial 23-cycle CSV listed **lengths only**, insufficient as an explicit ordered path witness. This gap was repaired without changing the original mathematical theorems or their verification oracles.
+
+- `export_full_interface_routes.py` independently re-executes the exact validated graph construction and emits all path vertices, their orientation order, the original, intrinsic-nearest shadow and Galois-transferred shadow routes for every one of the 23 interface loops.
+- `canonical_full_coordinate_216.csv` records all 216 exact doubled-golden quaternion IDs and original/shadow/core flags, never assuming the hardware's 1–120 numbering.
+- `explicit_23_oriented_interface_routes.csv` contains all 23 ordered paths and their two complete cross-carrier loop variations.
+- `integral_23x23_cocycle_pairing.csv` explicitly lists all 529 integer pairings, which form `I_23` exactly.
+- `explicit_routes_verification.log` records three successful exact export gates. The exporter shares Audit A's mathematical graph construction and is **not** counted as a third independently written quaternion implementation.
+
+The clean-copy run reproduces eight generated files byte-for-byte: two original verifier logs, the new exporter log, `verification_summary.json`, the initial short CSV and all three complete new CSVs. The complete release archive now contains 24 files, with 22 payload SHA-256 entries and ZIP integrity verified. Updated archive SHA-256: `3c9e3113c01d8e6bd703519882c04944b9a3cc65e208c8b54f7e527181e504fd`. The release contains the exporter source and its verified original-output files.
