@@ -115,3 +115,71 @@ print("PASS: typed original/shadow alternation yields two native ticks")
 print("PASS: 24 shared vertices: six clock-rule agreements, eighteen splits")
 print("PASS: six agreement nodes = (-j)<(1+i+j+k)/2>, an exact H6 coset")
 print("SAFE CORE:",[tuple(v[0] for v in q) for q in safe])
+
+# Four exact relative-transport classes, not simply a 6/18 split.
+# qgmul is the native golden-pair quaternion product; qmul above handles
+# rational core points and H6 subgroup/cosets only.
+def qgmul(u,v):
+    a,b,c,d=u; e,f,g,h=v
+    return (sub(sub(sub(mul(a,e),mul(b,f)),mul(c,g)),mul(d,h)),
+            sub(add(add(mul(a,f),mul(b,e)),mul(c,h)),mul(d,g)),
+            add(sub(add(mul(a,g),mul(c,e)),mul(b,h)),mul(d,f)),
+            add(sub(add(mul(a,h),mul(b,g)),mul(c,f)),mul(d,e)))
+def qgconj(q): return (q[0],neg(q[1]),neg(q[2]),neg(q[3]))
+def lift(q): return tuple((x,F(0)) for x in q)
+def relative(q):return qgmul(apply(Cs,q),qgconj(apply(C,q)))
+def qgscale(q,coeff):return tuple(scale(v,coeff) for v in q)
+def dot(u,v):return qgmul(qgconj(u),v)[0]
+
+subgroup=set(powers[:6])
+representatives={
+    "1":unit,
+    "i":(F(0),F(1),F(0),F(0)),
+    "j":(F(0),F(0),F(1),F(0)),
+    "k":(F(0),F(0),F(0),F(1))}
+cosets={name:{lift(qmul(r,g)) for g in subgroup}
+        for name,r in representatives.items()}
+assert len(set().union(*cosets.values()))==24
+assert sum(len(v) for v in cosets.values())==24
+transports={}
+for name,coset in cosets.items():
+    values={relative(q) for q in coset}
+    assert len(values)==1, ("nonconstant relative transport",name)
+    transports[name]=values.pop()
+    for q in coset:
+        assert apply(Cs,q)==qgmul(transports[name],apply(C,q))
+assert transports["j"]==(O,Z,Z,Z)
+assert len(set(transports.values()))==4
+for name,r in transports.items():
+    assert qgmul(r,qgconj(r))==(O,Z,Z,Z)
+    if name!="j": assert r[0]==scale(O,F(-1,4))
+for name,r in transports.items():
+    for name2,r2 in transports.items():
+        assert dot(r,r2)==(O if name==name2 else scale(O,F(-1,4)))
+# The generator commutator explains the coset constancy:
+# R(q) = sig(g5) q D q^-1 g5^-1, D=sig(g6) g6^-1.
+D=qgmul(tuple(sigma(c) for c in g6),qgconj(g6))
+hpair=lift(h)
+assert qgmul(hpair,D)==qgmul(D,hpair)
+for q in K:
+    g5sig=tuple(sigma(z) for z in g5)
+    assert relative(q)==qgmul(
+        qgmul(qgmul(g5sig,q),D),qgmul(qgconj(q),qgconj(g5)))
+# Four equally separated unit transport quaternions have one canonical
+# fifth completion on the unit S^3, as a regular 4-simplex.
+rs=list(transports.values())
+fifth=tuple(neg(add(add(rs[0][i],rs[1][i]),
+                    add(rs[2][i],rs[3][i]))) for i in range(4))
+assert qgmul(fifth,qgconj(fifth))==(O,Z,Z,Z)
+assert all(dot(fifth,r)==scale(O,F(-1,4)) for r in rs)
+# Every nonidentity transport has infinite multiplicative order:
+# complex trace 2 Re(r)=-1/2 is a rational non-algebraic-integer.
+# This does not imply a finite native carrier has an infinite orbit.
+print("PASS: original/shadow relative transports partition 24 into four exact H6 cosets")
+print("PASS: each coset has one exact constant relative unit quaternion")
+print("PASS: H6 commutes with D=sigma(g6)*conj(g6), explaining coset invariance")
+print("PASS: four relative quaternions pairwise overlap -1/4")
+print("PASS: unique fifth regular-4-simplex completion, native golden coefficients")
+for name in ("1","i","j","k"):
+    print("TRANSPORT",name,transports[name])
+print("FIFTH COMPLETION",fifth)
