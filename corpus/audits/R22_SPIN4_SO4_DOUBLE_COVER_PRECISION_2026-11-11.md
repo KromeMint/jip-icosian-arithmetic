@@ -30,6 +30,6 @@ The project's `C=L_g5 R_g6` uses `R_b` rather than `R_{b^{-1}}`, which changes t
 
 ### Internal compatibility check
 
-This exact central kernel is responsible for the distinction between the sign-bearing original quaternion clock (`C^15=-I`, full period 30) and its action on antisymmetric bilinear forms (period 15). Under `q -> -q`, any bilinear two-form returns to its original value.
+There are **two related but distinct central quotients** here. The Spin(4)→SO(4) kernel is the diagonal pair `{(1,1),(-1,-1)}`, which acts as `+I` on quaternions. The adjoint/two-form action of **SO(4)** has its own kernel `{+I,-I}`. In particular, `(-1,+1)` in `Spin(4)` maps to `-I` in `SO(4)` (not to the identity), but becomes invisible when acting on bilinear two-forms. It is **this second quotient**, not the diagonal Spin(4) kernel, that explains why the sign-bearing quaternion clock has `C^15=-I` and order 30 while its bivector action has order 15.
 
 **Disposition:** correct a shorthand identity in R22; retain its genuine mathematical `3+3` decomposition. This isn't an extra axiom or an unexplained physical degree of freedom. The author's original Proof Ladder is not overwritten.
