@@ -31,17 +31,19 @@ assert s.factor_list(f,extension=s.sqrt(5))[1][0][1]==1
 assert len(s.factor_list(f,extension=s.sqrt(5))[1])==1
 assert s.simplify(3*(3-phi)*3*(3-(1-phi))-45)==0
 
-# Exact factor comparison to the primitive 30th roots:
-# +/-7, +/-13 belong to f; +/-1, +/-11 belong to sigma(f).
-def root_pair_poly(n):
-    return s.expand((x-s.exp(2*s.pi*s.I*n/30))*
-                    (x-s.exp(-2*s.pi*s.I*n/30)))
-assert s.simplify(
-    s.expand(root_pair_poly(7)*root_pair_poly(13))-f
-)==0
-assert s.simplify(
-    s.expand(root_pair_poly(1)*root_pair_poly(11))-fs
-)==0
+# Exact plane-trace factorizations; no floating-point root matching.
+disc=s.sqrt(3*(3-phi))
+disc_shadow=s.sqrt(3*(2+phi))
+tr_orig=(-phi/2+disc/2, -phi/2-disc/2)
+tr_shadow=((phi-1)/2+disc_shadow/2, (phi-1)/2-disc_shadow/2)
+def pair_factor(traces):
+    return s.expand((x*x-traces[0]*x+1)*(x*x-traces[1]*x+1))
+assert s.simplify(pair_factor(tr_orig)-f)==0
+assert s.simplify(pair_factor(tr_shadow)-fs)==0
+assert s.simplify(tr_orig[0]-2*s.cos(7*s.pi/15))==0
+assert s.simplify(tr_orig[1]-2*s.cos(13*s.pi/15))==0
+assert s.simplify(tr_shadow[0]-2*s.cos(s.pi/15))==0
+assert s.simplify(tr_shadow[1]-2*s.cos(11*s.pi/15))==0
 print('PASS: original quartic times shadow quartic equals Phi_30')
 print('PASS: original roots +/-7, +/-13; shadow roots +/-1, +/-11')
 print('PASS: both exact order 30, half-period antipodal')
