@@ -50,3 +50,12 @@ The ten-channel geometry therefore has a native anisotropic projection absent fr
 Run: python3 verification/verify_fold_golden_modes_2026_11_11.py . Requires NumPy and the colocated 600-cell generator verification/iam_offset_verification.py. The script checks 43,200 folds, all 3,600 source-pair composites, 1,440 ten-ring averages, five common receivers per edge, round-sphere fold involutions, and the isotropic 12-axis control.
 
 Next, derive the actual native IAM/arbiter edge and scale transport, rather than substituting the smooth-sphere connection. Compare the physical field transport's 4+4+4 eigen/mixing classification, its receiver-mode registration, and its clock offset against the above rigorous geometric control. Actual five-edge graph propagation and five applications of the independent two-sided 30-tick clock are distinct operations.
+
+
+## Exact invertibility: the ten-way fold average retains all three vector degrees of freedom
+Let P=pp^T be the rank-one projection onto the polar axis. Since P²=P,
+
+    T_R = -(I+2P)/5,
+    T_R^(-1) = -5(I-(2/3)P) = -5I+(10/3)P.
+
+The eigenvalues are (-3/5,-1/5,-1/5), so det(T_R)=-3/125, rank(T_R)=3 and its Euclidean spectral condition number is exactly 3. Thus this precisely defined collective linear fold **has no mathematical nullspace**: it is information-preserving in the sense of an invertible exact map, despite attenuation of its Euclidean amplitudes. It is not an energy-preserving orthogonal map; inversion amplifies transverse measurement/roundoff errors by 5. The claim does not extend automatically to physical retention through finite precision, noise, nonlinear gating, or unmodeled projection.
