@@ -51,7 +51,7 @@ Thus the six-dimensional clock action is block diagonal: one `3×3` exact golden
 S=\begin{pmatrix}
  \varphi/2&(\varphi-1)/2&-1/2\\
  (\varphi-1)/2&1/2&\varphi/2\\
- 1/2&-\varphi/2&- (\varphi-1)/2
+ 1/2&-\varphi/2&(\varphi-1)/2
 \end{pmatrix},
 \qquad
 D=\begin{pmatrix}
