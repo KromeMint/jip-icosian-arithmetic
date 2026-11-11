@@ -83,3 +83,16 @@ print('PASS 8 triples, 6 quadruples, 3 octets, and 3 balanced 12+12 cuts')
 print('PASS no subgroup of order 12; all 4x3 H6/Q8 intersections antipodal pairs')
 print('PASS three orthogonal binary cuts, chi_i*chi_j=chi_k')
 print('PASS left Q8 sign flips and left h cyclic permutation of the three cuts')
+
+# 24 Hurwitz group acts on four six-vertex classes via A4, not a 12-subgroup.
+labels=('1','i','j','k')
+action={}
+for g in core:
+ action[g]=tuple(labels.index(next(t for t,B in rows.items()
+                if frozenset(mul(g,x) for x in rows[src])==B))
+                for src in labels)
+assert len(set(action.values()))==12
+assert {g for g,perm in action.items() if perm==(0,1,2,3)}=={one,negative(one)}
+assert all(sum(perm[a]>perm[b] for a in range(4)
+               for b in range(a+1,4))%2==0 for perm in action.values())
+print('PASS quotient action on 4 H6 classes is A4, kernel {+1,-1}')
