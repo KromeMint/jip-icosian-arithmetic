@@ -70,3 +70,10 @@ In one representative selection of native a(order5), b(order6), the *global perm
 5. For the original physical model, next find the exact A2c apply/agree/arbiter state update and the typed map `rho_e -> rhohat_e -> curv_e`; test the resulting nonlinear rule for sign, positivity, locality, source response and whether it preserves/annihilates the 25 quintet and six directed edge-flow modes.
 
 Reproducibility: conversation scripts `iam_field_commuter_comparison_2026_11_11.py` and `iam_reversible_causal_commuter_2026_11_11.py`, executing against the previously constructed native 600-cell independent regenerators. The project repository's separate exact edge Hodge verifier and quintet/Dic5 bridge provide independent algebraic witnesses.
+
+## G. Conditional new composite 60-tick arithmetic return (NOT a detected physical clock)
+On the 60-ray temporal-quintet space, the actual global arithmetic clock C has exact order 15, not merely a divisor of 15. This was tested by the exact integer quintet numerator Q5: C^k Q5 ≠ Q5 for k=1,3,5, whereas C^15 Q5=Q5. The clock permutation commutes with Q5 as required.
+
+On that SAME 25-dimensional sector, the proposed reversible two-slice neighbor recurrence has P=A600/12=0, so its doubled temporal action is W(x,z)=(-z,x), of exact order four. Because the global clock commutes with P and acts on both time slices, C and W commute. Their orders 15 and four are coprime, hence the composite action (CW) has **exact order lcm(15,4)=60** on the doubled quintet sector.
+
+This produces a mathematically explicit group-wide/nested **60-step arithmetic cycle**, but it is CONDITIONAL on choosing the new two-slice wave commuter. The coincidence between the period 60 and number of antipodal pairs 60 does not by itself make the candidate the native physical clock; nor does it imply each of the 60 ray addresses is visited once in that orbit. A physical claim would require the actual field update to supply W and correct registered observables.
