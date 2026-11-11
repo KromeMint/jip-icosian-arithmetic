@@ -53,3 +53,16 @@ This is a genuine full global reachability theorem, not a claim that any particu
 The temporal-quintet projector Pi5, being a spectral central group-algebra operator on the 60-ray quotient, is equivariant under right translations (and hence the generated global/subsystem transport), and its 25-dimensional range remains well-defined regardless of which moving 5×6×2 chart is used. However Pi5 alone has rank 25 and cannot carry or reconstruct all 60 arbitrary even coordinates, much less all 120 signed coordinates. Exact full information reconstruction needs the even+odd C4 interfaces and fixed orientation convention as in the monograph.
 
 **Interpretation boundary:** Group generation, 15/30 address return, nontrivial commutator, and moving-chart covariance are proved for chosen native algebraic operators. Identifying the generator pair or their commutator with IAM's actual field transport, nonlinear arbiter, or a dynamical physical self-return requires additional tests. No new storage capacity is created by the 60-address sewing.
+
+## 6. Crucial quintet closure: 5 fixed plus 20 moving under either commutator family
+Let K be the nontrivial commutator permutation on the 60-ray quotient, with projective order m=3 or m=5. The orthogonality adjacency A_perp is preserved under global left and right group translations, so the polynomial Pi5=A_perp(A_perp+5I)(15I-A_perp)/288 commutes with K:
+    K Pi5 = Pi5 K.
+This implies that the 25-dimensional arithmetic quintet sector is an **invariant subsystem under the independently generated commutator holonomy**, despite K not being the identity.
+
+Define the K-invariant average P_K=(I+K+...+K^(m-1))/m. An exhaustive 60-ray check verifies
+    trace(Pi5 P_K)=5,       rank(Pi5)=25,
+so the **quintet splits into 5 stationary and 20 nonstationary dimensions** under each nontrivial commutator family, projective order three or five.
+
+Independent representation explanation: the 60-ray regular A5 carrier includes five copies of the 5-dimensional irreducible. In each copy the fixed subspace of either a 3-cycle or 5-cycle has dimension one: for order 3, chi5(identity)=5 and chi5(order3)=-1, giving (5-1-1)/3=1; for order 5, chi5(order5)=0, giving (5+0+0+0+0)/5=1. Multiplying by five copies gives five stationary quintet dimensions and twenty moving ones.
+
+This is the **direct mathematical match** between the global/subsystem commutator and the temporal quintet. Pi5 is not the whole 60-address sewing; it is a 25-dimensional invariant arithmetic register on which the nontrivial sewn holonomy acts faithfully. No assertion of physical field energy or fundamental force is made.
