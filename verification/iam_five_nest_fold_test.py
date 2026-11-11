@@ -40,3 +40,30 @@ print('projected squared up/epsilon:',norm_projected_squared(U)/999**2)
 print('projected squared difference/epsilon:',norm_projected_squared(D-U)/999**2)
 print('CAUTION: these series assume 5 clock-phase shifts for each scale nest.')
 print('Five-hop adjacency transport is independent of the two-sided clock.')
+
+
+# Directed first moments give an independent and geometrically interpretable
+# C3 offset control without group-algebra convolution.
+V=d['V']; phi=d['phi']; M=d['M']; inv=d['inv']; g6=d['g6']; I=d['I']
+neighbors=[i for i in range(120) if abs(V[i,0]-phi/2)<1e-8]
+g=I
+directions=[]
+for phase in range(3):
+ if phase:g=M[g,g6]
+ phase_vectors=[]
+ for p in neighbors:
+  h=M[M[inv[g],p],g]
+  v=V[h,1:]
+  phase_vectors.append(v/np.linalg.norm(v))
+ directions.append(np.array(phase_vectors))
+for pidx in range(12):
+ ps=[directions[t][pidx] for t in range(3)]
+ assert max(np.linalg.norm(ps[t]-ps[(t+1)%3]) for t in range(3))>1e-5
+ s=ps[0]@ps[1]
+ assert abs(abs(s)-1/np.sqrt(5))<1e-9
+ assert abs(ps[0]@ps[2]-s)<1e-9
+ assert abs(ps[1]@ps[2]-s)<1e-9
+ print('pole',pidx,'off-phase dot',round(float(s),9),'directed U-D residual',
+       round(float(np.linalg.norm((ps[0]-ps[1])/np.sqrt(5))),9))
+print('PASS: each of 12 pole choices has 3 distinct relative phases and dot ±1/sqrt5.')
+print('C3 zero at same phase occurs also in signed first moments, independent of convolution.')
