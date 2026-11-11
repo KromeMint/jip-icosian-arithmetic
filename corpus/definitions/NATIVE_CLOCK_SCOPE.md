@@ -34,3 +34,10 @@
 ## Correction policy
 
 All prior references to the two-sided map as **the** native primary clock or **the** four-clock structure were editorial overreach. The accompanying exact calculations remain valid **conditional on the specified map**. This correction is incorporated directly into each standalone mathematical chapter rather than requiring the reader to consult this file. No imported physical assumptions, fitting, normalization, or mass–energy equivalence enter.
+
+
+## Physics-first priority correction — 2026-11-11
+
+**The natural clock cannot be selected from geometric orbit counts alone.** The complete physics-first no-go proof is at [Physics-first natural-ordering audit](../audits/PHYSICS_FIRST_NATURAL_ORDERING_SELECTION_2026-11-11.md). The six H24-derived candidate orientations remain valid mathematical test configurations but are not yet the author's physically selected order. The 720 native edge-link five-cycles force local cyclic adjacency only up to reversal; F6's 72°/120° magnitude is direction-blind. All six candidates commute with the F3 nearest-neighbor walk and preserve the nine spectral classes; their pure-clock observations confined to the 24 shared core sites are identical at all ticks. The net current from the F3 symmetric walk is a gradient, not a circulating edge field. The 23 abstract original/shadow interface cycles carry trivial *proper F5 holonomy* without a separately defined seam connection.
+
+**Required new physics:** source-typed, orientation-sensitive, defect-bearing or edge-level observable with independent physical input/registration, including the actual temporal transport law and any cross-scale seam map. Select only an equivalence class that survives a discriminating held-out physical test; do not import F11's vacuum-zero density or the asserted BR-8 B1 map as evidence of a preferred clock. Historical primary source documents and Part IV conditional group theorems remain unchanged.
