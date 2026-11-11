@@ -41,7 +41,7 @@ F_up   / ε = (10 B + A)/999
 (F_down − F_up)/ε = (A−B)/111.
 ```
 
-Derivation: the repeating sequence at ℓ=0,1,2,3,... is 0,A,B,0,A,B,... and weights are 10^{−ℓ}. Thus Σ_{m≥0}(A 10^{−(3m+1)}+B 10^{−(3m+2)})=(10A+B)/99.9? Correct evaluation: (A/10+B/100)/(1−1/1000)=(100A+10B)/999. **Attention to indexing:** a second allocation of ε/10 at the source would produce (10A+B)/999 instead. The latter convention was used in the earlier experimental script. Thus the displayed F expressions assume an **extra source-channel factor 1/10** in addition to the 10^{−ℓ} nesting weights. This convention must be kept explicit to avoid a factor-of-ten error.
+Derivation: the repeating sequence at ℓ=0,1,2,3,... is 0,A,B,0,A,B,... and weights are 10^{−ℓ}. Thus Σ_{m≥0}(A 10^{−(3m+1)}+B 10^{−(3m+2)})=(A/10+B/100)/(1−1/1000)=(100A+10B)/999. **Attention to indexing:** a second allocation of ε/10 at the source would produce (10A+B)/999 instead. The latter convention was used in the earlier experimental script. Thus the displayed F expressions assume an **extra source-channel factor 1/10** in addition to the 10^{−ℓ} nesting weights. This convention must be kept explicit to avoid a factor-of-ten error.
 
 With that convention, ⟨Π₅F_down,Π₅F_down⟩/ε² = ⟨Π₅F_up,Π₅F_up⟩/ε² ≈ 0.00034076452161203576 and ⟨Π₅(F_down−F_up),Π₅(F_down−F_up)⟩/ε² ≈ 0.0005951897843789735. These are **model observables**, not measured physical amplitudes.
 
