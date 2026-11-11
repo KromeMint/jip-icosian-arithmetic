@@ -80,3 +80,13 @@ To promote this candidate flow to the native IAM physical connection, we still r
 Run `python3 verification/verify_native_ud_edge_flow.py`. NumPy is required. It constructs 120 H4 unit vertices, computes every direction classification and triangle curl, every shared-pentagon receiving cancellation, integer 12x12 Gram and projector polynomial, and all 17,280 clock covariance comparisons. The starting coordinates are double-precision representations of algebraic golden numbers; all edge-flow coefficient, Gram and incidence assertions are integer after classification. A future purely Z[phi] selector would upgrade the coordinate-based classification to a fully algebraic machine certificate.
 
 **Status:** complete native mathematical candidate with nontrivial divergence/curl and representation behavior; physical field selection and dynamics **open**.
+
+
+## 9. Canonical 2+4 temporal splitting of the six signed edge-flow modes
+The exact six-dimensional clock action has order three, is orthogonal, and has minimal polynomial dividing X³−1. Therefore the **clock-invariant projector** on the flow sector is
+    P_still=(I+C_flow+C_flow²)/3.
+The complementary projector is P_turn=I-P_still. Direct test of the 6x6 signed permutation implementation confirms rank(P_still)=2 and rank(P_turn)=4, with no overlap and sum I. Thus the native edge-flow family has **two stationary real modes and four real rotating modes** (two conjugate complex-frequency pairs) under this representative clock.
+
+The two stationary modes are averages over the two independent C3 orbits of three signed flows. The four rotating modes retain phase-odd information. Equal-phase cancellation is automatic because C_flow³=I, but the stationary subspace need not vanish when a phase-exchange discrepancy vanishes. This is not a physical energy decomposition; the normalization of an IAM energy or density readout has not been derived.
+
+Importantly, this is a *six-dimensional subspace of signed edge circulations*. It does not replace the full 25-dimensional temporal quintet on vertex-register distributions: their dimensions, carrier representations and input types are different, and a physical map between them must be specified.
