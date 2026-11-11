@@ -1,0 +1,203 @@
+# Book I — Complete native String Mathematics: Prime, Base, Fibonacci, golden and ordered comparative calculus
+
+**Research installment, 2026-11-11. Status:** source-faithful terminology; new statements proved below; independent exact computational witnesses in `verify_unified_string_holonomy.py`; no change to historical sources, carrier, four-clock design, physical field equations or RTL. This chapter is independently readable and is intended to be reproduced in full, rather than linked by summary, in each mathematical corpus location. The companion **String Holonomy** chapter states the geometric/transport construction separately.
+
+## 1. Historical nomenclature and dependencies — recover the whole instrument
+
+These definitions follow the preserved *String Mathematics Modules 1–6*, `String_Mathematics_Foundations_v4`, and the separate v5/v6 quaternion studies. **Prime** names a generating String, not a set of prime integers.
+
+1. **Prime String:** choose a set `X`, seed `s` and generator `f:X→X`; set `P_0=s`, `P_(n+1)=f(P_n)`. The regular whole-integer Prime String has `s=0`, `f(x)=x+1`, yielding `P_n=n`. An arbitrary Prime String need not be polynomial, linear or injective.
+2. **Base String:** choose a pointwise base operation `b_k`; set `B_n^(k|f)=b_k(P_n)`. The standard power base `b_k(x)=x^k` on the regular Prime String gives `B_n^k=n^k`. Fibonacci power bases and golden-valued bases are *additional explicitly typed cases*, not replacements for this definition.
+3. **Direct Substring:** unary rule `D_g(S)_n=g(S_n)`; no neighboring index is required.
+4. **Comparative Substring:** rule `C_h(S)_n=h(S_n,S_(n+1),...)`. Difference `b-a`, sum `a+b`, ratio `b/a` and product `ab` are different comparators; higher-arity comparison is permitted.
+5. **Comparative Split:** retain direction/sign and magnitude in separate channels when the domain has a specified order or sign convention. Retaining only `|b-a|` loses the direction; retaining signed difference plus one initial anchor reconstructs the parent. The ordering of golden numbers is inherited from their real embedding when needed; signs are not a universal sign homomorphism on quaternion `2I`.
+6. **String Tree:** iterated descendants under a *named* comparator; depth means number of comparator applications. **Root String**, **Terminator** and **Ghost Strings** are defined relative to the chosen comparator. They are **not synonyms for an arbitrary recurrence annihilator**.
+7. **Representation:** a positional register in radix `r` is an integer-coefficient list `(d_0,...,d_m)` evaluated by `V_r(d)=Σd_j r^j`. Signed digits and deferred carrying are representation operations, not automatically a claim about actual hardware cost.
+
+For ordinary forward comparison write `(ES)_n=S_(n+1)`, `Δ=E-I`, `Σ=E+I`, `D_r=E-r` for central scalar `r`. The Fibonacci three-input comparison is `C_F(E)=E²-E-I`. In quaternion-valued Strings coefficients must remain central for these polynomial factorizations; all products of quaternion-valued inputs retain their given order.
+
+**Exact boundary of the vocabulary:** Module 5 calls a constant product-lineage result `1` a *multiplicative* termination; Module 1 calls the all-zero difference child of a constant Root a Terminator. Their respective identity elements differ. Do not silently interchange them.
+
+## 2. Polynomial Root theorem and exact ancestry reconstruction
+
+For the regular Prime String `P_n=n`, define `B_n^k=n^k`, `k≥0`. Then
+
+`Δ^k B_n^k=k!`, `Δ^(k+1) B_n^k=0` and every deeper descendant vanishes. These are **Root**, **Terminator**, and **Ghost** respectively for the ordinary-difference comparator.
+
+**Proof:** `(n+1)^m-n^m` has degree `m-1` and leading coefficient `m`, by expanding the binomial. Starting from leading coefficient 1 and repeating `k` times gives `k!`; the next difference of a constant is zero. For `k=0`, the Root is the constant base `1` and its first difference is zero. The proof extends to polynomial coefficients in any characteristic-zero field and to componentwise quaternion additive Strings.
+
+**Complete finite-difference comparison:** binomial expansion of `(E-I)^j` gives
+
+`Δ^jS_n = Σ_(r=0)^j (-1)^(j-r) binom(j,r) S_(n+r)`.
+
+The identity `Δ binom(n,j)=binom(n,j-1)` proves the Newton reconstruction formula
+
+`S_n = Σ_(j=0)^k binom(n,j) Δ^jS_0`
+
+for every polynomial String of degree at most `k`. Hence the `k+1` **left-edge** entries determine the entire tree. Without a degree/recurrence promise a finite prefix does not determine a unique continuation: arbitrary changes after the observed prefix preserve it exactly.
+
+A general monic recurrence `C(E)S=0` of degree `d` instead requires `d` consecutive initial output samples for generic forward reconstruction; a *particular generator plus its source seeds* may encode those values more compactly. Backward reconstruction over the ring requires an invertible constant coefficient `c_0`; over a field `c_0≠0` suffices.
+
+## 3. Golden coefficient ring and the exact Fibonacci step
+
+Let `φ²=φ+1`, `ψ=1-φ`, `R=Z[φ]`. Write `[a,b]=a+bφ` with integer lanes. Exact operations are
+
+```
+[a,b]+[c,d]=[a+c,b+d]
+[a,b][c,d]=[ac+bd,ad+bc+bd]
+φ[a,b]=[b,a+b]
+φ^(-1)[a,b]=[b-a,a]
+σ[a,b]=[a+b,-b]
+N_R([a,b])=a²+ab-b².
+```
+
+The pair representation is unique because `φ` is irrational. Golden conjugation `σ` is a ring automorphism; golden norm is multiplicative. Inversion is `x^(-1)=σ(x)/N_R(x)` for `x≠0` in `Q(φ)`. It stays in `R` **exactly when** `N_R(x)=±1`; arbitrary division introduces rational denominators and is not an automatically free native lane operation. The signed/primitive binary address of a pair, its ring norm, its quaternion norm and a physical magnitude are separate types. For carrier vertices use exact doubled-golden quaternion coordinates; dyadic scales must be tracked and not silently truncated.
+
+The register map `T[a,b]=[b,a+b]` has `det(T)=-1` and inverse `T^(-1)[a,b]=[b-a,a]`. Induction gives
+
+`φ^n=F_(n-1)+F_n φ` for `n≥1` with `F_0=0,F_1=1`.
+
+For the historical two-seed Fibonacci String
+
+`S_n(a,b)=bF_(n-2)+aF_(n-1)φ` (`n≥2`),
+
+we have `S_2=aφ`, `S_3=b+aφ`, and `S_(n+2)=S_(n+1)+S_n` for **all seeds in the declared additive coefficient domain**. With nonzero *integer* seeds the **componentwise seeded coordinates** `[bF_(n-2),aF_(n-1)]` normalize to `[F_(n-2),F_(n-1)]`, the coordinates of `φ^(n-1)`; this is **not scalar division by a two-component seed**. With general golden seeds the two terms remain **tagged seed channels**, because multiplying coefficients by arbitrary golden seeds mixes the canonical basis lanes. With zero seeds, unnormalized recurrence still makes sense but invertible seed normalization does not.
+
+**Counterexample to a common conflation:** `a=2,b=3` gives `S_3=3+2φ`, `S_4=3+4φ`, whereas `φS_3=2+5φ`. Therefore a generic raw seeded Fibonacci String is not an exact φ-multiplication orbit. The normalized coordinate orbit and the raw String are two well-defined, *different* computations.
+
+## 4. The tuned and higher comparative operators
+
+The characteristic identity
+
+`E²-E-I=(E-φ)(E-ψ)`
+
+holds on `Q(φ)`-valued Strings and quaternion-valued Strings with the scalar roots acting centrally; both factors commute. For `r≠0` and polynomial `g(n)` of degree `d`, the tuned difference obeys
+
+`(E-r)^h(g(n)r^n)=r^(n+h)Δ^h g(n)`.
+
+The proof is one substitution `E[g(n)r^n]=r^(n+1)g(n+1)` followed by induction. Thus `(E-r)^(d+1)` annihilates `g(n)r^n`, while `(E-r)^d` is nonzero if the leading coefficient is nonzero. The **ordinary** difference is only the tuning `r=1`. The **sum** comparison is the tuning `r=-1`. A ratio comparator, logarithmic bridge or division is valid only on its specified domain; logarithms do not automatically extend through zero, negative real numbers or noncommutative quaternion multiplication.
+
+For Fibonacci, `ΔF_n=F_(n-1)` when indexing is continued to `F_(-1)=1`, so no finite ordinary-difference depth terminates a nonzero Fibonacci String. But `(E²-E-I)F=0` terminates it *in one application under the three-input recurrence comparator*. This is exactly Module 3's distinction between different String Trees, not a contradiction.
+
+### 4.1 The exact Fibonacci-to-φ ratio lineage (historical Module 2)
+
+For `n≥1`, the ratio String is defined because `F_n≠0`. Its relation to the golden root is **exact**, not a numerical limit claim:
+
+`F_(n+1) - φ F_n = ψ^n = (-1)^n φ^(-n)`.
+
+**Proof:** substitute `F_n=(φ^n-ψ^n)/(φ-ψ)` and use `φ+ψ=1` to cancel the φ mode. Divide by the nonzero `F_n` to obtain the historical Module 2 gap
+
+`F_(n+1)/F_n - φ = (-1)^n / (φ^n F_n)`.
+
+Because this difference is nonzero for every finite `n≥1`, the Fibonacci ratio lineage approaches φ but does **not** reach a constant ratio at any finite tick. Eliminating φ from the comparison using `φ²-φ-1=0` gives a purely integer Cassini residual:
+
+`(F_(n+1)/F_n)² - F_(n+1)/F_n - 1 = (-1)^n/F_n²`.
+
+**Proof:** multiply by `F_n²` and rewrite the numerator as `F_(n+1)F_(n-1)-F_n²=(-1)^n`. This is the exact integer bridge between the ratio String, the golden polynomial, and determinant sign of the Fibonacci companion. Neither result requires floating-point approximation. The independent audit checks all 44 indices `n=1..44`.
+
+### 4.2 The temporal predecessor/current/child comparison
+
+For an additive Fibonacci String `s_(n+1)=s_n+s_(n-1)` over any abelian additive group,
+
+`T_n=s_(n-1)+s_n+s_(n+1)=2s_(n+1)`.
+
+This is a three-sample comparative substring, not a claim that the three **signs** of the samples form an intrinsic trit. If directions or magnitudes are discarded, reconstructibility changes. For quaternion-valued Fibonacci **additive** Strings the sum remains valid componentwise; for ordered **multiplicative** Fibonacci words, substituting quaternion multiplication for the plus signs is generally invalid. The covariant counterpart must transport all three samples into one fiber and is proved in the String Holonomy chapter.
+
+## 5. Integer-only k-factor symmetric-power calculus
+
+Let `x_n^(1),...,x_n^(k)` be independently seeded Fibonacci-recursive Strings with values in any **associative ring** (including ordered quaternion values). Define the ordered pointwise product `z_n=x_n^(1) ... x_n^(k)`. Its guaranteed monic integer annihilator `C_k(E)` has degree `k+1`, **or less if nonzero modes cancel**.
+
+**Proof without evaluating φ:** for `m≥0`, the Fibonacci addition formula gives each factor
+
+`x_(n+m)^(i)=F_(m-1) x_n^(i)+F_m x_(n+1)^(i)` (take `F_(-1)=1`).
+
+Expand the ordered product by distributivity. For each `j`, collect the ordered words choosing exactly `j` successor factors; denote their sum by `W_j(n)`. Then
+
+`z_(n+m)=Σ_(j=0)^k F_(m-1)^(k-j) F_m^j W_j(n)`.
+
+All coefficients are central ordinary integers, so no quaternion factors were interchanged. The `k+1` scalar monomials in consecutive Fibonacci coefficients form a module invariant under the **integer** companion update `(u,v)→(v,u+v)`. This action is its degree-`k` symmetric-power integer matrix `S_k`. By the characteristic polynomial theorem, `C_k(X)=det(XI-S_k)` annihilates each scalar coefficient sequence, hence annihilates their fixed ordered ring-valued sum `z`.
+
+**Literal-free generator using Lucas integers.** Define `L_0=2,L_1=1,L_(m+2)=L_(m+1)+L_m`. Pairing conjugate modes of `S_k` gives
+
+`Q_(k,j)(X)=X²-(-1)^j L_(k-2j) X+(-1)^k`, `0≤j<k/2`.
+
+Then
+
+```
+C_k(X)= product_j Q_(k,j)(X)                         if k odd,
+C_k(X)= [X-(-1)^(k/2)] product_j Q_(k,j)(X)        if k even.
+```
+
+**Proof of the pairing:** the two paired modes are `φ^(k-j)ψ^j` and `φ^jψ^(k-j)`. Their sum is `(-1)^j L_(k-2j)` and their product is `(-1)^k`, since `φψ=-1`. For even `k` the unpaired middle mode is `(-1)^(k/2)`. This establishes the same integer polynomial as the symmetric-power matrix construction while permitting an actual **integer-only** polynomial generator.
+
+| Product factors `k` | `C_k(X)` (highest coefficient first) |
+|---:|---|
+| 1 | `X²-X-1` |
+| 2 | `X³-2X²-2X+1` |
+| 3 | `X⁴-3X³-6X²+3X+1` |
+| 4 | `X⁵-5X⁴-15X³+15X²+5X-1` |
+| 5 | `X⁶-8X⁵-40X⁴+60X³+40X²-8X-1` |
+| 6 | `X⁷-13X⁶-104X⁵+260X⁴+260X³-104X²-13X+1` |
+
+These are *guaranteed* annihilators. For example, `φ^n ψ^n=(-1)^n` satisfies `E+1`, although the generic two-factor product has cubic annihilator `C_2`; consequently `k+1` is not necessarily the minimal order. Conversely, each mode of `F_n^k` has a nonzero coefficient in its Binet expansion, so all `k+1` distinct characteristic modes occur: `F_n^k` has minimal order `k+1` in characteristic zero. This conclusion uses distinctness of `φ^(k-j)ψ^j` (their ratio step is `ψ/φ=-φ^(-2)`, not a root of unity) and Vandermonde independence.
+
+## 6. The seed/tick coordinate plane and all polynomial diagonals
+
+Define `A(s,t)=sF_t`. Along a fixed seed row `s`, `C_1(E_t)A=0`; in the seed direction `Δ_s²A=0`. On the diagonal `s=t`, however, `D_t=tF_t` obeys
+
+`(E²-E-1)²D=0`;
+
+its exact fourth-order recurrence is `D_(t+4)-2D_(t+3)-D_(t+2)+2D_(t+1)+D_t=0`. It needs four **generic output anchors**, not just the two a fixed-seed Fibonacci row requires, unless its defining `tF_t` formula is retained.
+
+More generally, for nonzero polynomial `g(t)` of degree `d` and `k≥1`, let `z_t=g(t)F_t^k`. Then
+
+`C_k(E)^(d+1) z=0`.
+
+**Proof of minimality:** the `k+1` modes of `F_t^k` are nonzero and distinct; multiplication by `g(t)` gives `g(t)r_j^t`, where the operator `E-r_j` lowers the degree of the polynomial amplitude by exactly one, while `E-s` for `s≠r_j` preserves its leading degree. Every annihilator therefore needs `(E-r_j)^(d+1)` for each `j`. The exact minimal order is `(k+1)(d+1)`. Notice that `(g(t)F_t)^k=g(t)^k F_t^k` generally has different order `(k+1)(kd+1)`.
+
+The difference operator commutes with every constant-coefficient `C(E)`, so `C(E)Δ^h z=0`; **minimal** order may drop when an eigenmode at 1 is removed. At `k=4`, `C_4(E)` has an `(E-1)` factor and the ordinary first difference removes that constant mode. This is a *reduced recurrence*, not a terminating ordinary-difference tree.
+
+## 7. Ordered quaternion Strings, Cassini and commutator comparisons
+
+Use Hamilton order `ij=k`, `ji=-k`, with quaternion coefficients in the central golden ring. For independent Fibonacci-recursive quaternion Strings `x_n,y_n`, their ordered product satisfies
+
+`z_(n+3)-2z_(n+2)-2z_(n+1)+z_n=0`, `z_n=x_n y_n`.
+
+To see why without commutation, write `x=x_n,X=x_(n+1),y=y_n,Y=y_(n+1)`. Then `z_(n+2)=(x+X)(y+Y)=xy+xY+Xy+XY` and `z_(n+3)=(x+2X)(y+2Y)=xy+2xY+2Xy+4XY`. Substituting cancels every *ordered* monomial separately. Thus the pointwise commutator `[x_n,y_n]=x_ny_n-y_nx_n` also has the cubic as a conservative annihilator.
+
+There is an important **exact specialization**: let `X_n=A F_(n-1)+B F_n` for fixed quaternions `A,B`. Then
+
+`[X_n,X_(n+1)]=[A,B](F_(n-1)F_(n+1)-F_n²)=(-1)^n[A,B]`.
+
+This uses Cassini's determinant identity and never swaps `A` with `B`. If `[A,B]≠0`, the commutator String has minimal order one under `E+1`; if the bracket vanishes, the String is identically zero. An ordered product annihilator must never be advertised as the minimal commutator order without a separate proof.
+
+## 8. Two different ways Fibonacci enters exponentiation — and a nonclosure theorem
+
+**Linear golden powers:** `φ^n=[F_(n-1),F_n]` and `φ^(n+2)=φ^(n+1)+φ^n`, so `C_1(E)φ^n=0`. A fixed φ multiplication is the integer transform `T`, with a two-register recurrence.
+
+**Fibonacci-indexed powers:** `Q_n=φ^(F_n)` obeys the **multiplicative** Fibonacci Word
+
+`Q_(n+2)=Q_(n+1)Q_n`, `Q_0=1`, `Q_1=φ`.
+
+It does **not** obey any nonzero finite constant-coefficient linear recurrence. **Proof:** `F_n` grows at least as `c λ^n` for some `λ>1` for sufficiently large `n`, by the positive Fibonacci recurrence. Hence `|Q_n|=φ^(F_n)` grows faster than `M^n` for every fixed `M>0`. But any finite linear recurrence with fixed complex coefficients has a finite-dimensional companion state matrix whose norm grows at most `C M^n` for some `C,M`; this follows inductively from a finite bound on its fixed matrix norm. Contradiction. Thus a **multiplicatively closed String need not be C-finite**.
+
+By contrast, for a finite group `G=2I`, the noncommutative Fibonacci Word `(x,y)→(y,yx)` is a *reversible permutation* of `G²`. Every such orbit is periodic; in the prior complete enumeration, 14,400 ordered pair states split into 784 cycles. A particular periodic **sample-valued** String has some annihilator `E^L-I`, but this says nothing about it satisfying the original two-stage **additive** Fibonacci comparison. A word in an infinite ring and the finite-group word construction are related grammatically but not linearly equivalent.
+
+## 9. The representation, product and reconstruction boundaries
+
+1. **Any arbitrary Prime String:** e.g. `P_0=2, P_(n+1)=P_n²` grows doubly exponentially and lacks a nonzero constant-coefficient linear annihilator. A rule generator is *not* automatically a C-finite recurrence.
+2. **Arbitrary inversion:** exact inverse `σ(x)/N(x)` may leave `Z[φ]`, and reciprocal Strings need not be C-finite. No generic inverse grammar is licensed without a nonzero/unit condition and a separate annihilator proof.
+3. **Primitive positive golden addressing:** the `L(a,b)=(a+b,b)`, `R(a,b)=(a,a+b)` tree uniquely addresses *positive coprime coordinate pairs* from `(1,1)`; signed, zero and nonprimitive pairs require sign, content and other typed fields. It is not a bijection to all golden arithmetic states or a hardware address without a specified mapping.
+4. **Encoding and carrying:** `V_r(d)=Σ d_i r^i` is additive even for signed unnormalized registers; therefore `V_r(Δd)=Δ V_r(d)` componentwise. The historical bounded signed-digit criterion `(r+1)/2 ≤ a ≤ r-1` is the result for the **specified local carry protocol**, not a universal impossibility theorem against all binary addition circuits. Fixed-width overflow requires a separate proof.
+5. **Product costs:** fixed multiplication by `φ` is an add/relabel; an arbitrary product `[a,b][c,d]` contains variable integer products and is not cost-free. An addition-only *steady-state recurrence schedule* may pay initial direct products, wider registers and injection repair costs; only matched synthesis/route measurements can establish an IAM resource advantage.
+6. **Index versus carrier:** `E` is a String index shift, `T` is coefficient-pair multiplication by `φ`, `C` is a selected 600-cell permutation, `σ` is golden Galois, and `q↦-q` is the quaternion antipode. They are **five different operators**, though an explicitly proved intertwiner can relate some of them.
+
+## 10. What the String Holonomy companion proves and leaves open
+
+The companion chapter derives a typed covariant comparator, a **clock-twisted Fibonacci recurrence** `E²-CE-C²`, exact gauge covariance, 23 independent original/shadow interface cycles, the free-group `F_23` interface and an explicit noncommutative spinor-only holonomy with commutator `-1`. It distinguishes the **metric-native shadow** from the **Galois-transported shadow edge graph**; only the latter admits an edge-by-edge σ symmetry. These are new mathematical constructions, not imported physics.
+
+**Proved:** the stated identities and domain qualifications by the derivations above. **Finite verified:** the attached exact scripts check the first 50 golden powers, 16 Fibonacci-indexed power relations, Lucas `C_k` for `k=1..9`, polynomial weights up to degree 3, 11 standard Prime powers, 28 ordered quaternion Cassini placements, 44 exact ratio/Cassini identities, 45 temporal-triple identities, and 41 clock-twisted vector positions. **Open:** production compiler minimality oracle, native four-clock/1080 correspondence, exact injection schedule, finite RTL width and actual routed resource results. **Refuted:** universal linear recurrence for all Prime Strings; equivalence of raw seeded Fibonacci navigation and φ multiplication; identification of Galois with quaternion antipode or the clock's 15-step fold; automatic add-only variable multiplication.
+
+### Source reconciliation
+
+Historical source tree: `corpus/historical_transcriptions/string_mathematics/` and its exact `course_sources/module-1` through `module-6`; previous corpus chapters `BOOK_I_STRING_MATHEMATICS.md`, `BOOK_II_COMPARATIVE_STRING_OPERATORS.md`, `NATIVE_FIBONACCI_COORDINATE_AND_PRODUCT_STRING_CALCULUS.md`, `NATIVE_COMPARATIVE_OPERATOR_CALCULUS` review handoff, `NATIVE_FIBONACCI_TRACE_FIBER_HOLONOMY.md`, and `NATIVE_600_CELL_COMPLETE_OPERATOR_TOOLBOX.md`. **The historical files are neither rewritten nor silently corrected; new derivations and disputed assertions receive separate status/provenance records.**
