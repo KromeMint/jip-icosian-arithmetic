@@ -84,6 +84,18 @@ q_1=-q_0,\qquad q_3=q_0,
 \]
 with \`q_2\` free under the carrier constraints. All six agreed destinations also belong to \`K\`. **This set of six need not be invariant as a set under the next clock step:** safe input and safe output are different conditions; do not invent a six-period orbit from its cardinality.
 
+### The six agreements are one native H6 coset — exact independent closure
+
+Let \`h=(1+i+j+k)/2\` in the Hurwitz 24-cell. Exact multiplication yields \`h³=-1\` and \`h⁶=1\`, so \`H6=<h>\` is a cyclic order-six subgroup. Multiplying the six elements by \`-j\` on the left gives exactly the six previously enumerated agreement coordinates:
+
+\[
+\boxed{K\cap\ker(C-C^\sigma)=(-j)\,\langle(1+i+j+k)/2\rangle.}
+\]
+
+The verification constructs the coset from quaternion multiplication independently of the linear kernel test and compares it as an unordered set, with **6/6 exact equality**.
+
+Thus the 24 Hurwitz points partition into four right cosets of this particular \`H6\`, and precisely one is the original/shadow clock-agreement set. This is not yet proof that this particular \`H6\` is identical to the author's *named* right-service fiber; that requires the exact generator and orientation labels from the hardware clock-family corpus. Nor does an H6-coset label make the six-agreement set itself an invariant six-step orbit under \`C\`.
+
 The remaining 18 shared positions have a real **branch distinction** for these two particular clock rules. A single-valued clock map on the untagged 216-vertex gluing requires an actual seam transport or branch-resolution prescription. Recording sheet/orientation context is one mathematically valid approach, but it must not be silently assumed to be the user's existing 216-node silicon rule. The present result is a constraint to compare with the actual hardware seam description.
 
 ## Audit verdict
