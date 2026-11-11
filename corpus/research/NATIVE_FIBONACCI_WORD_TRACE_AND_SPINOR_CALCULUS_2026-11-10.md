@@ -252,3 +252,17 @@ All 120×14,400 such conjugation/word-step comparisons passed exact verification
 **Open:** Map the actual author-defined four-clock and 1080-tick operations into this new paired-state word calculus, if such a map exists; derive native incidence and higher-order transport of the word-pair orbits through the H12/H24 subgroup/bundle layers; determine what additional ordered-top transformations yield nontrivial holonomy, and what exact data a compiler must store for reconstructibility and injection repair. No physical coupling or FPGA advantage has been claimed.
 
 **Reproduction contract:** companion exact pure-Python scripts `derive_fib_word.py`, `independent_trace_census.py`, `spinor_quotient.py`, `verify_inverse_shadow.py`, and `golden_double_fibonacci.py` plus stdout and two exhaustive CSV ledgers. Distinct golden quaternion source implementations come from the independently preserved native incidence and atlas archives; exact fingerprints and tests are recorded separately. **Vertex numbering is lexicographic doubled-coordinate order, not an identification with Hailo's RTL node numbers.**
+
+## 9. Exact shared sign recurrence with a no-go against global sign identification (W-11)
+
+There is an algebraically important resemblance between the **golden multiplicative norm signs** of §2 and the **central relative-lift signs** of §6. Both obey the same two-bit Fibonacci transition S(r,s)=(s,r+s) mod2. The resemblance is real but its interpretation has a sharp boundary.
+
+**General sign-homomorphism lemma.** Let H be any multiplicative group with a homomorphism χ:H→{+1,−1}. For any multiplicative Fibonacci String hₙ₊₂=hₙ₊₁hₙ, multiplicativity gives χ(hₙ₊₂)=χ(hₙ₊₁)χ(hₙ). Writing χ(hₙ)=(-1)^(eₙ), the binary signs satisfy eₙ₊₂=eₙ₊₁+eₙ mod2. In particular, the golden norm N_G is such a homomorphism on the **unit group of Z[φ]**: N_G(φ)=−1, so Qₙ=φ^(Fₙ) has bit eₙ=Fₙ mod2 and cycles 0,1,1. This is an exact derivation from the field norm, not an analogy.
+
+**The quaternion center sign is different.** The four relative central lifts of any ordered quaternion pair also obey the very same S, by W-09a, but the binary label is defined relative to a chosen unflipped reference pair/section. We may **not** infer that a nontrivial global homomorphism χ:2I→{+1,−1} labels arbitrary icosians. Indeed, an additional exhaustive check proves a stronger finite fact: the set of ordered group commutators
+
+    {xyx⁻¹y⁻¹ : x,y∈2I}
+
+is all **120 elements** of 2I. Consequently every homomorphism 2I→{±1} must be trivial: since the target is abelian, it sends each commutator to +1; because every group element is a commutator, it sends every element to +1. This is an exact **no-go theorem** for identifying the *relative lift sign* with a globally multiplicative native quaternion sign.
+
+Thus the golden norm sign and central lift sign are **two mathematically distinct realizations of the same binary Fibonacci transition rule**, not two names for the same scalar field. Their correspondence can be studied only through an explicit choice of carriers, lifts and compatible comparison/transport maps. The new witness `verify_sign_character_boundary.py` enumerates all 14,400 commutators, confirms that all 120 elements occur and independently checks the two binary sign recurrences. This condition was appended **after** the initial full atlas proof as an explicit boundary refinement; no earlier source is overwritten.
