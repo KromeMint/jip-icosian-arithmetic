@@ -33,3 +33,7 @@ A mathematical work package, not a completed connection. The full historical der
 ## Exact mathematical prerequisite proofs — 2026-11-11
 
 - [Complete typed String Holonomy / 24-cell / edge-field proof appendix P-H.1–P-H.10](chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md), keeping model assumptions, node/edge distinction and external physical field claims explicitly separate.
+
+## Physics-first natural ordering selection — 2026-11-11
+
+- [Exact ordering no-go and geometry-first/physics-second proof](chapters/PHYSICS_FIRST_ORDERING_SELECTION_NO_GO.md): the 720 native edge-link C5 geometries force local cyclic order only up to reversal; F5 proper flatness and F6 noncommutative forward development are distinguished on 1200 triangles and 720 edge links; six candidate h30/H24 clock partitions have identical nine-class and 24-core scalar observations and commute with F3 symmetric relaxation. The F3 Markov current is a gradient and has no 601-dimensional edge-circulation component. **Physical natural orientation and full 1080-tick clock remain OPEN**. Source theorem is self-contained here; original field-equation source is unchanged. Research/provenance: corpus/audits/PHYSICS_FIRST_NATURAL_ORDERING_SELECTION_2026-11-11.md and corpus/status/PHYSICS_FIRST_NATURAL_ORDERING_STATUS_2026-11-11.md; implementation-read-in corpus/handoffs/HAILO_PHYSICS_FIRST_ORDERING_READIN_2026-11-11.md. Five exact runnable programs, output tables, hashes and full mathematical audit in conversation archive Native_Physics_First_Natural_Ordering_Audit_2026-11-11_v2.zip.
