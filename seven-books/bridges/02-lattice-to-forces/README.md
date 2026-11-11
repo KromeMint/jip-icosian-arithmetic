@@ -29,3 +29,7 @@ A mathematical work package, not a completed connection. The full historical der
 - [Typed String Holonomy prerequisite for an edge-field mathematics](chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md)
 
 **Provenance:** `corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md`. **Status:** proof-stage typed mathematics, NOT an established physical field/clock implementation. Original historical definitions, four-clock architecture and FPGA RTL remain unchanged.
+
+## Exact mathematical prerequisite proofs — 2026-11-11
+
+- [Complete typed String Holonomy / 24-cell / edge-field proof appendix P-H.1–P-H.10](chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md), keeping model assumptions, node/edge distinction and external physical field claims explicitly separate.
