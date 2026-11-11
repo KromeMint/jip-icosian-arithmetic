@@ -23,3 +23,7 @@ The chapter table of contents is intentionally provisional. Include overlapping 
 - [Typed String Holonomy prerequisite for an edge-field mathematics](chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md)
 
 **Provenance:** `corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md`. **Status:** proof-stage typed mathematics, NOT an established physical field/clock implementation. Original historical definitions, four-clock architecture and FPGA RTL remain unchanged.
+
+## Exact mathematical prerequisite proofs — 2026-11-11
+
+- [Full signed 600-cell edge chain, 24-cell projector, ordered holonomy, injection and reconstruction proofs](chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md), including entire P-H.1–P-H.10 appendix. **Mathematical foundation only**; no physical source/charge/force identity or live clock implementation is established by the appendix.
