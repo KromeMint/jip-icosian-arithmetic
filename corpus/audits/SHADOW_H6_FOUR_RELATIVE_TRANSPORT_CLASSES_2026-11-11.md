@@ -89,6 +89,47 @@ It is the **unique completion** of that regular simplex, not a fifth transport d
 
 The complete simplex has equal pairwise squared Euclidean distances `5/2`, with zero centroid. Its five-point Gram matrix has diagonal 1, off-diagonal `-1/4`, rank 4, and one zero eigenvalue.
 
+## Second comparison direction: a transverse 3×3×2 decomposition of the disagreements
+
+The original relative map acts on the **left** of the output:
+\[
+R_L(q)=C^\sigma(q)\overline{C(q)}.
+\]
+The equally legitimate **right-acting** relative map is
+\[
+R_R(q)=\overline{C(q)}C^\sigma(q),
+\qquad C^\sigma(q)=C(q)R_R(q).
+\]
+
+Writing \`a=g5\`, \`b=g6\`, \`a'=sigma(a)\`, \`b'=sigma(b)\`, one has
+\[
+R_R(q)=b^{-1}q^{-1}E q b',\qquad E=a^{-1}a'.
+\]
+Exact golden multiplication gives
+\[
+\boxed{E=-\tfrac14+\tfrac{2\varphi-1}{4}(-i+j-k).}
+\]
+Thus \`E\` commutes with
+\[
+h'=\tfrac12(1-i+j-k)=j h j^{-1},\qquad H'_6=\langle h'\rangle.
+\]
+Consequently \`R_R(uq)=R_R(q)\` for every \`u in H'_6\`: it is constant on the **four left cosets** \`H6' , H6'i, H6'j, H6'k\`. Exhaustive 24-point evaluation finds four distinct values, each on six points, with \`R_R=1\` precisely on \`H6'j=jH6\`. The four right-acting relative quaternions separately have equal pairwise overlaps \`-1/4\`.
+
+**Intersect the two classifications**. The following table is exact, with rows \`H6,iH6,jH6,kH6\` of constant \`R_L\` and columns \`H6',H6'i,H6'j,H6'k\` of constant \`R_R\`:
+
+| | \`H6'\` | \`H6'i\` | \`H6'j\` | \`H6'k\` |
+|---|---:|---:|---:|---:|
+| \`H6\` | 2 | 2 | 0 | 2 |
+| \`iH6\` | 2 | 2 | 0 | 2 |
+| \`jH6\` | 0 | 0 | 6 | 0 |
+| \`kH6\` | 2 | 2 | 0 | 2 |
+
+Every nonzero size-two intersection is exactly an **antipodal pair** \`{q,-q}\`. Thus the eighteen strict non-agreements have nine completely classified intersections, \`18=3×3×2\`, while the six strict agreements are their own central intersection, comprising three antipodal pairs.
+
+This provides two exact equivalence relations on the same 24 shared vertices rather than labelling the eighteen as unrelated failures. **It is not** a statement that these nine antipodal pairs are dynamical two-tick cycles. Nor is the central six assumed to be a global fixed set of the clock.
+
+The two classifying H6 groups are conjugate, and their different imaginary axes arise directly from the opposite order of the left/right relative transport products. This is a native algebraic explanation of the transverse structure.
+
 ## Infinite-order relative quaternions: boundary of the result
 
 For each of the three nonidentity relative quaternions, `Re(R)=-1/4`. In the usual complex 2D representation of a unit quaternion, its trace is `2Re(R)=-1/2`. If it were finite order, that trace would be an algebraic integer; a rational algebraic integer must be an integer. Contradiction. Hence each nontrivial `R_1,R_i,R_k` has **infinite multiplicative order**.
