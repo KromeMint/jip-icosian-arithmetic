@@ -2,7 +2,7 @@
 
 **Research date:** 2026-11-10. **New theorem:** `corpus/research/NATIVE_FIBONACCI_WORD_TRACE_AND_SPINOR_CALCULUS_2026-11-10.md`. Same complete standalone theorem reproduced in Book I, Book II and Bridge I.
 
-**Reproducible archive:** `native_fibonacci_word_spinor_atlas_2026-11-10.zip` in this conversation. SHA-256 `d38db8f9e36c3685dd7043163850faa6949bcfec3bb8a642d16de4525f5bb425`. ZIP integrity check passed, and all 19 additional payload hashes in its included `SHA256SUMS.txt` were checked exactly. Includes six Python 3 scripts, two independently written source icosian multiplication algorithms, six actual stdout captures, three generated CSVs and full theorem/manuscript.
+**Reproducible archive:** `native_fibonacci_word_spinor_atlas_2026-11-10.zip` in this conversation. SHA-256 `e1779847ac88c9f9799541b34c9c83dc41e66ac91298a590d37932671b8437c8`. ZIP integrity check passed, and all 21 additional payload hashes in its included `SHA256SUMS.txt` were checked exactly. Includes seven Python 3 scripts, two independently written source icosian multiplication algorithms, seven actual stdout captures, three generated CSVs and full theorem/manuscript.
 
 ## Independent executable sources and fingerprints
 
@@ -14,8 +14,9 @@
 | `verify_inverse_shadow.py` | `6722eb6804bcdb340bdbe3dc17e578d1f90da610485c504fcd30c8d77b5ad3a7` | All 14,400 quaternion inverse/Galois-sign tests; all 120×14,400 conjugation covariance; 13,320 negative controls for naive order-preserving inversion |
 | `golden_double_fibonacci.py` | `52ee00408b3fd49a599e357074f067af44f838cbd9a17228e42dc22af12dd0e3` | Fibonacci-indexed golden powers, exact Galois norms and reciprocal, negative control of ordinary additive Fibonacci law |
 | `make_vertex_table.py` | `6cd1a7e92ba92d4bf574f53ba59804b162db7fe025898a2aaa5cf389033738ac` | Complete 120 doubled-coordinate golden quaternion lookup and antipodes |
+| `verify_sign_character_boundary.py` | `c8f6d518d4d6b473e0f3943f55cefe2e65d2fb65756ef22d68c3ee1d23eee222` | Every one of 120 elements is an exact quaternion commutator, so no nontrivial 2I→C2 homomorphism; golden scalar norm and central-lift signs obey same recurrence but are distinct maps |
 
-**Clean-copy execution:** all six scripts reran in a separate directory; stdout results and all three CSV files matched the original run **byte for byte**. The modified independent trace witness, including the explicit nine-classes/nine-scalars check, reran and matched its clean copy too.
+**Clean-copy execution:** all seven scripts reran in a separate directory; stdout results and all three CSV files matched the original run **byte for byte**. The modified independent trace witness, including the explicit nine-classes/nine-scalars check, reran and matched its clean copy too.
 
 ## Complete finite artifact coverage
 
@@ -36,3 +37,7 @@
 **Open:** any correspondence to the author's native 1080 clock family, four h30 clocks, physical trit, field-response equations, operator implementation on silicon, or validated hardware savings. None is asserted by this mathematical result.
 
 No historical source, RTL implementation, physical architecture definition, or prior theorem was overwritten.
+
+## Strict additional no-go (W-11)
+
+The proved sign-functor lemma applies to golden unit norm χ=N_G, but it cannot be promoted to a nontrivial **global** group sign character on 2I. Every one of the 120 icosian elements occurs among all 14,400 ordered commutators. Any group homomorphism from 2I into an abelian sign group kills every commutator and thus is trivial. The ternary relative center-lift sign action and the global golden scalar norm may share the same mod-2 Fibonacci transition without being identical physical or mathematical observables. New witness, clean-run PASS, with explicit source hash above. The full mathematical chapter now contains this proof in §9.
