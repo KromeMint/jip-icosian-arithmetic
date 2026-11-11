@@ -61,3 +61,22 @@ The abstract original/shadow 216-vertex gluing at 24 common vertices supports π
 The complete 18 KB mathematical audit, source-to-proof ledger, Hailo seven-step work order, exact native quaternions, 216-node canonical coordinates, 23 seam paths, four executable standard-library Python verifiers, their logs and result tables are in the conversation archive **Native_Physics_First_Natural_Ordering_Audit_2026-11-11.zip**. Its SHA-256 is **c72fa3608f99faa1da2cd8b94158a2c91fa21ce119cdf71578135c13bcb1420b**. ZIP integrity passed; 20 payload checksums validated. A completely clean copy reran all four verifiers and reproduced the **eight result tables/logs byte-for-byte**.
 
 **Conclusion:** local adjacency forces real cyclic patterns; current scalar, spectral and homogeneous physical findings rigorously do not select an h30 orientation. The next research operation is to derive an orientation-sensitive *physical observable*, not choose another arbitrary clock.
+
+
+## Addendum — F3 reversible-current exact-gradient no-go (verified 2026-11-11)
+
+The F3/C7 native scalar nearest-neighbor stochastic matrix is the **symmetric** 12-regular walk \(P=A/12\). Its net oriented transition current is defined mathematically by
+\[
+J(v,w)=p(v)P_{vw}-p(w)P_{wv}=\frac{p(v)-p(w)}{12}.
+\]
+With \(\partial_1[v,w]=[w]-[v]\), this is **exactly**
+\[
+\boxed{J=-\frac1{12}\partial_1^{\mathsf T}p,\qquad \partial_2^{\mathsf T}J=0}.
+\]
+The second identity follows from \(\partial_1\partial_2=0\), or from telescoping the three differences around each triangular face. The 720-edge Hodge decomposition has 119 gradient directions and 601 orthogonal circulation directions, so this **particular F3 reversible net current has no component in the 601-dimensional circulation subspace for *any* nonuniform node density**. This is a theorem about the specified symmetric Markov current, not an identification with the separately defined F11 edge relative-entropy density \(\hat\rho_e\) or a proof about the author's distinct temporal/frustration transport law.
+
+An independent additional executable test passed all 1200 exact triangular curls for three nonuniform integer fields; deliberately corrupting one directed edge current produces a nonzero curl and fires the negative control.
+
+**Consequence for the user-defined research dependency:** the natural ordering cannot be selected by simply repackaging the F3 relaxation arrow as a chiral circulating transport. Derive the separate temporal ordered/defect-bearing information dynamics first; only then evaluate orientation choices.
+
+**Current proof distribution:** complete source-typed derivation manuscript and five exact runnable native checks, original/shadow 216-state data, 23 seam paths, result CSVs and full logs in conversation ZIP **Native_Physics_First_Natural_Ordering_Audit_2026-11-11_v2.zip**. SHA-256: **94c43c2965327fb52eb812d86c7a80e995d8fb6baa1d42df682a179a1f15d688**. 24 entries, 23 hash-checked payloads. A clean-copy extraction produced all ten deterministic logs/result files byte-for-byte. This V2 archive supersedes the earlier V1 archive in the section above; V1 remains reproducible as originally recorded.
