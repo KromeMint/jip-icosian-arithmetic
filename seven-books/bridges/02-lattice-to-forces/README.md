@@ -23,3 +23,9 @@ If a mathematical result or derivation belongs to both connected books, it appea
 
 ## Current state
 A mathematical work package, not a completed connection. The full historical derivation census is ongoing. Preserve earlier valid intermediate mathematics even where later physical interpretation changed.
+
+## November 11, 2026 — Native String Mathematics and String Holonomy synthesis
+
+- [Typed String Holonomy prerequisite for an edge-field mathematics](chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md)
+
+**Provenance:** `corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md`. **Status:** proof-stage typed mathematics, NOT an established physical field/clock implementation. Original historical definitions, four-clock architecture and FPGA RTL remain unchanged.
