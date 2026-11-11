@@ -183,3 +183,44 @@ print("PASS: unique fifth regular-4-simplex completion, native golden coefficien
 for name in ("1","i","j","k"):
     print("TRANSPORT",name,transports[name])
 print("FIFTH COMPLETION",fifth)
+
+# Dual-sided comparison: the right-acting relative quaternion produces a
+# second H6 partition. Its 18 nontrivial states refine to 3x3 antipodal pairs.
+h2=(F(1,2),F(-1,2),F(1,2),F(-1,2))
+junit=(F(0),F(0),F(1),F(0))
+assert qmul(qmul(junit,h), (F(0),F(0),F(-1),F(0)))==h2
+powers2=[unit]
+for k in range(1,6):powers2.append(qmul(powers2[-1],h2))
+assert len(set(powers2))==6 and qmul(powers2[-1],h2)==unit
+cosets2={name:{lift(qmul(g,r)) for g in powers2}
+         for name,r in representatives.items()}
+assert len(set().union(*cosets2.values()))==24
+def relative_right(q):
+    return qgmul(qgconj(apply(C,q)),apply(Cs,q))
+right_transports={}
+for name,coset in cosets2.items():
+    values={relative_right(q) for q in coset}
+    assert len(values)==1
+    right_transports[name]=values.pop()
+    for q in coset:
+        assert apply(Cs,q)==qgmul(apply(C,q),right_transports[name])
+assert right_transports["j"]==(O,Z,Z,Z)
+assert len(set(right_transports.values()))==4
+for name,r in right_transports.items():
+    for name2,t in right_transports.items():
+        assert dot(r,t)==(O if name==name2 else scale(O,F(-1,4)))
+matrix=[]
+for l_name,A in cosets.items():
+    row=[]
+    for r_name,B in cosets2.items():
+        intersection=A & B
+        row.append(len(intersection))
+        if len(intersection)==2:
+            x,y=tuple(intersection)
+            assert x==tuple(neg(z) for z in y)
+    matrix.append(row)
+assert matrix==[[2,2,0,2],[2,2,0,2],[0,0,6,0],[2,2,0,2]]
+print("PASS: right-acting relative transport also partitions core into four H6 cosets")
+print("PASS: conjugate H6' = j H6 j^-1 generates the transverse left cosets")
+print("PASS: nontrivial 18 points are nine intersections of two antipodal vertices")
+print("INTERSECTION GRID (1,i,j,k rows/cols):",matrix)
