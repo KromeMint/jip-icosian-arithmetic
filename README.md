@@ -43,3 +43,12 @@ The new source-faithful, **self-contained** research expansion is committed in a
 - [IAM typed String-Holonomy operator specification v0.3](corpus/specifications/IAM_STRING_HOLONOMY_OPERATOR_SPEC_V0_3.md), [source reconciliation and independently documented errata](corpus/research/HISTORICAL_STRING_MATHEMATICS_RECONCILIATION_ERRATA_2026-11-11.md), [proved/verified/open/refuted status register](corpus/status/STRING_MATHEMATICS_GOLDEN_FIBONACCI_HOLONOMY_STATUS_2026-11-11.md), [independent-verification manifest](corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md), and [Hailo read-in](corpus/handoffs/STRING_HOLONOMY_HAILO_2026-11-11.md).
 
 **Scope:** mathematical consequences only. The 23-cycle interface is an explicitly defined abstract 216-site gluing, not a measured physical holonomy. Galois σ is not the clock antipode or an intrinsic-nearest-edge graph map. Neither the 1080-tick native clock specification nor improved FPGA power/area is established by these proofs. Historical sources, existing field equations and deployed RTL remain untouched.
+
+## Complete String Mathematics / Fibonacci / φ / String Holonomy proofs — 2026-11-11
+
+- [Book I full String/Golden/Fibonacci chapter, including all P-I.1–P-I.8 derivations](seven-books/books/01-mathematics/chapters/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS.md)
+- [Book I full String Holonomy chapter, including P-H.1–P-H.10](seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md)
+- [Reproducible exact mathematical verifier](verification/verify_string_proof_expansion_2026-11-11.py) with [golden quaternion source](verification/native_icosian_exact.py) and [independent 24-cell reference](verification/reference_24cell.py)
+- [Independent proof-status ledger](corpus/status/STRING_HOLONOMY_FULL_PROOF_LEDGER_2026-11-11.md) and [SHA-256/provenance certificate](corpus/provenance/STRING_HOLONOMY_FULL_PROOFS_VERIFICATION_2026-11-11.md)
+
+All eight primary mathematical manuscripts, the original foundational and Part A chapters, and Book III/Bridge II's typed edge chapter now contain the detailed proofs in situ, not just synopsis links. The four-clock/1080 physical correspondence and routed performance remain explicitly unproved.
