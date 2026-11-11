@@ -82,6 +82,25 @@ for q in safe:
     assert add(q[1],q[3])==Z
     assert sub(q[0],q[3])==Z
     assert apply(C,q) in K
+# The six agreements form a complete right H6 coset, not an arbitrary sextet.
+def qmul(u,v):
+    a,b,c,d=u; e,f,g,h=v
+    return (a*e-b*f-c*g-d*h,
+            a*f+b*e+c*h-d*g,
+            a*g-b*h+c*e+d*f,
+            a*h+b*g-c*f+d*e)
+h=(F(1,2),F(1,2),F(1,2),F(1,2))
+unit=(F(1),F(0),F(0),F(0))
+minus_j=(F(0),F(0),F(-1),F(0))
+powers=[unit]
+for k in range(1,7):
+    powers.append(qmul(powers[-1],h))
+assert powers[3]==tuple(-x for x in unit)
+assert powers[6]==unit
+assert len(set(powers[:6]))==6
+h6_coset={qmul(minus_j,elem) for elem in powers[:6]}
+assert h6_coset=={tuple(z[0] for z in q) for q in safe}
+
 # All core vectors are fixed under sigma; typed V->W->V maps to C^2.
 for q in K:
     odd=tuple(sigma(z) for z in apply(C,q))
@@ -94,4 +113,5 @@ print("PASS: chi(T)=[1,3/4,1/2,3/4,1] and trace(T)=-3/4")
 print("THEOREM: T infinite order (rational trace not an algebraic integer)")
 print("PASS: typed original/shadow alternation yields two native ticks")
 print("PASS: 24 shared vertices: six clock-rule agreements, eighteen splits")
+print("PASS: six agreement nodes = (-j)<(1+i+j+k)/2>, an exact H6 coset")
 print("SAFE CORE:",[tuple(v[0] for v in q) for q in safe])
