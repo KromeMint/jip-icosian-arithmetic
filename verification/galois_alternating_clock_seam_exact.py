@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Exact golden-pair verification: alternating clock and 24-core branch agreement.
+
+Pure Python stdlib; no numeric approximations.
+RTL source: KromeMint/prime-framework/Compute Model/Architecture/
+Emulation/rtl/golden_tick.sv.
+"""
+from fractions import Fraction as F
+from itertools import product
+
+Z=(F(0),F(0)); O=(F(1),F(0)); H=(F(1,2),F(0)); P=(F(0),F(1))
+def add(x,y): return (x[0]+y[0],x[1]+y[1])
+def neg(x): return (-x[0],-x[1])
+def sub(x,y): return add(x,neg(y))
+def mul(x,y): return (x[0]*y[0]+x[1]*y[1],x[0]*y[1]+x[1]*y[0]+x[1]*y[1])
+def sigma(x): return (x[0]+x[1],-x[1])
+def scale(x,k): return (x[0]*k,x[1]*k)
+def summation(xs):
+    z=Z
+    for x in xs: z=add(z,x)
+    return z
+def mm(A,B):
+    return [[summation(mul(A[i][k],B[k][j]) for k in range(len(B)))
+             for j in range(len(B[0]))] for i in range(len(A))]
+def identity(n): return [[O if i==j else Z for j in range(n)] for i in range(n)]
+def negative(A): return [[neg(x) for x in row] for row in A]
+def M(q,side):
+    a,b,c,d=q
+    if side=="L":
+        return [[a,neg(b),neg(c),neg(d)],[b,a,neg(d),c],
+                [c,d,a,neg(b)],[d,neg(c),b,a]]
+    return [[a,neg(b),neg(c),neg(d)],[b,a,d,neg(c)],
+            [c,neg(d),a,b],[d,c,neg(b),a]]
+def power(A,n):
+    V=identity(len(A))
+    while n:
+        if n&1: V=mm(V,A)
+        A=mm(A,A);n//=2
+    return V
+def trace(A):return summation(A[i][i] for i in range(len(A)))
+def characteristic(A):
+    # Faddeev-LeVerrier, exact over Q(phi)
+    n=len(A); B=identity(n); coeffs=[O]
+    for k in range(1,n+1):
+        B=mm(A,B)
+        ck=neg(scale(trace(B),F(1,k)))
+        coeffs.append(ck)
+        B=[[add(B[i][j],ck if i==j else Z)
+            for j in range(n)] for i in range(n)]
+    return coeffs
+def apply(A,v):
+    return tuple(summation(mul(A[i][j],v[j]) for j in range(len(v)))
+                 for i in range(len(A)))
+
+pm=scale(sub(O,P),F(1,2))
+g5=(neg(scale(P,F(1,2))),neg(H),pm,Z)
+g6=(H,neg(scale(P,F(1,2))),Z,pm)
+C=mm(M(g5,"L"),M(g6,"R"))
+Cs=[[sigma(x) for x in row] for row in C]
+T=mm(Cs,C)
+assert power(C,15)==negative(identity(4))
+assert power(Cs,15)==negative(identity(4))
+assert power(C,30)==identity(4)==power(Cs,30)
+assert T!=mm(C,Cs)
+expected=[O,(F(3,4),F(0)),(F(1,2),F(0)),(F(3,4),F(0)),O]
+assert characteristic(T)==expected
+assert trace(T)==(F(-3,4),F(0))
+
+# Original/shadow shared core: 8 signed axis units + 16 half-Hurwitz units.
+K=[]
+for j in range(4):
+    for s in (-1,1):
+        K.append(tuple((F(s if k==j else 0),F(0)) for k in range(4)))
+for signs in product((-1,1),repeat=4):
+    K.append(tuple((F(s,2),F(0)) for s in signs))
+assert len(K)==24 and len(set(K))==24
+safe=[q for q in K if apply(C,q)==apply(Cs,q)]
+assert len(safe)==6
+assert len(K)-len(safe)==18
+for q in safe:
+    assert add(q[0],q[1])==Z
+    assert add(q[1],q[3])==Z
+    assert sub(q[0],q[3])==Z
+    assert apply(C,q) in K
+# All core vectors are fixed under sigma; typed V->W->V maps to C^2.
+for q in K:
+    odd=tuple(sigma(z) for z in apply(C,q))
+    even=tuple(sigma(z) for z in apply(Cs,odd))
+    assert even==apply(power(C,2),q)
+assert apply(T,(O,Z,Z,Z))[0]==(F(-1,4),F(1,4))
+print("PASS: each native clock has C^15=-I and C^30=I")
+print("PASS: noncommuting ambient alternate T=sigma(C)C")
+print("PASS: chi(T)=[1,3/4,1/2,3/4,1] and trace(T)=-3/4")
+print("THEOREM: T infinite order (rational trace not an algebraic integer)")
+print("PASS: typed original/shadow alternation yields two native ticks")
+print("PASS: 24 shared vertices: six clock-rule agreements, eighteen splits")
+print("SAFE CORE:",[tuple(v[0] for v in q) for q in safe])
