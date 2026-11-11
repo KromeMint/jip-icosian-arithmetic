@@ -87,3 +87,9 @@ The h30 equatorial band and its four native clocks are not **defined** by `C(q)=
 - [Complete foundational String Holonomy and 23 original/shadow interface cycles](chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md)
 
 **Provenance:** `corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md`. **Status:** proof-stage typed mathematics, NOT an established physical field/clock implementation. Original historical definitions, four-clock architecture and FPGA RTL remain unchanged.
+
+## Full native derivations embedded — 2026-11-11
+
+- [Complete Golden/Fibonacci/String operator proofs P-I.1–P-I.8](chapters/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS.md)
+- [Complete typed String Holonomy and 23-interface proofs P-H.1–P-H.10](chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md)
+- Full same mathematical proofs also incorporated into [Part A](chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md). Verification: `corpus/provenance/STRING_HOLONOMY_FULL_PROOFS_VERIFICATION_2026-11-11.md`.
