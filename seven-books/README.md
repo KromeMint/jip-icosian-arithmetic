@@ -47,3 +47,14 @@ Start with Books 1 and 2 and Bridge 1, since their definitions control what can 
 ### Corpus integrity
 
 The original historical DOCX files remain authoritative historical sources. Imported text sidecars are only reading aids. Do not silently rewrite, abridge, or overwrite historical source files. Mathematical corrections go in contemporary derivations and the reconciliation ledger. No book's current contents are claimed to be exhaustive yet.
+
+## 2026-11-11 — unified String Mathematics and full mathematical String Holonomy
+
+The new source-faithful, **self-contained** research expansion is committed in all applicable books and bridges:
+
+- [Unified Prime/Base/Comparative String Mathematics, exact Golden and Fibonacci synthesis](seven-books/books/01-mathematics/chapters/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS.md): Root/Terminator/Ghost; ratio/Cassini gap; seed-tagged φ powers; Lucas symmetric-power product recurrences; polynomial diagonals; ordered quaternion commutators; inversion, minimality and hardware boundaries.
+- [Complete mathematical String Holonomy foundation](seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md): covariant String comparison and temporal ancestor/self/child top; noncommutative ordered reconstruction; two incompatible original/shadow edge definitions; 23 independent topological interface cycles with integer cocycle certificates; mathematically chosen flat-inside/nontrivial-between 2I transports and central-spinor return.
+- [Typed edge-field prerequisites (Book III)](seven-books/books/03-forces-fields/chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md): distinct vertex/edge/face data and a strict field-law proof gate. Also fully reproduced in Bridge II.
+- [IAM typed String-Holonomy operator specification v0.3](corpus/specifications/IAM_STRING_HOLONOMY_OPERATOR_SPEC_V0_3.md), [source reconciliation and independently documented errata](corpus/research/HISTORICAL_STRING_MATHEMATICS_RECONCILIATION_ERRATA_2026-11-11.md), [proved/verified/open/refuted status register](corpus/status/STRING_MATHEMATICS_GOLDEN_FIBONACCI_HOLONOMY_STATUS_2026-11-11.md), [independent-verification manifest](corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md), and [Hailo read-in](corpus/handoffs/STRING_HOLONOMY_HAILO_2026-11-11.md).
+
+**Scope:** mathematical consequences only. The 23-cycle interface is an explicitly defined abstract 216-site gluing, not a measured physical holonomy. Galois σ is not the clock antipode or an intrinsic-nearest-edge graph map. Neither the 1080-tick native clock specification nor improved FPGA power/area is established by these proofs. Historical sources, existing field equations and deployed RTL remain untouched.
