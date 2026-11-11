@@ -107,7 +107,7 @@ R_R(q)=b^{-1}q^{-1}E q b',\qquad E=a^{-1}a'.
 \]
 Exact golden multiplication gives
 \[
-\boxed{E=-\tfrac14+\tfrac{2\varphi-1}{4}(-i+j-k).}
+\boxed{E=-\tfrac14+\tfrac{2\varphi-1}{4}(i-j+k).}
 \]
 Thus \`E\` commutes with
 \[
