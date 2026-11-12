@@ -30,7 +30,7 @@
 ## Verification execution
 - The independently authored script verification/verify_nested_quintet_mass_2026_11_11.py has passed all assertions locally (SymPy exact rational arithmetic).
 - The repository now contains the **same authored script**; GitHub post-commit fetch confirms it is on the target branch. No assertion that the repo's CI or an FPGA implementation has run it.
-- Existing supporting test files: verification/verify_dic20_quintet_bridge_2026_11_11.py, verification/verify_sewn_60_pair_clock_decagon_commutator_2026_11_11.py, verification/verify_native_ud_edge_flow.py.
+- New symbolic source-specific check: verification/verify_native_mass_register_exact_2026_11_11.py verifies the original dimensionless model mass invariant and the R40 d=4,5,6 negative controls.\n- Existing supporting test files: verification/verify_dic20_quintet_bridge_2026_11_11.py, verification/verify_sewn_60_pair_clock_decagon_commutator_2026_11_11.py, verification/verify_native_ud_edge_flow.py.
 - The mathematical chapter does not modify source field-equation documents or the existing RTL.
 
 ## Next irreducible proof obligations
