@@ -55,3 +55,11 @@ Proof: `corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_20
 | Sign -1 on 300 ray-graph triangles versus identity on 20 K6 triangles | Different operators | Independent quaternionic displacement commutator vs forbidden coset relabeling; no contradiction | 
 
 Companion: `corpus/research/DIC5_FORBIDDEN_PAIR_FLAT_CONNECTION_Q8_TRIANGLE_SEPARATION_2026-11-11.md`; `verification/verify_dic5_forbidden_connection_2026_11_11.py`.
+
+
+| 300 orthogonal-ray displacement commutators central -1 | Exact golden arithmetic | Independent 300/300 native quaternion checker; ordinary triangle edge holonomy telescopes +1 |
+| Signed C4 observation distinguishes antipodal odd sign, with full-rank even+odd reconstruction | Exact over characteristic ≠2 | 450 signless edge incidences rank 60 by connected nonbipartite graph; pure even/odd negative controls |
+| Central commutator versus 15-step clock phase shift | **Exact observational equivalence on carrier states** | C^15=-1; 450 signed + unsigned state-only outputs alone cannot identify event provenance |
+| Actual physical spinor commutator measurement | **OPEN** | No phase-stamped source-dependent signed C4 instrument yet instantiated/validated in RTL |
+
+Companion: `corpus/research/SIGNED_C4_SPINOR_COMMUTATOR_AND_HALF_CLOCK_LAG_2026-11-11.md`, `verification/verify_signed_c4_spinor_lag_2026_11_11.py`.
