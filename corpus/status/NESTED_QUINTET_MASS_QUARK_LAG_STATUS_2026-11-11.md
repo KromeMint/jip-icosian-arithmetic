@@ -48,3 +48,10 @@
 - **Engineering/physics status OPEN:** identify emission timestamps, signed phase direction, causally delayed F3 field transition, transport-operator basis, and actual readout age before applying this mathematical correction to physical data.
 
 Proof: `corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md`; independent witness: `verification/verify_dic5_phase_lag_2026_11_11.py`.
+
+
+| Forbidden Dic5 coset-change holonomy on all K6 triangles | **Flat exact theorem** | 15 permutations are coordinate changes ell_j^-1 ell_i; 20/20 triangle identity and all 4-cycles | 
+| Five Q8 pairings colour K6; triangle colours distinct | Exact | Five disjoint perfect matchings; NOT a nonflat connection or new icosian group | 
+| Sign -1 on 300 ray-graph triangles versus identity on 20 K6 triangles | Different operators | Independent quaternionic displacement commutator vs forbidden coset relabeling; no contradiction | 
+
+Companion: `corpus/research/DIC5_FORBIDDEN_PAIR_FLAT_CONNECTION_Q8_TRIANGLE_SEPARATION_2026-11-11.md`; `verification/verify_dic5_forbidden_connection_2026_11_11.py`.
