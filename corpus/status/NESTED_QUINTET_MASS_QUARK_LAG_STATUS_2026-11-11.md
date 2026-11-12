@@ -39,3 +39,12 @@
 3. Verify conservation and invertibility over full signed vertex plus directed edge/face state where applicable, with collision/overlap negative controls.
 4. Identify one complete lagged field observable with independent physical measurement and reproduce it without fitted initialization or shared reference code.
 5. Derive binding and quark-running response from that operator before identifying seat-to-flavour masses.
+
+## 2026-11-11 — New Dic5 phase-alignment proof obligations
+
+- **Exact:** distinct projective D5 subgroups meet in C2 and their left-coset intersection matrices are `2(J-S_ij)`, a complete 6×6 forbidden-pair permutation structure (all 15 pairs checked).
+- **Exact:** all 63 nonempty subsets of the six Dic5 quintet observation spaces span rank `min(5k,25)` for `k` distinct families.
+- **Exact conditional control:** the projective right-clock-arm order-three action permutes the six D5 families as two 3-cycles. Lagged, *clock-transported* records may duplicate aligned subspace IDs: explicit ages `(0,0,1,1,2,2)` produce only two distinct aligned families and rank 10, not 25.
+- **Engineering/physics status OPEN:** identify emission timestamps, signed phase direction, causally delayed F3 field transition, transport-operator basis, and actual readout age before applying this mathematical correction to physical data.
+
+Proof: `corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md`; independent witness: `verification/verify_dic5_phase_lag_2026_11_11.py`.
