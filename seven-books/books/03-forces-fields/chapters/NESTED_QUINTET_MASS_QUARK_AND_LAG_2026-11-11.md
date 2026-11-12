@@ -116,3 +116,26 @@ Primary preserved textual sources (historical, not rewritten):
 - corpus/audits/FOUNDATION_AUDIT_2026-11-10.md
 - corpus/research/DIC5_TEMPORAL_QUINTET_60_RAY_SPECTRAL_BRIDGE_2026-11-11.md
 - corpus/research/FIELD_COMMUTER_COMPARISON_RELAXATION_VS_REVERSIBLE_2026-11-11.md
+
+
+## 10. Added exact theorem: excluded Dic5 coset pairs and lagged quintet observation
+
+For any two **different** D5 subgroup orientations H_i,H_j in A5, H_i intersection H_j is C2. Any intersection of left cosets gH_i and kH_j is therefore either empty or has exactly two projective addresses. Each ten-ray coset intersects precisely five of the opposite family's six cosets, and exactly one is forbidden. Consequently the cross-incidence of the two 60×6 coset matrices is
+
+    B_i^T B_j=2(J-S_ij)
+
+with S_ij a 6×6 permutation matrix, a purely combinatorial obstruction to arbitrary cross-subgroup seating.
+
+Centering both six-orientation registers using Q=I-J/6 gives
+
+    (B_i Q)^T (B_j Q)/10=-(1/5) Q S_ij Q.
+
+Since S_ij is orthogonal on the zero-sum five-space, the five principal-angle cosines are all 1/5. This supplies an elementary subgroup proof of the isoclinic projector identity P_i P_j P_i=P_i/25 originally established by exact 60×60 matrix calculation.
+
+**Observation timing theorem.** Suppose, as an explicit *control model*, the entire carrier state evolves only by the reversible global arithmetic clock C=L_a R_b, and observations y_i=P_i x_(t−tau_i) are made at different epochs. Transporting each y_i to the common epoch t conjugates its projector to P_(sigma^tau_i(i)), where sigma is the six-family permutation induced by the right clock arm. The projective order-three arm permutes the six Dic5 subgroup families in two disjoint three-cycles.
+
+Therefore six initially distinct labels need **not** remain six distinct quintet subspaces after phase alignment. Exact counterexample: six ages (0,0,1,1,2,2) under one canonical labeling yield just two aligned subgroup families and rank **10**, despite six uncorrupted readings. Every collection of k distinct aligned Dic5 family subspaces has rank min(5k,25), as checked for all 63 nonempty subsets; hence reconstruction of the full 25-space requires at least five distinct families **at the same registered phase**.
+
+**Boundary:** the theorem is valid for the stated reversible C-clock transport and chosen observations, not yet for the physical lagged F3/A2c source-response law. This is an observation-coverage failure, not erasure of the carrier state itself. The group-clock lag is separate from causal nearest-neighbor hop age, eta(W)=9 standing lag, post-tick injection offset and four-register silicon readout.
+
+Proof and counterexample: [Dic5 exclusion and lag theorem](../../../corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md). Independent exact verifier: `verification/verify_dic5_phase_lag_2026_11_11.py`.
