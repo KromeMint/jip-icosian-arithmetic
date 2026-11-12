@@ -73,3 +73,9 @@ The [Book III proof chapter](seven-books/books/03-forces-fields/chapters/NESTED_
 
 - [Exact flat connection and Q8 triangle separation](corpus/research/DIC5_FORBIDDEN_PAIR_FLAT_CONNECTION_Q8_TRIANGLE_SEPARATION_2026-11-11.md): the 15 six-coset forbidden-pair permutations have a canonical six-point relabeling; all 20 K6 triangular holonomies are identity. Five Q8 matchings colour the 15 K6 edges, but their central commutator -1 belongs to the distinct 300-triangle 60-ray orthogonality geometry.
 - [Dependency-free exact verifier](verification/verify_dic5_forbidden_connection_2026_11_11.py): enumerates A5, D5/A4 subgroup incidences, canonical labels, all ordered triangle and square return tests, and the S6 abstract swap closure. **Flatness of this index connection does not prove flatness of IAM's physical field.**
+
+
+## 2026-11-11 — signed C4 interfaces: central spinor and half-clock ambiguity
+
+- [Exact signed C4 commutator/clock-lag theorem](corpus/research/SIGNED_C4_SPINOR_COMMUTATOR_AND_HALF_CLOCK_LAG_2026-11-11.md): all 300 orthogonal-ray triangle commutators are -1 while path loops telescope +1; 450 signed C4 interface measurements detect a nonzero odd component, whereas even measurements do not. **C^15=-1** creates an exact observational ambiguity between a central commutator and a fifteen-tick phase offset.
+- [Stdlib golden verifier](verification/verify_signed_c4_spinor_lag_2026_11_11.py): exact golden quaternions, 300 commutators, 450 readouts, even/odd negative controls, connected nonbipartite incidence-rank theorem, 120-vertex half-clock check. No inference of a physical source law or synthesized RTL.
