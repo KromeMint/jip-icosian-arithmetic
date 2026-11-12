@@ -63,3 +63,10 @@ Companion: `corpus/research/DIC5_FORBIDDEN_PAIR_FLAT_CONNECTION_Q8_TRIANGLE_SEPA
 | Actual physical spinor commutator measurement | **OPEN** | No phase-stamped source-dependent signed C4 instrument yet instantiated/validated in RTL |
 
 Companion: `corpus/research/SIGNED_C4_SPINOR_COMMUTATOR_AND_HALF_CLOCK_LAG_2026-11-11.md`, `verification/verify_signed_c4_spinor_lag_2026_11_11.py`.
+
+
+| Both forward and inverse clock streams distinguish completed central sign from 15-phase shift | **NO-GO, exact** | C^15=S=-1 central; C^tS=C^(t+15), C^-tS=C^-(t+15) on 120 vertices; adding second arm adds no event provenance |
+| Observable intermediate stages of Q8 displacement commutator | **Exact conditional** | Four-stage prefix differs at stages 1,2,3 from completed central reversal; requires independent stage/time observation; Q8 factors are NOT one-hop causal edges |
+| F3 physical source tick, lag, event provenance, and arbiter | **OPEN** | No native registered event trace or lawful 600-cell one-hop factorization identified by this test |
+
+Companion: `corpus/research/FORWARD_INVERSE_CLOCK_SPINOR_EVENT_HISTORY_NO_GO_2026-11-11.md` and `verification/verify_forward_inverse_spinor_history_2026_11_11.py`.
