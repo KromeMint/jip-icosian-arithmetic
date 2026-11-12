@@ -1,0 +1,41 @@
+# Nested icosian subgroup / temporal-quintet / mass / quark status ledger
+**2026-11-11 | companion to Book III nested chapter | status is claim-specific**
+
+| Claim | Grade | Evidence / caveat |
+|---|---|---|
+| 2I / centre = A5, 60 rays | Exact established group theory | Separate signed 120-node representation retained |
+| Dic5 is binary dihedral, order 20, quotient D5 order 10 | Exact | a^10=1, x²=a^5=-1, x a x^-1=a^-1 |
+| 5×6×4=120 single-pair 2T/Dic5 partition intersections | Exact | independent 900/900 A5 pair intersections and central lift |
+| 60-ray orthogonality B: 15-regular and spectrum (15¹,3²⁵,0¹⁶,-5¹⁸) | Exact | rational annihilator, projectors and ranks |
+| Six rank-five Dic5 coset projectors sum to 6/5 Pi5 | Exact checked | independent 60×60 SymPy rational matrices |
+| Pi Pj Pi = Pi/25 (15 pairs) | Exact checked | pairwise equi-isoclinic five-space result |
+| Recover Pi5 from any five of six observations | Exact checked | (5/6)(I+5 Pmissing) sum(Pi present), 6/6 |
+| Five Q8 orientation matchings form one-factorization K6 | Exact checked | explicit A4 / D5 intersection construction |
+| Abstract Q8 swaps generate S6 | Exact checked | closure 720 coordinate permutations; not subgroup 2I nor silicon machine |
+| 24-cell incidence yields 16D orthogonality-zero sector | Exact checked | centered 25 support columns span rank16 |
+| Central-even/odd C4 signed readout together ranks 120 | Earlier independent monograph | does not imply hardware routing or memory capacity |
+| Triangle commutator -1; path edge holonomy +1 | Exact prior proof | different products; -1 invisible to A5 quintet |
+| Nearest-edge A600 kills temporal quintet | Prior mathematical corpus | do not confuse with B's eigenvalue three |
+| R26 native mass invariant m=sqrt(abs(lambda lambda^sigma)) = (12,4,4,0) on matter subset | Algebraic identity under MODEL definition | not rest mass / experimental scale |
+| Spinor gap tau2=2phi², quintet tau5=1 | Exact normalized adjacency identity | persistence in averaging, not hardware delay |
+| Universal R40 golden pair persistence formula | Refuted beyond special registers | foundation audit A-02; cannot use for d4,d5,d6 |
+| Historical temporal quintet “particle,” spin-2, gravity fifth-force | Model interpretation, open experimentally | representation does not independently establish particle content |
+| Three coloured quark hexads, dark/shared belt trichotomy | Historic exact enumeration | six-flavour mapping/physical identification open |
+| Quark one-phase physical mass prediction | Rejected as originally formulated | corpus explicitly records running/rung-flow debt |
+| Composite triplet singlet multiplicity | Prior finite-group character calculation | physical QCD confinement and binding not implied |
+| Historical standing lag eta(W)=9 and sag phase | Model definitions / derivation-dependent | not identified with physical propagation delay |
+| 216 RTL post-tick override and readout pipeline | Inspected source; silicon override previously verified | N-1 displacement after N ticks; four readout registers |
+| F3 one-hop physical field apply/agree/arbitrate/transport state transition | **OPEN** | require exact implementation and source-dependent lag |
+
+## Verification execution
+- The independently authored script verification/verify_nested_quintet_mass_2026_11_11.py has passed all assertions locally (SymPy exact rational arithmetic).
+- The repository now contains the **same authored script**; GitHub post-commit fetch confirms it is on the target branch. No assertion that the repo's CI or an FPGA implementation has run it.
+- Existing supporting test files: verification/verify_dic20_quintet_bridge_2026_11_11.py, verification/verify_sewn_60_pair_clock_decagon_commutator_2026_11_11.py, verification/verify_native_ud_edge_flow.py.
+- The mathematical chapter does not modify source field-equation documents or the existing RTL.
+
+## Next irreducible proof obligations
+1. Recover literal historical A2c apply/agree/arbitrate transition and exactly identify all state variables, queues, side of action, emission time and arrival time.
+2. Compute typed sector-transfer of the **actual** transition, not an auxiliary diagonal gate, adjacency average, or arbitrary reversible wave recurrence.
+3. Verify conservation and invertibility over full signed vertex plus directed edge/face state where applicable, with collision/overlap negative controls.
+4. Identify one complete lagged field observable with independent physical measurement and reproduce it without fitted initialization or shared reference code.
+5. Derive binding and quark-running response from that operator before identifying seat-to-flavour masses.
