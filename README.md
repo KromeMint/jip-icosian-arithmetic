@@ -79,3 +79,9 @@ The [Book III proof chapter](seven-books/books/03-forces-fields/chapters/NESTED_
 
 - [Exact signed C4 commutator/clock-lag theorem](corpus/research/SIGNED_C4_SPINOR_COMMUTATOR_AND_HALF_CLOCK_LAG_2026-11-11.md): all 300 orthogonal-ray triangle commutators are -1 while path loops telescope +1; 450 signed C4 interface measurements detect a nonzero odd component, whereas even measurements do not. **C^15=-1** creates an exact observational ambiguity between a central commutator and a fifteen-tick phase offset.
 - [Stdlib golden verifier](verification/verify_signed_c4_spinor_lag_2026_11_11.py): exact golden quaternions, 300 commutators, 450 readouts, even/odd negative controls, connected nonbipartite incidence-rank theorem, 120-vertex half-clock check. No inference of a physical source law or synthesized RTL.
+
+
+## 2026-11-11 — two-arm clock event-history discriminator
+
+- [Forward/inverse clock and Q8 event-history no-go](corpus/research/FORWARD_INVERSE_CLOCK_SPINOR_EVENT_HISTORY_NO_GO_2026-11-11.md): both C^t and C^-t fail to distinguish a **completed** central commutator from a 15-step phase offset because C^15=-1 is central. A separately recorded four-stage Q8 history differs at intermediate stages 1–3. The order-4 quaternion steps are **not** nearest-neighbor causal hops.
+- [Exact native golden arithmetic witness](verification/verify_forward_inverse_spinor_history_2026_11_11.py): 300 Q8 triangle commutators, 120 signed vertices over 31 phases in each clock arm, and signed/unsigned C4 readout controls. Physical F3 lag and event-provenance acquisition remain open.
