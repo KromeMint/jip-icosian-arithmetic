@@ -60,3 +60,10 @@ The [Book III proof chapter](seven-books/books/03-forces-fields/chapters/NESTED_
 **Critical type distinctions:** the one-hop causal F3 field tick, noninvertible R6 average, and nonlocal order-30 arithmetic clock are distinct operations; the four-stage 216-plate readout delay and post-tick injection age are implementation details, not the physical lag. No new FPGA area, timing, power, quark mass or physical coupling measurement is claimed. The earlier R40 universal golden pair-law and quark one-phase mass snapshot remain flagged as invalid/superseded where appropriate.
 
 - [Independent symbolic R26/R40 mass and persistence witness](verification/verify_native_mass_register_exact_2026_11_11.py): exact golden-conjugate matter invariants and negative controls for the superseded general persistence law.
+
+
+## 2026-11-11 — Dic5 forbidden-pair theorem and lagged quintet observability
+
+- [Full group-theoretic derivation](corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md): two distinct Dic5 quotient subgroups meet in C2; their 6×6 cross-coset incidence has exactly one forbidden partner per row/column, `B_i^T B_j=2(J-S_ij)`. This yields a purely combinatorial proof of the 1/5 isoclinic quintet channel angle.
+- [Executable exact A5 witness](verification/verify_dic5_phase_lag_2026_11_11.py): all 15 cross-family exclusion matrices, projective order-3 conjugation action, all 63 nonempty subsets of six local families and an explicit lag-induced observation-rank drop, verified without floating-point arithmetic.
+- **New timing theorem:** After correcting lagged observations to a common C-clock phase, five-of-six reconstruction requires at least five *distinct aligned Dic5 families*. A constructed 6-observer lag schedule `(0,0,1,1,2,2)` collapses the family coverage from rank 25 to rank 10, without changing the underlying carrier state. This is a mathematically exact negative control, **not** a measured physical field lag or RTL readout defect.
