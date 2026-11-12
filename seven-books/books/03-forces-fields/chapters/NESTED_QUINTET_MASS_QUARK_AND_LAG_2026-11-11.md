@@ -138,4 +138,4 @@ Therefore six initially distinct labels need **not** remain six distinct quintet
 
 **Boundary:** the theorem is valid for the stated reversible C-clock transport and chosen observations, not yet for the physical lagged F3/A2c source-response law. This is an observation-coverage failure, not erasure of the carrier state itself. The group-clock lag is separate from causal nearest-neighbor hop age, eta(W)=9 standing lag, post-tick injection offset and four-register silicon readout.
 
-Proof and counterexample: [Dic5 exclusion and lag theorem](../../../corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md). Independent exact verifier: `verification/verify_dic5_phase_lag_2026_11_11.py`.
+Proof and counterexample: [Dic5 exclusion and lag theorem](../../../../corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md). Independent exact verifier: `verification/verify_dic5_phase_lag_2026_11_11.py`.
