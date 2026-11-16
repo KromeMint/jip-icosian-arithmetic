@@ -182,6 +182,42 @@ def audit():
             shell_counts.append(len(values))
     assert shell_counts==[7,7,5,5,7,7],shell_counts
     print("PASS asynchronously phased six clock pairs have distinct shell counts "+str(shell_counts))
+    # A complete repair without six live dot units: since every orbit uses
+    # the SAME orthogonal tick C, a pair's dot depends only on relative phase.
+    # dot(C^p ai, C^q bj)=dot(ai,C^(q-p) bj), with period 30.
+    # Therefore SIX exact 30-entry 4-bit readout tables are sufficient.
+    from hashlib import sha256
+    lookup=[]
+    pairs=[(a,b) for a in range(4) for b in range(a+1,4)]
+    for a,b in pairs:
+        table=[SHELL[m.dot4(seeds[a],clocks[b][delta])]
+               for delta in range(30)]
+        assert len(table)==30 and table[0]==SHELL[m.dot4(seeds[a],seeds[b])]
+        for pa in range(30):
+            for pb in range(30):
+                got=SHELL[m.dot4(clocks[a][pa],clocks[b][pb])]
+                assert got==table[(pb-pa)%30],(a,b,pa,pb,got)
+        lookup.append(table)
+    text="|".join(",".join(str(x) for x in table) for table in lookup)
+    digest=sha256(text.encode()).hexdigest()
+    print("PASS six exact 30-entry relative-phase lookup rows reproduce all 5400 pair-phase cases")
+    print("WITNESS Hailo zclock4 relative shell tables SHA256="+digest)
+    for (a,b),table in zip(pairs,lookup):
+        print("WITNESS SHELL_PAIR_"+str(a)+str(b)+"="+",".join(map(str,table)))
+    # One-hot relative phase per pair may be rotated by adv[b]-adv[a]
+    # each tick without calculating a general-purpose quaternion dot.
+    phase=[0,0,0,0];relative={(a,b):0 for a,b in pairs}
+    patterns=[(1,0,0,0),(0,1,0,1),(1,1,0,1),(0,0,1,0),
+              (1,0,1,1),(1,1,1,1),(0,0,0,0)]
+    for tick in range(101):
+        adv=patterns[tick%len(patterns)]
+        phase=[(v+d)%30 for v,d in zip(phase,adv)]
+        for a,b in pairs:
+            relative[(a,b)]=(relative[(a,b)]+adv[b]-adv[a])%30
+            assert relative[(a,b)]==(phase[b]-phase[a])%30
+            assert lookup[pairs.index((a,b))][relative[(a,b)]]==SHELL[
+                m.dot4(clocks[a][phase[a]],clocks[b][phase[b]])]
+    print("PASS 101 independent-advance frames using only six rotating relative-phase addresses")
     # The constant optimization remains valid if all four phases are always
     # lockstep; this conditional must be enforced by a temporal input contract
     # or the shell outputs need live computation under independent adv.
