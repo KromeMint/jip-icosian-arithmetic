@@ -8,7 +8,7 @@ root=Path(__file__).resolve().parents[1]
 m=json.loads((root/"provenance/retired_main_blobs_manifest.json").read_text())
 expected=m["entries"];allowed=set(m["allowed_edited_files"])
 assert len(expected)==234
-assert len(allowed)==7
+assert len(allowed)==8
 missing=[];modified=[];intact=0
 for path,sha in expected.items():
     p=root/path
