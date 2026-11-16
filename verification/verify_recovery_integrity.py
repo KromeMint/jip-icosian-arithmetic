@@ -7,6 +7,8 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 m=json.loads((root/"provenance/retired_main_blobs_manifest.json").read_text())
 expected=m["entries"];allowed=set(m["allowed_edited_files"])
+reviewed=m["reviewed_edited_blobs"]
+assert set(reviewed)==allowed, "Every edited-source exception requires a pinned reviewed blob"
 assert len(expected)==234
 assert len(allowed)==8
 missing=[];modified=[];intact=0
@@ -16,13 +18,13 @@ for path,sha in expected.items():
         missing.append(path);continue
     digest=subprocess.check_output(["git","hash-object","--",path],cwd=root,text=True).strip()
     if sha!=digest:
-        if path not in allowed: modified.append((path,sha,digest))
+        if path not in allowed or reviewed.get(path)!=digest: modified.append((path,sha,digest,reviewed.get(path)))
     else:intact+=1
 assert not missing,("MISSING HISTORICAL SOURCES",missing)
 assert not modified,("UNREVIEWED ALTERATIONS",modified)
 assert all((root/p).is_file() for p in allowed)
 assert len(list(expected))==234
-print(f"PASS recovered 234/234 historical source paths: {intact} exact old Git blobs; {234-intact} explicit repair/documentation exceptions")
+print(f"PASS recovered 234/234 historical source paths: {intact} exact old Git blobs; {234-intact} SHA-pinned reviewed exceptions")
 print("PASS preserved immutable historical branch and archived commit identity",m["archived_commit"])
 # Extra branch-specific proof gate: both separate clean foundation and repaired full original exist.
 for p in ["verification/verify_foundation_clean.py","verification/foundation_exact.py",
