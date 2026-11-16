@@ -66,6 +66,25 @@ def audit():
     assert oldmatches==0,oldmatches
     print("PASS Hailo exact ztick8 integer equations == RTL-derived Hamilton pair on 120/120")
     print("PASS negative control: historical M157 generator pair matches ztick8 on 0/120")
+    # The apparent generator discrepancy has a *precise* mathematical
+    # reconciliation: one common inner frame conjugation transports BOTH
+    # factors, not only the order-five element. This is distinct from the
+    # separate K-conjugate six-orientation construction holding g6 fixed.
+    u=((-1,1),(-1,0),(0,0),(0,1))
+    assert u in V and m.qpow(u,5)==I
+    def frame(q):return m.qmul(m.qmul(u,q),m.conj(u))
+    assert frame(historical_g5)==g5
+    assert frame(historical_g6)==g6
+    solutions=[v for v in V if
+       m.qmul(m.qmul(v,historical_g5),m.conj(v))==g5 and
+       m.qmul(m.qmul(v,historical_g6),m.conj(v))==g6]
+    assert len(solutions)==2 and set(solutions)=={u,tuple(m.neg(c) for c in u)}
+    for q in V:
+        old_tick=m.qmul(m.qmul(historical_g5,q),historical_g6)
+        assert rtl_tick(frame(q))==frame(old_tick)
+    print("PASS exact common 2I inner conjugacy: old generator pair -> RTL pair, 120/120")
+    print("PASS conjugator unique modulo central antipode (two quaternion lifts)")
+
     assert all(rtl_tick(q) in V for q in V)
     print("PASS all 120 legal ticks: even shifts, 3-bit range, 120-member closure")
     # Source 8-limb seeds as literally written in zclock4.sv.
