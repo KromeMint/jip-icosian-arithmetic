@@ -42,5 +42,7 @@ jobs:
         run: python -B verification/verify_f2_f3_f15_native_modes_exact.py
       - name: F3-F11 finite holonomy versus continuous source and variable-link candidate
         run: python -B verification/verify_f3_f11_source_typed_necessity_exact.py
+      - name: Full exact nine-eigenvalue F3/F15 spectral polynomial and trace certificate
+        run: python -B verification/verify_f3_full_spectrum_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
