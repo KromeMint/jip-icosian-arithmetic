@@ -119,7 +119,7 @@ def check_covariant_fibonacci():
     omitted=qadd(qmul(U[1],s1),qmul(qmul(U[1],U[0]),s0))
     assert omitted!=states[2]
     # Discrete gauge covariance for each tick, not just end state.
-    h=(QJ,QK,QI,QONE,QJ,QK,QI,QONE,QJ)
+    h=(QJ,QK,QI,QONE,QJ,QK,QI,QONE)
     assert len(h)==len(states)
     sh=[qmul(h[n],states[n]) for n in range(len(states))]
     Uh=[qmul(qmul(h[n+1],U[n]),conj(h[n])) for n in range(len(states)-1)]
