@@ -21,8 +21,13 @@ spec=importlib.util.spec_from_file_location("clean600",Path(__file__).with_name(
 m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 V=set(m.vertices())
 I=(m.E,m.Z,m.Z,m.Z)
-g5=((0,-1),(0,0),(1,0),(-1,1))
-g6=((1,0),(1,0),(1,0),(1,0))
+# ACTUAL RTL factorization obtained by solving its action on 1,i,j,k.
+# This is NOT the same generator pair cited in the earlier M157 Part IV chapter.
+# The other valid factorization multiplies both factors by central -1.
+g5=((0,-1),(-1,0),(1,-1),(0,0))
+g6=((1,0),(0,-1),(0,0),(1,-1))
+historical_g5=((0,-1),(0,0),(1,0),(-1,1))
+historical_g6=((1,0),(1,0),(1,0),(1,0))
 assert g5 in V and g6 in V and m.qpow(g5,5)==I and m.qpow(g6,6)==I
 def to_limbs(q):return tuple(c for p in q for c in p)
 def from_limbs(v):return tuple((v[i],v[i+1]) for i in (0,2,4,6))
@@ -55,7 +60,12 @@ def orbit(seed):
 
 def audit():
     assert all(rtl_tick(q)==quat_tick(q) for q in V)
-    print("PASS Hailo exact ztick8 eight-output equations == Hamilton g5*q*g6 on all 120 vertices")
+    # A crucial negative control. The generator pair in the earlier history
+    # is valid 2I algebra but is NOT the pair realized by this particular RTL.
+    oldmatches=sum(rtl_tick(q)==m.qmul(m.qmul(historical_g5,q),historical_g6) for q in V)
+    assert oldmatches==0,oldmatches
+    print("PASS Hailo exact ztick8 integer equations == RTL-derived Hamilton pair on 120/120")
+    print("PASS negative control: historical M157 generator pair matches ztick8 on 0/120")
     assert all(rtl_tick(q) in V for q in V)
     print("PASS all 120 legal ticks: even shifts, 3-bit range, 120-member closure")
     # Source 8-limb seeds as literally written in zclock4.sv.
