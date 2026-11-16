@@ -71,3 +71,5 @@ These are new findings from the clean mathematical audit, **not** claims about r
 - [CI 43869836091](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869836091): exact six 30-entry relative-phase LUTs matching all 5,400 asynchronous states.
 
 Any failure of these gates must include actual failing numerical/source input, not only an assessment that the user's physics model violates an external convention. Any success remains confined to the explicitly defined typed mathematical object and revision.
+
+**Clock Gate C3a — double-spinor exact compression (new).** After independently deriving the 30-entry phase-difference conjoin, exploit `T^{15}=-I` to test the stronger relation `L_ab[d+15]=-L_ab[d]`. Derive six 15-entry tables plus a phase-half sign and check all 5,400 pairwise states without tolerances. Distinguish values of signed golden dot from the finite 4-bit shell codes, which may intentionally separate antipodal values. [Original 90-entry execution 43870281004](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43870281004). Hardware memory/resource estimates remain open until independent RTL synthesis.
