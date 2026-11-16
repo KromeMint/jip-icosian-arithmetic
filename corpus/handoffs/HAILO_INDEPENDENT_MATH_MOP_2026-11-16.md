@@ -73,3 +73,23 @@ These are new findings from the clean mathematical audit, **not** claims about r
 Any failure of these gates must include actual failing numerical/source input, not only an assessment that the user's physics model violates an external convention. Any success remains confined to the explicitly defined typed mathematical object and revision.
 
 **Clock Gate C3a — double-spinor exact compression (new).** After independently deriving the 30-entry phase-difference conjoin, exploit `T^{15}=-I` to test the stronger relation `L_ab[d+15]=-L_ab[d]`. Derive six 15-entry tables plus a phase-half sign and check all 5,400 pairwise states without tolerances. Distinguish values of signed golden dot from the finite 4-bit shell codes, which may intentionally separate antipodal values. [Original 90-entry execution 43870281004](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43870281004). Hardware memory/resource estimates remain open until independent RTL synthesis.
+
+## Priority spectral-proof mop: independent F2/F3/F15 reconstruction
+
+**Primary source:** `corpus/historical_transcriptions/C-PrimeFramework_FieldEquationsV_3.docx.md`, F2, F3 and F15 (derived sidecar, original primary DOCX controls source wording). **Complete new mathematical chapter:** `seven-books/books/03-forces-fields/chapters/F2_F3_F15_NATIVE_GRAPH_SPECTRUM.md`.
+
+**Gate S1 — F2 support.** Prove that the random-unitary channel `E_q(X)=Σ_g q(g)L_g X L_g†` is completely positive, TP and unital for any normalized nonnegative `q`, but the fixed algebra equals the commutant of the **support-generated** subgroup. Test `q(delta_identity)` and a noncentral rank-one projection as a concrete counterexample to an unconditional full-group commutant claim. State the support-generation hypothesis needed to recover the printed F2 statement.
+
+**Gate S2 — exact F3 walk and strictness.** Independently rebuild `A` as the 120×120 nearest-neighbor adjacency of the actual icosians, `P=A/12`. Show 12-regularity, symmetry, uniform Haar fixed state, `D(Pp||Haar)≤D(p||Haar)`, and the exact point-mass one-step decrease `ln12`. Show that Haar itself has **equality**; unqualified strictness is false.
+
+**Gate S3 — full exact nine-mode F3 gap.** Rebuild and evaluate the exact degree-nine polynomial `p(X)=X(X+2)(X−12)(X²−9)(X²−4X−16)(X²−6X−36)`. Require `p(A)e_v=0` for ALL 120 integer basis vectors. Independently construct a length-nine Krylov sequence, prove rank nine modulo a suitable prime (e.g. 101), and compute nine exact traces `tr(A^k)` for `k=0..8`. Solve the nine-root Vandermonde system rather than copying multiplicities. Targets after derivation: `12^1,(6φ)^4,(6ψ)^4,(4φ)^9,(4ψ)^9,3^16,(-3)^16,0^25,(-2)^36`, with `ψ=1−φ`; thus `|λ_2(P)|=φ/2` and `gap=1/(2φ²)`.
+
+**Gate S4 — 25 *explicit* null modes.** Construct the 3×3 quaternion adjoint `R_q` exactly from `q i q^-1,q j q^-1,q k q^-1`. Let it act on five symmetric traceless 3×3 tensors; build all 25 matrix-coefficient functions `f_ab(q)=[ρ_5(q)]_ab`. Check `Σ_(r∈N(1))ρ_5(r)=0_5` in `Q(φ)`, check `A f_ab=0` for all 25 functions and all 120 seats, and prove coefficient rank 25 mod 101 using the root `φ=23 mod101`. Independently prove `rank(A)=95` mod101, bounding its rational nullity above by25. Together they prove `ker(A)` exactly equals this constructed 25-dimensional five-plet space. Do not equate “zero eigenvalue” automatically to an observed physical mass of zero.
+
+**Gate S5 — F11 dependency.** The identity `gap=1/(2φ²)` is now a verified graph theorem. Check the remaining definition `κ=(π/3)²` and the resulting exact number `G_nat=κ/gap=2φ²π²/9` separately from the still-unproved dynamical source→curvature imprint `curv_e−Λ=G_nat rho_hat_e`. A dimensionless algebraic coefficient and a physically validated field equation must not share a PASS grade.
+
+**Executed references to consult AFTER independent reconstruction:**
+- [F2/F3/F15 full 25-mode certificate, CI 43871220625](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43871220625)
+- [Full nine-eigenvalue polynomial/trace proof, CI 43871617888](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43871617888)
+
+For any counterexample, report the exact input distribution or vertex, the tested source statement, the smallest failure, and whether it invalidates an algebraic fact, a universal quantifier, a proof attribution, or a proposed physical interpretation.
