@@ -131,6 +131,24 @@ def check_covariant_fibonacci():
     print("PASS P-H.2: 6 injected steps, exact Fibonacci Green reconstruction and gauge covariance")
     print("PASS negative controls: reversed noncommuting transports and dropped residual fail")
 
+def rank_mod_prime(mat,prime=101):
+    """Exact finite-field rank: rank over Q is at least this value."""
+    a=[[int(x)%prime for x in row] for row in mat]
+    rows=len(a);cols=len(a[0]);r=0
+    for c in range(cols):
+        p=next((i for i in range(r,rows) if a[i][c]),None)
+        if p is None:continue
+        a[r],a[p]=a[p],a[r]
+        inv=pow(a[r][c],-1,prime)
+        a[r][c:]=[(v*inv)%prime for v in a[r][c:]]
+        for j in range(r+1,rows):
+            if a[j][c]:
+                t=a[j][c]
+                a[j][c:]=[(x-t*y)%prime for x,y in zip(a[j][c:],a[r][c:])]
+        r+=1
+        if r==rows:break
+    return r
+
 def check_native_incidence_projector():
     """Independently construct 25 Hurwitz coset supports from the clean 120-set."""
     V=m.vertices();p={v:i for i,v in enumerate(V)}
@@ -171,6 +189,20 @@ def check_native_incidence_projector():
     # Graph-neighbor incidence: Ab=3(1-b), including zero inside each 24-cell.
     A=[{i for i,v in enumerate(V) if m.dot4(u,v)==(0,2)} for u in V]
     assert set(map(len,A))=={12}
+    # Pi=(Q-J)/30 is idempotent; trace(Pi)=120*(5-1)/30=16.
+    # This gives an exact rank-16 eigenvalue -3 subspace.
+    assert all(Q[i][i]==5 for i in range(120))
+    assert sum(Q[i][i]-1 for i in range(120))==480
+    for a in range(120):
+        for b in range(120):
+            assert sum(Q[v][b]-1 for v in A[a])+3*(Q[a][b]-1)==0
+    # Prove the eigenspace contains NO additional rational directions:
+    # rank_F101(A+3I)=104 implies rank_Q>=104 and nullity_Q<=16.
+    Aplus=[[int(j in A[i])+3*int(i==j) for j in range(120)]
+           for i in range(120)]
+    assert rank_mod_prime(Aplus,101)==104
+    print("PASS P-H.6: eigenvalue -3 multiplicity EXACTLY 16 (rank-104 modular upper bound)")
+
     for Cj in C:
         assert all(sum(w in Cj for w in A[v])==(0 if v in Cj else 3)
                    for v in range(120))
