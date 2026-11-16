@@ -41,7 +41,7 @@ def exact_coset_trace_alphabet():
     # Finite 2I holonomy, if every edge is 2I valued, must be in 2I.
     carrier_trace={q[0] for q in V}
     assert len(carrier_trace)==9,carrier_trace
-    abs_carrier_trace={v if m.sign_golden(v)>=0 else m.neg(v) for v in carrier_trace}
+    abs_carrier_trace={frozenset((v,m.neg(v))) for v in carrier_trace}
     assert len(abs_carrier_trace)==5,abs_carrier_trace
     print("PASS 2I link holonomy has nine signed scalar traces, five SO(3) principal-angle classes")
     # Source freedom: choose 8 strictly increasing rational non-Haar
@@ -61,8 +61,35 @@ def exact_coset_trace_alphabet():
     print("PASS no-go: finite 2I principal-angle-only curvature cannot satisfy F11 universally for arbitrary KL inputs")
 
 def exact_nonflat_transport():
-    # Choose a genuine five-cycle around one 600-cell edge,
-    # constructing F5 transport directly from the original vertices.
+    """Nonflat proper holonomy on an ACTUAL 600-cell pentagonal edge link."""
+    # Quaternion coefficients in Q(phi), stored exactly as rational pairs;
+    # no float and no unjustified 2I restriction on the injected link.
+    def zz(a=0,b=0):return (F(a),F(b))
+    ZZ=zz();OO=zz(1)
+    def zadd(a,b):return (a[0]+b[0],a[1]+b[1])
+    def zneg(a):return (-a[0],-a[1])
+    def zsub(a,b):return zadd(a,zneg(b))
+    def zmul(a,b):return (a[0]*b[0]+a[1]*b[1],
+                         a[0]*b[1]+a[1]*b[0]+a[1]*b[1])
+    def qmultiply(a,b):
+        w,x,y,z=a;W,X,Y,T=b
+        return (zsub(zsub(zsub(zmul(w,W),zmul(x,X)),zmul(y,Y)),zmul(z,T)),
+                zadd(zadd(zsub(zmul(w,X),zmul(z,Y)),zmul(x,W)),zmul(y,T)),
+                zadd(zsub(zadd(zmul(w,Y),zmul(y,W)),zmul(x,T)),zmul(z,X)),
+                zadd(zsub(zadd(zmul(w,T),zmul(x,Y)),zmul(y,X)),zmul(z,W)))
+    def qconj(a):return (a[0],zneg(a[1]),zneg(a[2]),zneg(a[3]))
+    def qnorm2(a):
+        out=ZZ
+        for v in a:out=zadd(out,zmul(v,v))
+        return out
+    IQ=(OO,ZZ,ZZ,ZZ)
+    def qr(q):return tuple((F(a,2),F(b,2)) for a,b in q)
+    def multiply_chronological(edges):
+        acc=IQ
+        for edge in edges:acc=qmultiply(edge,acc)
+        return acc
+    def rotor(t):
+        return (zz((1-t*t)/(1+t*t)),zz(2*t/(1+t*t)),ZZ,ZZ)
     A=[{j for j,v in enumerate(V) if m.dot4(q,v)==(0,2)} for q in V]
     u=0;v=min(A[u]);C=A[u]&A[v]
     assert len(C)==5
@@ -73,41 +100,36 @@ def exact_nonflat_transport():
         ring.append(next(iter(x)))
     assert ring[0] in A[ring[-1]]
     assert len(set(ring))==5
-    # This pentagon lies within the rational Hurwitz subgroup only
-    # if all vertices have phi-free coordinates; no such requirement here.
-    # Work in exact Q(phi) by using carrier reference m.qmul and a
-    # rational external rotor R(t) represented as a unit quaternion
-    # with rational coefficients acting in R^4.
-    # Choose basis frame at vertices and canonical rational test on
-    # an algebraically conjugate auxiliary rational loop: 1,i,j,k,1.
-    # The result works for ANY base pure-frame loop, so this is a
-    # nontrivial *construction*, not a 600-cell-specific loop census.
-    frames=(Q_ID,Q_I, (F(0),F(0),F(1),F(0)), (F(0),F(0),F(0),F(1)),Q_ID)
-    edges=[qmul(frames[i+1],qc(frames[i])) for i in range(4)]
-    assert chain_earliest_first(edges)==Q_ID
+    frames=[qr(V[idx]) for idx in ring]
+    assert all(qnorm2(q)==OO for q in frames)
+    edges=[qmultiply(frames[(i+1)%5],qconj(frames[i])) for i in range(5)]
+    assert multiply_chronological(edges)==IQ
+
     traces=[]
     for t in (F(0),F(1,7),F(1,5),F(1,3),F(1,2),F(1)):
-        rotor=rational_unit(t)
-        assert qnorm(rotor)==1
-        perturbed=[qmul(rotor,edges[0])]+edges[1:]
-        H=chain_earliest_first(perturbed)
-        assert H[0]==rotor[0] and qnorm(H)==1
-        # Exact vertex-frame gauge transformation
-        gauges=(Q_I, frames[1], frames[2],frames[3],Q_I)
-        transformed=[qmul(qmul(gauges[i+1],perturbed[i]),qc(gauges[i]))
-                     for i in range(4)]
-        H2=chain_earliest_first(transformed)
-        assert H2==qmul(qmul(gauges[0],H),qc(gauges[0]))
-        assert H2[0]==H[0]
+        R=rotor(t)
+        assert qnorm2(R)==OO
+        perturbed=[qmultiply(R,edges[0])]+edges[1:]
+        H=multiply_chronological(perturbed)
+        assert H[0]==R[0] and qnorm2(H)==OO
+        # Independent and nonuniform 2I-valued vertex gauge changes.
+        gauges=[frames[(i+2)%5] for i in range(5)]
+        transformed=[qmultiply(qmultiply(gauges[(i+1)%5],perturbed[i]),qconj(gauges[i]))
+                     for i in range(5)]
+        H2=multiply_chronological(transformed)
+        assert H2==qmultiply(qmultiply(gauges[0],H),qconj(gauges[0]))
+        assert H2[0]==H[0] and qnorm2(H2)==OO
         traces.append(H[0])
     assert len(set(traces))==6
-    print("PASS explicit variable proper holonomy from rational unit link deformation, six distinct exact traces")
-    print("PASS loop-based gauge covariance: H->g0 H g0^-1, scalar trace invariant at six source settings")
-    # Distinct deformation choices for SAME source density show
-    # the source-to-connection map isn't determined by F5/F6.
-    a,b=rational_unit(F(1,4)),rational_unit(F(1,3))
-    assert a!=b and a[0]!=b[0]
-    print("PASS non-uniqueness: two different source-to-rotor laws produce distinct curvatures at same source")
+    print("PASS real 600-cell pentagon: variable proper holonomy with six exact rational-golden traces")
+    print("PASS arbitrary vertex-gauge covariance: proper H conjugates at basepoint, Re H invariant")
+
+    # A source alone does not determine a dynamical connection:
+    # two different arbitrary source-to-link-rotor assignments give
+    # different holonomies even with the same 600-cell geometry.
+    x,y=rotor(F(1,4)),rotor(F(1,3))
+    assert x[0]!=y[0] and qnorm2(x)==qnorm2(y)==OO
+    print("PASS source-to-connection non-uniqueness: explicit two valid rotors with different curvatures")
 
 def diffusion_vs_permutation():
     # Exact 600-cell adjacency random walk and a deterministic carrier tick.
