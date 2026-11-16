@@ -30,5 +30,7 @@ jobs:
         run: python -B verification/reference_24cell.py
       - name: Exact typed Book II-to-field bridge including negative controls
         run: python -B verification/verify_typed_bridge_exact.py
+      - name: Native Hilbert regular/coherent metric interface and Born overlap alphabet
+        run: python -B verification/verify_hilbert_frame_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
