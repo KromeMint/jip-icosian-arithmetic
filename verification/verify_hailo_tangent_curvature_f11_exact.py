@@ -33,7 +33,7 @@ def phi_div(a,b):
     b0,b1=b;N=b0*b0+b0*b1-b1*b1
     assert N
     a0,a1=a
-    return (F(a0*(b0+b1)+a1*b1,N),
+    return (F(a0*(b0+b1)-a1*b1,N),
             F(a1*(b0+b1)-a0*b1-a1*b1,N))
 def z_fone_minus(r):return (F(1)-r[0],-r[1])
 def cross(a,b):
