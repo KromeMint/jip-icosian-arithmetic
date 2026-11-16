@@ -46,5 +46,7 @@ jobs:
         run: python -B verification/verify_f3_full_spectrum_exact.py
       - name: Exact 720-edge causal lag and local phase injection field dynamics
         run: python -B verification/verify_causal_lag_dynamic_field_exact.py
+      - name: Global 600-cell edge-defect connection, 1200 plaquettes and gauge covariance
+        run: python -B verification/verify_global_variable_edge_connection_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
