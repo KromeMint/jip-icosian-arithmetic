@@ -6,7 +6,7 @@ Generated against two immutable snapshots:
 
 **All historic paths listed below have now been restored to the active rebuild branch.** An unchecked box means the claim-bearing content still requires individually scoped re-verification; it does **not** mean the file is absent. Original source blob hashes are retained so a verified source can be distinguished from corrected/annotated variants. See [234-file SHA preservation manifest](provenance/retired_main_blobs_manifest.json) and [executed integrity audit](verification/verify_recovery_integrity.py). Restoring a proof manuscript verbatim preserves research and historical findings; it does not automatically certify every derivation or physical correspondence.
 
-Total changed or added files after clean base: **208**. Source restoration against retired `main`: **234/234 historical paths present**, with **227 exact archived blobs and 7 explicitly disclosed annotated/repaired files**. **15 Python verification sources** have now been reconstructed/replayed and freshly executed; the recovered Book I chapter remains only partially witnessed. All unchecked files have been reinstated as research sources; their proof claims remain staged for re-certification.
+Total changed or added files after clean base: **208**. Source restoration against retired `main`: **234/234 historical paths present**, with **226 exact archived blobs and 8 explicitly disclosed annotated/repaired files**. **15 Python verification sources** have now been reconstructed/replayed and freshly executed; the recovered Book I chapter remains only partially witnessed. All unchecked files have been reinstated as research sources; their proof claims remain staged for re-certification.
 
 ## Repository index (1)
 
