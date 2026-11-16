@@ -38,5 +38,7 @@ jobs:
         run: python -B verification/verify_f5_f6_f11_field_boundary_exact.py
       - name: Exact independent Hailo RTL four-clock source reconstruction
         run: python -B verification/verify_hailo_four_clock_rtl_source_exact.py
+      - name: Exact F2 support, F3 native walk and F15 full zero-mode rank proof
+        run: python -B verification/verify_f2_f3_f15_native_modes_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
