@@ -48,5 +48,7 @@ jobs:
         run: python -B verification/verify_causal_lag_dynamic_field_exact.py
       - name: Global 600-cell edge-defect connection, 1200 plaquettes and gauge covariance
         run: python -B verification/verify_global_variable_edge_connection_exact.py
+      - name: Exact Hailo tick-tangent commutator versus later F11 source typing
+        run: python -B verification/verify_hailo_tangent_curvature_f11_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
