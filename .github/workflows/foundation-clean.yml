@@ -14,6 +14,8 @@ jobs:
           python-version: '3.12'
       - name: Verify 234-source historical restoration integrity
         run: python -B verification/verify_recovery_integrity.py
+      - name: Repository structural and coverage audit
+        run: python -B verification/audit_repository_structure.py
       - name: Exact carrier and geometry gates
         run: python -B verification/verify_foundation_clean.py
       - name: Replayed Book I golden and String Mathematics witness
