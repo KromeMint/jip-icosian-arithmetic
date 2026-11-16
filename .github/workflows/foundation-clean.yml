@@ -34,5 +34,7 @@ jobs:
         run: python -B verification/verify_hilbert_frame_exact.py
       - name: Exact 60-ray 75-context geometric Born and nonquadratic control
         run: python -B verification/verify_hilbert_contexts_exact.py
+      - name: All F5/F6 faces and conditional F11 field negative control
+        run: python -B verification/verify_f5_f6_f11_field_boundary_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
