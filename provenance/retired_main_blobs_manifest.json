@@ -243,6 +243,7 @@
     "corpus/BOOK_I_STRING_MATHEMATICS.md",
     "corpus/audits/FOUNDATION_AUDIT_2026-11-10.md",
     "verification/clock_string_order4_exact.py",
-    "verification/foundation_exact.py"
+    "verification/foundation_exact.py",
+    "seven-books/README.md"
   ]
 }
