@@ -44,3 +44,13 @@ They are **archived research claims**, not automatically false, and require sepa
 
 ## Critical mathematical boundary
 The finite 2I carrier closes under Hamilton multiplication. Its real/complex representation and amplitude spaces admit superpositions not confined to the 120 discrete states. Do not impose finite carrier membership on such projected data.
+
+## Committed-source GitHub Actions execution receipt (2026-11-16)
+
+- **Commit:** `1968eb871fb9d326eaf2639d99daed93e4566c4b` (new verifier, mutation control, newly rebuilt Book III and replay inventory in place).
+- **Workflow:** [Rebuilt exact icosian foundation, run 43859147665](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859147665).
+- **GitHub status:** `completed`; **conclusion:** `success`.
+- **Job gates:** Python 3.12 `verification/verify_foundation_clean.py` followed by `verification/test_mutated_j_row.py` with `-B` and assertion checks enabled.
+- **Additional successful workflow receipts:** [43859091952](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859091952) and [43858945977](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43858945977).
+
+**Interpretation:** This is an actual executed CI PASS of the committed rebuilt scripts, not merely a copied success statement. Subsequent math stages remain unverified until independently replayed.
