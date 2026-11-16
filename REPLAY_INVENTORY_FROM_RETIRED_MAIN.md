@@ -1,0 +1,232 @@
+# Quarantined research replay inventory
+
+Generated against two immutable snapshots:
+- **Base:** `c4e179d307bfdbb0f53ebc42e159976bfd9f76fb` (before unsupported foundation audit)
+- **Archive:** `0f4b63576db0d16ed7f73124ff1788bb801b40a1` (old main)
+
+A path listed below is a recovery candidate, **NOT** a proved claim or approved cherry-pick. The old snapshot and its Git blob SHA preserve exact historical contents. Reintroduce only after an independently executed source-SHA-bound verifier and a clean proof ledger.
+
+Total changed or added files after clean base: **208**.
+
+## Repository index (1)
+
+- [ ] **MODIFIED** `README.md` — archived blob `749cfdce867e3e0234af4030f5968da85a4f6824`
+
+## Main corpus, analyses and research (86)
+
+- [ ] **ADDED** `corpus/BOOK_III_A_GOLDEN_EDGE_CONTINUATION.md` — archived blob `4d28fa2ced132762961e42c3ebb6b578e69f0295`
+- [ ] **ADDED** `corpus/BOOK_III_ICOSIAN_GEOMETRY.md` — archived blob `ea32fa72bf54230b0dd0166520366f5d9e0751d2`
+- [ ] **ADDED** `corpus/BOOK_II_COMPARATIVE_STRING_OPERATORS.md` — archived blob `3729a0241a7a47958902bfe93aac7b666a063f4a`
+- [ ] **MODIFIED** `corpus/BOOK_I_STRING_MATHEMATICS.md` — archived blob `66eb558fb50a469b427ee0dd9b33449be334bfeb`
+- [ ] **MODIFIED** `corpus/EDITORIAL_CHARTER.md` — archived blob `a93c07d4d39cfeccd8e6157eedda6208fd6fe470`
+- [ ] **ADDED** `corpus/audits/CLOCK_BIVECTOR_5_3_15_30_EXACT_2026-11-11.md` — archived blob `82ff8e21d3b2cfd902d8dff5dced837ac73a2fd6`
+- [ ] **ADDED** `corpus/audits/CLOCK_INVARIANT_TWO_PLANES_AND_GOLDEN_QUARTIC_2026-11-11.md` — archived blob `632cade7b7b1441bbe229dfb828ad807ec59456d`
+- [ ] **ADDED** `corpus/audits/CLOCK_STRING_RECURRENCE_AND_GALOIS_PAIR_2026-11-11.md` — archived blob `363bbca86f53e0d1d1088fe49f742c64f646042a`
+- [ ] **ADDED** `corpus/audits/CROSS_CORPUS_MATHEMATICAL_LEADS_2026-11-10.md` — archived blob `c7c127d30ee99fbd0bb61287fbc3d2600287f2cf`
+- [ ] **ADDED** `corpus/audits/EARLY_FIRST_PRINCIPLES_AUDIT.md` — archived blob `9a9d58c5b25eb608df12e1a4a5f223f0bd7a6b08`
+- [ ] **ADDED** `corpus/audits/EIGHT_GOLDEN_LANES_CYCLOTOMIC_CLOCK_2026-11-11.md` — archived blob `ccee7d7f7ab35c748fc9585651e5b00a121aee82`
+- [ ] **ADDED** `corpus/audits/FOUNDATION_AUDIT_2026-11-10.md` — archived blob `fe39fa21376d20ba59276fe4df4c7378360728f6`
+- [ ] **ADDED** `corpus/audits/GALOIS_RECURSION_CLOCK_AND_SIX_VERTEX_SEAM_2026-11-11.md` — archived blob `0a09133a45ed28f5d2d1813028cbdf24b72f45da`
+- [ ] **ADDED** `corpus/audits/GALOIS_SHADOW_CLOCK_CYCLOTOMIC30_2026-11-11.md` — archived blob `8d57897a766c2b4f65d2dad4da556673340a06d9`
+- [ ] **ADDED** `corpus/audits/H24_H12_INCIDENCE_2026-11-10.md` — archived blob `2e12204d19b9c0d95f850c6acbee55a203efa609`
+- [ ] **ADDED** `corpus/audits/H30_SECOND_ORDER_FULL_SCOPE_2026-11-10.md` — archived blob `296b861824dfdd66d2feae87e381bbbbbbcfa6d3`
+- [ ] **ADDED** `corpus/audits/HURWITZ_24CELL_NESTED_GEOMETRY_2026-11-11.md` — archived blob `21bac75e10749f3e7a43e3daceb21a4bc2447f12`
+- [ ] **ADDED** `corpus/audits/HURWITZ_3_4_8_12_SUBGROUP_CUT_CLOCK_AUDIT_2026-11-11.md` — archived blob `7df2684ed77779845aa2f6511ba52f9702e1343d`
+- [ ] **ADDED** `corpus/audits/NATIVE_24_CELL_DOUBLE_COSET_INCIDENCE_2026-11-10.md` — archived blob `5280409bef1f650bacddb4be54b73346892b682d`
+- [ ] **ADDED** `corpus/audits/NATIVE_24_CORE_SHADOW_TRIT_THEOREM_2026-11-10.md` — archived blob `0c860bec57f8333b8ad823fe2b75549d93d3747f`
+- [ ] **ADDED** `corpus/audits/NATIVE_600_CELL_HOLONOMY_ATLAS_V1_2026-11-10.md` — archived blob `630fd7488c965553a3e584af083cd98e31e56fcc`
+- [ ] **ADDED** `corpus/audits/NATIVE_FIBONACCI_COORDINATE_AND_PRODUCT_STRING_CALCULUS_2026-11-10.md` — archived blob `39a8e73965c7e86142baa7b88f51aae53a724939`
+- [ ] **ADDED** `corpus/audits/NATIVE_FIBONACCI_TRACE_FIBER_HOLONOMY_2026-11-10.md` — archived blob `3ca2596c682badf49591ede0e09efef456aa61e9`
+- [ ] **ADDED** `corpus/audits/NATIVE_INCIDENCE_STRING_CALCULUS_2026-11-10.md` — archived blob `10939d14e8c8fe0f5df0e0bf4570047a5d76eb5a`
+- [ ] **ADDED** `corpus/audits/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2_2026-11-10.md` — archived blob `15d158127c1e0acf077daeca488c81f9aed31324`
+- [ ] **ADDED** `corpus/audits/NATIVE_SHORTEST_ADJACENCY_QUALIFIER_2026-11-10.md` — archived blob `aabbdef3f03a5c3a14854ed0f95c6f99a47bbd01`
+- [ ] **ADDED** `corpus/audits/NESTED_24CELL_LOSSLESS_600CELL_BUS_WITNESS_2026-11-11.md` — archived blob `d89f0033cf50a19015c1300cb554d9bd1afa97ba`
+- [ ] **ADDED** `corpus/audits/NESTED_HOLONOMY_OVERLAP_2026-11-10.md` — archived blob `3c0d7d184e1a783ca9e62f5cd4ab0ec20bebc4d3`
+- [ ] **ADDED** `corpus/audits/PHYSICS_FIRST_NATURAL_ORDERING_SELECTION_2026-11-11.md` — archived blob `15f2769f8da516472d350316d744019cf244ac3d`
+- [ ] **ADDED** `corpus/audits/PRIME_FRAMEWORK_AXIOMS_TO_PHYSICS_SOURCE_READIN_2026-11-11.md` — archived blob `15296303198be7a3f46b0cbdb8af7766607d6674`
+- [ ] **ADDED** `corpus/audits/R22_SPIN4_SO4_DOUBLE_COVER_PRECISION_2026-11-11.md` — archived blob `0ebfd879c2dde38f80b71c1d5c75a449c60d6ec0`
+- [ ] **ADDED** `corpus/audits/R4_BILINEAR_INVARIANTS_RECONCILIATION_2026-11-11.md` — archived blob `43446a088ba9f5a4f310d37fda203ccf9709af77`
+- [ ] **ADDED** `corpus/audits/SEPTEMBER_GOLDEN_STRING_AND_SILICON_SOURCE_RECONCILIATION.md` — archived blob `cc3f7d22f922de9c0d59cffa4a2b1e5e5941b7b6`
+- [ ] **ADDED** `corpus/audits/SHADOW_H6_FOUR_RELATIVE_TRANSPORT_CLASSES_2026-11-11.md` — archived blob `e718f3123f6f976556a9b8a20e54041c68849dc0`
+- [ ] **ADDED** `corpus/data/native_subsystems/cell_49_supports.csv` — archived blob `c3870def7411a26c75959c7220877879c3c00594`
+- [ ] **ADDED** `corpus/data/native_subsystems/cross_bridge_24x24.csv` — archived blob `6a67f1c1e94c481e24dc870080c8cf78638ebe2f`
+- [ ] **ADDED** `corpus/data/native_subsystems/gram_49.csv` — archived blob `1c5d1585ec1a41362f2a2adfb7de2a573e1e9203`
+- [ ] **ADDED** `corpus/data/native_subsystems/gram_gate16.csv` — archived blob `9bdcfd2f231184a162b76393b13f723f66daa780`
+- [ ] **ADDED** `corpus/data/native_subsystems/subsystem_addresses_216.csv` — archived blob `822af837b37c8649c0e09de41aeeb7315126f691`
+- [ ] **ADDED** `corpus/data/string_holonomy/canonical_full_coordinate_216.csv` — archived blob `7b6ab9f78f9a3c2609563815da6ea7318b677bdf`
+- [ ] **ADDED** `corpus/data/string_holonomy/explicit_23_oriented_interface_routes.csv` — archived blob `2d59087a67f8a582778e9d7ffe01a052cc908e2a`
+- [ ] **ADDED** `corpus/data/string_holonomy/integral_23x23_cocycle_pairing.csv` — archived blob `ddabf2d7277ad57d82af0ee81202bf43e3611c01`
+- [ ] **ADDED** `corpus/data/string_holonomy/interface_23_cycle_witness.csv` — archived blob `0df19a777d24b14f15f34900c67025416fb5b53f`
+- [ ] **ADDED** `corpus/definitions/NATIVE_CLOCK_SCOPE.md` — archived blob `adb834776ea8c94710286618d4413bfde8e832ca`
+- [ ] **ADDED** `corpus/handoffs/HAILO_FIBONACCI_NIELSEN_INTERFACE_WORKORDERS_2026-11-11.md` — archived blob `92a7f4e99efab1ce612acd376bf1f8ae50ecbe33`
+- [ ] **ADDED** `corpus/handoffs/HAILO_NATIVE_CHAIN_OPERATOR_HANDOFF_2026-11-11.md` — archived blob `a382dcc6c87b30b81b0c014a2230eb2c376d7026`
+- [ ] **ADDED** `corpus/handoffs/HAILO_PHYSICS_FIRST_ORDERING_READIN_2026-11-11.md` — archived blob `abe382af1c46800af08f48826f253ebec59b4b2e`
+- [ ] **ADDED** `corpus/handoffs/STRING_HOLONOMY_HAILO_2026-11-11.md` — archived blob `66afb63c334a1b0fa7a118b6a363338bb0a1ef05`
+- [ ] **ADDED** `corpus/handoffs/STRING_HOLONOMY_PART_IV_HAILO_H24_CLOCK_READIN_2026-11-11.md` — archived blob `1e6af99cf7a15070d8077f2b67bca0b4d274cec6`
+- [ ] **ADDED** `corpus/historical_transcriptions/early_first_principles/Prime Framework Full First Principals V_1_0.docx.md` — archived blob `8657f7d143ae1bd4f24c7d1d0a196357bf821bf6`
+- [ ] **ADDED** `corpus/historical_transcriptions/early_first_principles/Prime Framework Full First Principals V_1_1.docx.md` — archived blob `5027fe5312cf68c5e969e9ee734c355227735fad`
+- [ ] **ADDED** `corpus/historical_transcriptions/early_first_principles/Prime Framework Full First Principals V_1_2.docx.md` — archived blob `fa9965b16624dbd97eec47a8fb72880e60f8c45b`
+- [ ] **ADDED** `corpus/historical_transcriptions/early_first_principles/Prime Framework Full First Principals and Claim Proofs V_1_0.docx.md` — archived blob `feb5f95641b22b7613dc3a3b2be1789b92e338b0`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/module-1__module-1-source.md` — archived blob `a1dbbea0307ff07fb7513c610ab85855fa04a461`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/module-2__module-2-source.md` — archived blob `a8f642592614fd59d46dce8d55f5a1a537c463d2`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/module-3__module-3-source.md` — archived blob `b7bfca0cf2201643201dae1c2d20caa4e2b50848`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/module-4__module-4-source.md` — archived blob `e6d4d0286ddd330d79610fcf798907f77438eafb`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/module-5__module-5-source.md` — archived blob `9a04b56930651a1e814d392adad96dbdcaa86785`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/module-6__module-6-source.md` — archived blob `ff308b778143661c8b0eb6de2b8c5040744a3570`
+- [ ] **ADDED** `corpus/historical_transcriptions/string_mathematics/course_sources/series-summary-source.md` — archived blob `34d6926c21f9e5a083698503bfb7130970dc1a35`
+- [ ] **ADDED** `corpus/milestones/FOUNDATION_MILESTONE_01_NATIVE_CONTINUATION.md` — archived blob `4a5154f826021d3d8ceb4563ccb981e91b48463a`
+- [ ] **ADDED** `corpus/proofs/PROJECTIVE_INTERFACE_Q8_DIC5_TEMPORAL_QUINTET_FULL_PROOFS_2026-11-11.md` — archived blob `4b7760d4ea61cc954dc9a9223e6c3fbcc35fac31`
+- [ ] **ADDED** `corpus/proofs/STRING_GOLDEN_FIBONACCI_FULL_DERIVATIONS_PART_II_2026-11-11.md` — archived blob `fe3ebe70f8a3a9148ad37f5d35de1deb614f201e`
+- [ ] **ADDED** `corpus/proofs/STRING_HOLONOMY_FULL_DERIVATIONS_PART_II_2026-11-11.md` — archived blob `f12644e0e59073fa9ba6d6f0424517f87198be52`
+- [ ] **ADDED** `corpus/proofs/STRING_HOLONOMY_PART_III_FIBONACCI_NIELSEN_2026-11-11.md` — archived blob `2d73cf626e63052660cfea3ae6f1e8a648ccbb96`
+- [ ] **ADDED** `corpus/proofs/STRING_MATHEMATICS_PART_III_FINITE_GROUP_AND_GOLDEN_BOUNDARIES_2026-11-11.md` — archived blob `ccb23ec7f7971412c03edc0d3da3ffeeaa12495d`
+- [ ] **ADDED** `corpus/research/HISTORICAL_STRING_MATHEMATICS_RECONCILIATION_ERRATA_2026-11-11.md` — archived blob `9f8df132873c8616ecef59ee2ff77c7cf9f232fd`
+- [ ] **ADDED** `corpus/research/NATIVE_24_CELL_SUBSYSTEM_TOWER_2026-11-10.md` — archived blob `f85ff4d74817e8e266ff55b4b9990b70b6e02b7b`
+- [ ] **ADDED** `corpus/research/NATIVE_600_CELL_COMPLETE_OPERATOR_TOOLBOX_2026-11-11.md` — archived blob `6bc5d0f8f170038f49de7c19e15cbffb0dda07c0`
+- [ ] **ADDED** `corpus/research/NATIVE_CORRELATED_FIBONACCI_TOPS_2026-11-10.md` — archived blob `8b29b64b647ec3aa3888225fb81b8427f3eae75a`
+- [ ] **ADDED** `corpus/research/NATIVE_FIBONACCI_WORD_TRACE_AND_SPINOR_CALCULUS_2026-11-10.md` — archived blob `2e2e61c0116f61108bfdddeaf8856c0084fd88fd`
+- [ ] **ADDED** `corpus/research/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS_2026-11-11.md` — archived blob `82128939caf2ef02d58cab01764636458ce905f7`
+- [ ] **ADDED** `corpus/research/STRING_HOLONOMY_PART_IV_H24_SIX_ORIENTATIONS_2026-11-11.md` — archived blob `e434026853775b716a11644940df42faea1e7e8f`
+- [ ] **ADDED** `corpus/research/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS_2026-11-11.md` — archived blob `6601aa058f6515be73fd6198d09657dbbdf86897`
+- [ ] **ADDED** `corpus/specifications/IAM_NATIVE_CHAIN_AND_HOLONOMY_OPERATOR_SPEC_V0_2.md` — archived blob `715a5e01ab83e9310ea9e79eb7e06e5502fe5f6b`
+- [ ] **ADDED** `corpus/specifications/IAM_STRING_HOLONOMY_OPERATOR_SPEC_V0_3.md` — archived blob `c71d6321965739ab625fb7c2a57a18b7e54fbd9d`
+- [ ] **ADDED** `corpus/specifications/NATIVE_24_CELL_SUBSYSTEM_IAM_OPERATOR_SPEC_V0_1.md` — archived blob `5a28506b3b7629aa8a51b3b414c6ec138cfea364`
+- [ ] **ADDED** `corpus/status/NATIVE_24_CELL_GRID_PROOF_STATUS_2026-11-10.md` — archived blob `255529f7f807c910728d12ec74292f8e289e6930`
+- [ ] **ADDED** `corpus/status/NATIVE_24_CELL_SUBSYSTEM_TOWER_STATUS_2026-11-10.md` — archived blob `cd2b4acd9c6e8b2f1df8aa0eafe2dfef158cfde4`
+- [ ] **ADDED** `corpus/status/NATIVE_600_CELL_OPERATOR_TOOLBOX_STATUS_2026-11-11.md` — archived blob `f2192ca4eae44e68160bd26ccb2629248423d150`
+- [ ] **ADDED** `corpus/status/NATIVE_FIBONACCI_TRACE_HOLONOMY_STATUS_2026-11-10.md` — archived blob `054e3040d1d709a5d8fd38e3d45fb27f859bd8e9`
+- [ ] **ADDED** `corpus/status/PHYSICS_FIRST_NATURAL_ORDERING_STATUS_2026-11-11.md` — archived blob `e1297869d5b55526e54b72850136b83ab74529d9`
+- [ ] **ADDED** `corpus/status/STRING_HOLONOMY_FULL_PROOF_LEDGER_2026-11-11.md` — archived blob `37374d42537b68df5fe538d389db9017f76f9c6b`
+- [ ] **ADDED** `corpus/status/STRING_HOLONOMY_PART_IV_H24_SIX_ORIENTATIONS_STATUS_2026-11-11.md` — archived blob `d92ed8d4a47ffc91455362e4ca5190f70a02e0bf`
+- [ ] **ADDED** `corpus/status/STRING_MATHEMATICS_GOLDEN_FIBONACCI_HOLONOMY_STATUS_2026-11-11.md` — archived blob `02f97245833a870f9acee0d24f6c8aa2ad4be246`
+- [ ] **ADDED** `corpus/status/STRING_NIELSEN_INTERFACE_PROOF_STATUS_2026-11-11.md` — archived blob `ab3b76f7e73d3cab1efa8f5c83a223601caef28d`
+
+## Proof provenance and receipts (16)
+
+- [ ] **ADDED** `corpus/provenance/NATIVE_216_SHADOW_TRIT_PROOF_MANIFEST_2026-11-10.md` — archived blob `591c0edc7972e407c5e13213bd7192478e3f5632`
+- [ ] **ADDED** `corpus/provenance/NATIVE_24_CELL_GRID_PROOF_MANIFEST_2026-11-10.md` — archived blob `2682a4c56743d5715a0716fa438f06908ae11021`
+- [ ] **ADDED** `corpus/provenance/NATIVE_24_CELL_SUBSYSTEM_TOWER_VERIFICATION_2026-11-10.md` — archived blob `54519462599613cf70213e1cb189876af698cd01`
+- [ ] **ADDED** `corpus/provenance/NATIVE_600_CELL_HOLONOMY_ATLAS_VERIFICATION_2026-11-10.md` — archived blob `389d55900cc9b3b22c70f2afdfa244a5488760a6`
+- [ ] **ADDED** `corpus/provenance/NATIVE_600_CELL_OPERATOR_TOOLBOX_VERIFICATION_2026-11-11.md` — archived blob `ed583ec6690dd733aeb4dc271684e11d9825e20b`
+- [ ] **ADDED** `corpus/provenance/NATIVE_CORRELATED_FIBONACCI_TOPS_PROOF_MANIFEST_2026-11-10.md` — archived blob `5861cbeb77f822cbd00c17931dde7b88d37a3bdc`
+- [ ] **ADDED** `corpus/provenance/NATIVE_FIBONACCI_COORDINATE_STRING_PROOF_MANIFEST_2026-11-10.md` — archived blob `5ad6e1e73c18543fcdcbc4b3abfbc3513b48d71c`
+- [ ] **ADDED** `corpus/provenance/NATIVE_FIBONACCI_TRACE_HOLONOMY_PROOF_MANIFEST_2026-11-10.md` — archived blob `d8318b9b9df2ca135b2571ae13177e8166b68748`
+- [ ] **ADDED** `corpus/provenance/NATIVE_FIBONACCI_WORD_SPINOR_VERIFICATION_2026-11-10.md` — archived blob `0a4bdf61d9c79e345ef5e5daaa45b5400a8c40c1`
+- [ ] **ADDED** `corpus/provenance/NATIVE_INCIDENCE_EXACT_TEST_MANIFEST_2026-11-10.md` — archived blob `8018029d125c92d85d353eb02bc04fb34e915e42`
+- [ ] **ADDED** `corpus/provenance/NATIVE_SHADOW_PHASE2_VERIFICATION_2026-11-10.md` — archived blob `d67c1dbd07a4e212bbe8dcd6925d5ba418ccf70f`
+- [ ] **ADDED** `corpus/provenance/RECOVERED_DERIVATIONS_INDEX.md` — archived blob `8e6023685eb84ab05d07b5ae9adb24108913fc89`
+- [ ] **ADDED** `corpus/provenance/STRING_HOLONOMY_FULL_PROOFS_VERIFICATION_2026-11-11.md` — archived blob `9f83d9f16862c150ad52e9a020b45fbe7c2a01e8`
+- [ ] **ADDED** `corpus/provenance/STRING_HOLONOMY_PART_IV_H24_SIX_ORIENTATIONS_VERIFICATION_2026-11-11.md` — archived blob `e5cc3dd22db2831948866370fa45f0a4bed5577b`
+- [ ] **ADDED** `corpus/provenance/STRING_HOLONOMY_VERIFICATION_2026-11-11.md` — archived blob `6d3f1509eb84c1d635890b946df2ec87f7969739`
+- [ ] **ADDED** `corpus/provenance/STRING_NIELSEN_INTERFACE_PROOFS_VERIFICATION_2026-11-11.md` — archived blob `952fa145386f8aaa545e546695c3eeb97bdd6150`
+
+## Seven books and bridges (89)
+
+- [ ] **ADDED** `seven-books/README.md` — archived blob `2ebcf21e45d67d87f2e4dc64da356b5512efbbc0`
+- [ ] **ADDED** `seven-books/books/01-mathematics/README.md` — archived blob `4c119e8c6c67fa4d8fbfb4dc5155a55005e4ae4b`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/H24_H12_INCIDENCE.md` — archived blob `2e12204d19b9c0d95f850c6acbee55a203efa609`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/H30_SECOND_ORDER_CENSUS.md` — archived blob `2fd408790d7826a319b69e228b651344e977f90f`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_24_CELL_DOUBLE_COSET_INCIDENCE.md` — archived blob `5280409bef1f650bacddb4be54b73346892b682d`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_24_CELL_SUBSYSTEM_TOWER.md` — archived blob `f85ff4d74817e8e266ff55b4b9990b70b6e02b7b`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_24_CORE_SHADOW_TRIT_THEOREM.md` — archived blob `0c860bec57f8333b8ad823fe2b75549d93d3747f`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_600_CELL_COMPLETE_OPERATOR_TOOLBOX.md` — archived blob `6bc5d0f8f170038f49de7c19e15cbffb0dda07c0`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_600_CELL_HOLONOMY_ATLAS.md` — archived blob `630fd7488c965553a3e584af083cd98e31e56fcc`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_CORRELATED_FIBONACCI_TOPS.md` — archived blob `8b29b64b647ec3aa3888225fb81b8427f3eae75a`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_FIBONACCI_COORDINATE_AND_PRODUCT_STRING_CALCULUS.md` — archived blob `39a8e73965c7e86142baa7b88f51aae53a724939`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_FIBONACCI_TRACE_FIBER_HOLONOMY.md` — archived blob `3ca2596c682badf49591ede0e09efef456aa61e9`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_FIBONACCI_WORD_TRACE_AND_SPINOR_CALCULUS.md` — archived blob `2e2e61c0116f61108bfdddeaf8856c0084fd88fd`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_GOLDEN_CONTINUATION.md` — archived blob `f40e89893580951bf01d6a2029d2d96102fa861a`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md` — archived blob `7f9316695a134ec11a8987a3608ef6b364fd71d1`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_HOP_QUALIFIER.md` — archived blob `aabbdef3f03a5c3a14854ed0f95c6f99a47bbd01`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_INCIDENCE_STRING_CALCULUS.md` — archived blob `10939d14e8c8fe0f5df0e0bf4570047a5d76eb5a`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2.md` — archived blob `15d158127c1e0acf077daeca488c81f9aed31324`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NESTED_HOLONOMY_OVERLAP.md` — archived blob `3c0d7d184e1a783ca9e62f5cd4ab0ec20bebc4d3`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md` — archived blob `8c46d3d744c484388f30698dee35ba316745cbe7`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/PHYSICS_FIRST_ORDERING_SELECTION_NO_GO.md` — archived blob `15f2769f8da516472d350316d744019cf244ac3d`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md` — archived blob `82128939caf2ef02d58cab01764636458ce905f7`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_PART_III_FIBONACCI_NIELSEN.md` — archived blob `2d73cf626e63052660cfea3ae6f1e8a648ccbb96`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_PART_IV_H24_SIX_ORIENTATIONS.md` — archived blob `e434026853775b716a11644940df42faea1e7e8f`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS.md` — archived blob `6601aa058f6515be73fd6198d09657dbbdf86897`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_MATHEMATICS_PART_III_FINITE_GROUP_AND_GOLDEN_BOUNDARIES.md` — archived blob `ccb23ec7f7971412c03edc0d3da3ffeeaa12495d`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/README.md` — archived blob `c82c8c1860279065a905a55c3cda331c56e97dd6`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/H24_H12_INCIDENCE.md` — archived blob `2e12204d19b9c0d95f850c6acbee55a203efa609`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/H30_SECOND_ORDER_CENSUS.md` — archived blob `a2305683477bcc8cf78a8f8cd9df14b99a629fb2`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_24_CELL_DOUBLE_COSET_INCIDENCE.md` — archived blob `5280409bef1f650bacddb4be54b73346892b682d`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_24_CELL_SUBSYSTEM_TOWER.md` — archived blob `f85ff4d74817e8e266ff55b4b9990b70b6e02b7b`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_24_CORE_SHADOW_TRIT_THEOREM.md` — archived blob `0c860bec57f8333b8ad823fe2b75549d93d3747f`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_600_CELL_COMPLETE_OPERATOR_TOOLBOX.md` — archived blob `6bc5d0f8f170038f49de7c19e15cbffb0dda07c0`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_600_CELL_HOLONOMY_ATLAS.md` — archived blob `630fd7488c965553a3e584af083cd98e31e56fcc`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_CORRELATED_FIBONACCI_TOPS.md` — archived blob `8b29b64b647ec3aa3888225fb81b8427f3eae75a`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_FIBONACCI_COORDINATE_AND_PRODUCT_STRING_CALCULUS.md` — archived blob `39a8e73965c7e86142baa7b88f51aae53a724939`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_FIBONACCI_TRACE_FIBER_HOLONOMY.md` — archived blob `3ca2596c682badf49591ede0e09efef456aa61e9`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_FIBONACCI_WORD_TRACE_AND_SPINOR_CALCULUS.md` — archived blob `2e2e61c0116f61108bfdddeaf8856c0084fd88fd`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_GOLDEN_CONTINUATION.md` — archived blob `6f6c052ce6c50a7a195082c31fd2f2318ec7adb1`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md` — archived blob `491d19973fe719fed42d8b8f512a8160ffb97ed3`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_HOP_QUALIFIER.md` — archived blob `aabbdef3f03a5c3a14854ed0f95c6f99a47bbd01`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_INCIDENCE_STRING_CALCULUS.md` — archived blob `10939d14e8c8fe0f5df0e0bf4570047a5d76eb5a`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2.md` — archived blob `15d158127c1e0acf077daeca488c81f9aed31324`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/NESTED_HOLONOMY_OVERLAP.md` — archived blob `3c0d7d184e1a783ca9e62f5cd4ab0ec20bebc4d3`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md` — archived blob `8c46d3d744c484388f30698dee35ba316745cbe7`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/PHYSICS_FIRST_ORDERING_SELECTION_NO_GO.md` — archived blob `15f2769f8da516472d350316d744019cf244ac3d`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md` — archived blob `82128939caf2ef02d58cab01764636458ce905f7`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/STRING_HOLONOMY_PART_III_FIBONACCI_NIELSEN.md` — archived blob `2d73cf626e63052660cfea3ae6f1e8a648ccbb96`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/STRING_HOLONOMY_PART_IV_H24_SIX_ORIENTATIONS.md` — archived blob `e434026853775b716a11644940df42faea1e7e8f`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS.md` — archived blob `6601aa058f6515be73fd6198d09657dbbdf86897`
+- [ ] **ADDED** `seven-books/books/02-information-lattice/chapters/STRING_MATHEMATICS_PART_III_FINITE_GROUP_AND_GOLDEN_BOUNDARIES.md` — archived blob `ccb23ec7f7971412c03edc0d3da3ffeeaa12495d`
+- [ ] **ADDED** `seven-books/books/03-forces-fields/README.md` — archived blob `f940909fe5680bba1d2f8bff5bb21053fdb4d661`
+- [ ] **ADDED** `seven-books/books/03-forces-fields/chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md` — archived blob `02f2cae6cb6be4e25acc9ec4b21414b188b4d4d5`
+- [ ] **ADDED** `seven-books/books/03-forces-fields/chapters/PHYSICS_FIRST_ORDERING_SELECTION_NO_GO.md` — archived blob `15f2769f8da516472d350316d744019cf244ac3d`
+- [ ] **ADDED** `seven-books/books/04-quantum/README.md` — archived blob `52fb26c9eae98efa18b18935843f518fb6552917`
+- [ ] **ADDED** `seven-books/books/05-atomic/README.md` — archived blob `8dd51fe7890eec7f4fad29294c2295816e7b08ef`
+- [ ] **ADDED** `seven-books/books/06-general-physics/README.md` — archived blob `efeff09dc4c0c31cde32689bff4c708c1e505f41`
+- [ ] **ADDED** `seven-books/books/07-relativity-astrophysics/README.md` — archived blob `b03918ba8ff9774b00d4cd4ac8e04c52dc8b12e2`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/README.md` — archived blob `96d0f4a91619bd2e9a3ff93e639420531ac5f97b`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/H24_H12_INCIDENCE.md` — archived blob `2e12204d19b9c0d95f850c6acbee55a203efa609`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/H30_SECOND_ORDER_CENSUS.md` — archived blob `72315155f3ea8b022e47cf83badf9e7be0314b91`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_24_CELL_DOUBLE_COSET_INCIDENCE.md` — archived blob `5280409bef1f650bacddb4be54b73346892b682d`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_24_CELL_SUBSYSTEM_TOWER.md` — archived blob `f85ff4d74817e8e266ff55b4b9990b70b6e02b7b`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_24_CORE_SHADOW_TRIT_THEOREM.md` — archived blob `0c860bec57f8333b8ad823fe2b75549d93d3747f`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_600_CELL_COMPLETE_OPERATOR_TOOLBOX.md` — archived blob `6bc5d0f8f170038f49de7c19e15cbffb0dda07c0`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_600_CELL_HOLONOMY_ATLAS.md` — archived blob `630fd7488c965553a3e584af083cd98e31e56fcc`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_CORRELATED_FIBONACCI_TOPS.md` — archived blob `8b29b64b647ec3aa3888225fb81b8427f3eae75a`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_FIBONACCI_COORDINATE_AND_PRODUCT_STRING_CALCULUS.md` — archived blob `39a8e73965c7e86142baa7b88f51aae53a724939`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_FIBONACCI_TRACE_FIBER_HOLONOMY.md` — archived blob `3ca2596c682badf49591ede0e09efef456aa61e9`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_FIBONACCI_WORD_TRACE_AND_SPINOR_CALCULUS.md` — archived blob `2e2e61c0116f61108bfdddeaf8856c0084fd88fd`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_GOLDEN_CONTINUATION.md` — archived blob `0dcc8946f57d8639d5b24aef0624e8b9bcbbca61`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_GOLDEN_ERROR_SIGNATURES.md` — archived blob `44b95decc3bc3d35e454e1fe8019976063a9c83f`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_HOP_QUALIFIER.md` — archived blob `aabbdef3f03a5c3a14854ed0f95c6f99a47bbd01`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_INCIDENCE_STRING_CALCULUS.md` — archived blob `10939d14e8c8fe0f5df0e0bf4570047a5d76eb5a`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2.md` — archived blob `15d158127c1e0acf077daeca488c81f9aed31324`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/NESTED_HOLONOMY_OVERLAP.md` — archived blob `3c0d7d184e1a783ca9e62f5cd4ab0ec20bebc4d3`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md` — archived blob `8c46d3d744c484388f30698dee35ba316745cbe7`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md` — archived blob `82128939caf2ef02d58cab01764636458ce905f7`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/STRING_HOLONOMY_PART_III_FIBONACCI_NIELSEN.md` — archived blob `2d73cf626e63052660cfea3ae6f1e8a648ccbb96`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/STRING_HOLONOMY_PART_IV_H24_SIX_ORIENTATIONS.md` — archived blob `e434026853775b716a11644940df42faea1e7e8f`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/STRING_MATHEMATICS_GOLDEN_FIBONACCI_SYNTHESIS.md` — archived blob `6601aa058f6515be73fd6198d09657dbbdf86897`
+- [ ] **ADDED** `seven-books/bridges/01-math-to-lattice/chapters/STRING_MATHEMATICS_PART_III_FINITE_GROUP_AND_GOLDEN_BOUNDARIES.md` — archived blob `ccb23ec7f7971412c03edc0d3da3ffeeaa12495d`
+- [ ] **ADDED** `seven-books/bridges/02-lattice-to-forces/README.md` — archived blob `54b1a12aabfca78fd56398c7045c42dcfaa1116b`
+- [ ] **ADDED** `seven-books/bridges/02-lattice-to-forces/chapters/NATIVE_STRING_HOLONOMY_TYPED_EDGE_FIELD_BOUNDARY.md` — archived blob `02f2cae6cb6be4e25acc9ec4b21414b188b4d4d5`
+- [ ] **ADDED** `seven-books/bridges/02-lattice-to-forces/chapters/PHYSICS_FIRST_ORDERING_SELECTION_NO_GO.md` — archived blob `15f2769f8da516472d350316d744019cf244ac3d`
+- [ ] **ADDED** `seven-books/bridges/03-forces-to-quantum/README.md` — archived blob `0a6e64eacaffad2b00bf29aff546faa9cac51211`
+- [ ] **ADDED** `seven-books/bridges/04-quantum-to-atomic/README.md` — archived blob `2a327830371e5ed10cdcc142e131ef637b2767b1`
+- [ ] **ADDED** `seven-books/bridges/05-atomic-to-general/README.md` — archived blob `f66f13ae46908ced84b86223fab0a67c564447f3`
+- [ ] **ADDED** `seven-books/bridges/06-general-to-relativity/README.md` — archived blob `221ba777306f6e3465599d691100677c0dd3f551`
+
+## Exact verification scripts (16)
+
+- [ ] **ADDED** `verification/book1_golden_string_exact.py` — archived blob `d5b9d3a37ed2af96f9b7438ebe3f79c06271b4c3`
+- [ ] **ADDED** `verification/clock_bivector_5_3_exact.py` — archived blob `00a5f0e8ed2d46ee5f659996ab78bb77e36db6fe`
+- [ ] **ADDED** `verification/clock_eight_lane_rational_irreducible_exact.py` — archived blob `99c1aa02be2e2f24e033fb5673e04a7acd3043d5`
+- [ ] **ADDED** `verification/clock_galois_cyclotomic30_exact.py` — archived blob `ee6b92f3a6c6fd1316dff9930c84629b9c2eab68`
+- [ ] **ADDED** `verification/clock_invariant_planes_exact.py` — archived blob `1eb751641ba2f2907e69568adede077bd4eeb183`
+- [ ] **ADDED** `verification/clock_string_order4_exact.py` — archived blob `b980641a99632c59840277b45278cab4d8f692bf`
+- [ ] **ADDED** `verification/foundation_exact.py` — archived blob `0eea6c04536840f5dbe243701e47b0b713ad667a`
+- [ ] **ADDED** `verification/galois_alternating_clock_seam_exact.py` — archived blob `f389f105437139e49233333fe78d512d65888eb4`
+- [ ] **ADDED** `verification/hurwitz_shadow_transport_three_binary_fields_exact.py` — archived blob `37501faf9593f02b0987e0a9edef920d6ad9534c`
+- [ ] **ADDED** `verification/hurwitz_subgroups_3_4_8_12_exact.py` — archived blob `9c66af71bc11a0be0e3c2c505ddad5b8eddfcaef`
+- [ ] **ADDED** `verification/native_icosian_exact.py` — archived blob `576a476ca560059ac88cc978267be4efebb862c4`
+- [ ] **ADDED** `verification/native_incidence_string_independent.py` — archived blob `2483b966ae4f83247f5986a7283678c5842847b5`
+- [ ] **ADDED** `verification/nested_24cell_lossless_parent_bus.py` — archived blob `85d75db153910350ccfeeb84d5e4df1634ea8fec`
+- [ ] **ADDED** `verification/quintet_5x6_standalone_exact.py` — archived blob `a404e5401281eaf4a8b7a6377d1105d837f6031f`
+- [ ] **ADDED** `verification/reference_24cell.py` — archived blob `ec0470c2e736ca43ba4fbd5ecaa3a070c8ad9b1e`
+- [ ] **ADDED** `verification/verify_string_proof_expansion_2026-11-11.py` — archived blob `b5350fe55dffbf08beb91ce1c454dbc4c208b374`
