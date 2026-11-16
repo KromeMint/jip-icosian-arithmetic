@@ -54,3 +54,12 @@ The finite 2I carrier closes under Hamilton multiplication. Its real/complex rep
 - **Additional successful workflow receipts:** [43859091952](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859091952) and [43858945977](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43858945977).
 
 **Interpretation:** This is an actual executed CI PASS of the committed rebuilt scripts, not merely a copied success statement. Subsequent math stages remain unverified until independently replayed.
+
+## Rebuilt Book III and Book I follow-up — revision-bound execution
+
+- **Committed Book III extension:** `verification/verify_book_iii_clean.py`, independently checks 12-neighbor conjugation character, 120 R29a orthogonal ordered-pair constructions to 20 order-3 outputs, triangle transport versus index product, all 720 pentagonal link products, and the 120 unique incidence centers.
+- **Replayed Book I Part A:** `verification/book1_golden_string_exact.py`, exact historical blob SHA `d5b9d3a37ed2af96f9b7438ebe3f79c06271b4c3`, recovered beside its corresponding original first-edition source chapter (blob `8c46d3d744c484388f30698dee35ba316745cbe7`). This is a new execution, not acceptance of the old PASS caption.
+- **Four-gate committed-source CI:** [GitHub Actions run 43859801503](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859801503), commit `bdbb6a8f9dd5bc7d54a1ff575bcf5cd3ac858cd9`, completed with conclusion **success**.
+- **Latest README + four-gate CI:** [GitHub Actions run 43859953516](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859953516), commit `1770213bb0e0fb198b99e5aa400ffbb95371ac9d`, completed with conclusion **success**.
+
+**Scope bound:** The Book I verifier witnesses finite identities; it does not independently certify every claim in the transferred 29 kB source chapter. All other old-main proof modules and most seven-book contents remain staged on the replay inventory pending independent tests.
