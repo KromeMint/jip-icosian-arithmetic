@@ -245,5 +245,15 @@
     "verification/clock_string_order4_exact.py",
     "verification/foundation_exact.py",
     "seven-books/README.md"
-  ]
+  ],
+  "reviewed_edited_blobs": {
+    "README.md": "aabceead883ca49a61486b0f9732958a110bf5df",
+    "corpus/BOOK_I_STRING_MATHEMATICS.md": "b048aed312bd4d4309df527db2f91d75813816e4",
+    "corpus/BOOK_II_COMPARATIVE_STRING_OPERATORS.md": "f40816dbb08c7c62dd6a6cddbac68855d8397699",
+    "corpus/BOOK_III_ICOSIAN_GEOMETRY.md": "4ad9c2214cf4b9fa8fa2a70821a0a951b09d00b1",
+    "corpus/audits/FOUNDATION_AUDIT_2026-11-10.md": "12ad4234b99b117285897912c43bf3c216febe05",
+    "verification/clock_string_order4_exact.py": "6219b769d1cc4da0b9d2e4f75af3cfc5daa5d4d2",
+    "verification/foundation_exact.py": "61f03bd2e65996b08b63f946699831f134288f7c",
+    "seven-books/README.md": "e80d18c158284aa453f614aaf3d395d692755c43"
+  }
 }
