@@ -18,5 +18,9 @@ jobs:
         run: python -B verification/book1_golden_string_exact.py
       - name: Book III exact group transport and arbiter reconstruction
         run: python -B verification/verify_book_iii_clean.py
+      - name: Independent exact icosian transport census
+        run: python -B verification/native_icosian_exact.py
+      - name: Independent 24-cell double-coset and Galois-shadow witness
+        run: python -B verification/reference_24cell.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
