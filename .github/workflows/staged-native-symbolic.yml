@@ -3,6 +3,9 @@ on:
   push:
     branches:
       - 'rebuild/clean-foundations-2026-11-16'
+    paths:
+      - 'verification/**'
+      - '.github/workflows/staged-native-symbolic.yml'
   workflow_dispatch:
 jobs:
   candidate-symbolic:
