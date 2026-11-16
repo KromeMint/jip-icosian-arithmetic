@@ -25,6 +25,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.12.16'
       - name: Independent exact candidate check
         run: python -B "${{ matrix.witness }}"
