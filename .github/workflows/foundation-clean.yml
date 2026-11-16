@@ -14,6 +14,8 @@ jobs:
           python-version: '3.12'
       - name: Exact carrier and geometry gates
         run: python -B verification/verify_foundation_clean.py
+      - name: Replayed Book I golden and String Mathematics witness
+        run: python -B verification/book1_golden_string_exact.py
       - name: Book III exact group transport and arbiter reconstruction
         run: python -B verification/verify_book_iii_clean.py
       - name: Historical bad-j-row mutation MUST fail
