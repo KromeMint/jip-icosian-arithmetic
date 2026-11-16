@@ -218,6 +218,19 @@ def audit():
     print("WITNESS Hailo zclock4 relative shell tables SHA256="+digest)
     for (a,b),table in zip(pairs,lookup):
         print("WITNESS SHELL_PAIR_"+str(a)+str(b)+"="+",".join(map(str,table)))
+    # The central spinor half-cycle C^15=-I takes each relative
+    # overlap to its negative. The zdot shell alphabet is ordered so
+    # shell(-dot)=8-shell(dot). This HALVES every 30-slot table.
+    for row in lookup:
+        for k in range(15):
+            assert row[k+15]==8-row[k],(row,k)
+    folded=[row[:15] for row in lookup]
+    fold_text="|".join(",".join(str(x) for x in row) for row in folded)
+    fold_hash=sha256(fold_text.encode()).hexdigest()
+    assert len(folded)==6 and sum(map(len,folded))==90
+    print("PASS 15-step antipodal complement: shell(delta+15)=8-shell(delta)")
+    print("PASS six 15-entry folded spinor tables = 90 nibbles / 360 raw bits")
+    print("WITNESS Hailo zclock4 folded shell tables SHA256="+fold_hash)
     # One-hot relative phase per pair may be rotated by adv[b]-adv[a]
     # each tick without calculating a general-purpose quaternion dot.
     phase=[0,0,0,0];relative={(a,b):0 for a,b in pairs}
