@@ -44,5 +44,7 @@ jobs:
         run: python -B verification/verify_f3_f11_source_typed_necessity_exact.py
       - name: Full exact nine-eigenvalue F3/F15 spectral polynomial and trace certificate
         run: python -B verification/verify_f3_full_spectrum_exact.py
+      - name: Exact 720-edge causal lag and local phase injection field dynamics
+        run: python -B verification/verify_causal_lag_dynamic_field_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
