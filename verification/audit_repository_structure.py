@@ -77,7 +77,7 @@ for title,paths in CHAPTERS.items():
     bodies=[]
     for p in paths:
         data=p.read_text(encoding="utf-8")
-        first,sep,body=data.partition("\\n")
+        first,sep,body=data.partition("\n")
         if not sep:body=data
         bodies.append(body)
     if len(set(bodies))>1:
