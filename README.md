@@ -1,3 +1,12 @@
+> [!CAUTION]
+> **RETIRED / DEAD DEVELOPMENT LINE — 2026-11-16.**
+> This `main` branch contains a verifier with an incorrect quaternion j-row and unsupported historical PASS attributions.
+> **Active continuation:** [`rebuild/clean-foundations-2026-11-16`](https://github.com/KromeMint/jip-icosian-arithmetic/tree/rebuild/clean-foundations-2026-11-16).
+> **Reason, scope, and preserved snapshot:** [RETIREMENT_NOTICE.md](RETIREMENT_NOTICE.md).
+> Retained below verbatim as historical, **not recertified**, research content. Do not continue development on this branch.
+
+---
+
 # IAM — Icosian Arithmetic Module
 ## Mathematical and physical foundations
 
