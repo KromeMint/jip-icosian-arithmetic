@@ -1,0 +1,30 @@
+name: Staged exact symbolic clock and String proof witnesses
+on:
+  push:
+    branches:
+      - 'rebuild/clean-foundations-2026-11-16'
+  workflow_dispatch:
+jobs:
+  candidate-symbolic:
+    name: "${{ matrix.witness }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        witness:
+          - verification/clock_bivector_5_3_exact.py
+          - verification/clock_eight_lane_rational_irreducible_exact.py
+          - verification/clock_galois_cyclotomic30_exact.py
+          - verification/clock_invariant_planes_exact.py
+          - verification/clock_string_order4_exact.py
+          - verification/verify_string_proof_expansion_2026-11-11.py
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install exact symbolic dependency
+        run: python -m pip install 'sympy>=1.12,<2'
+      - name: Independent symbolic proof candidate
+        run: python -B "${{ matrix.witness }}"
