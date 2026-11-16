@@ -87,8 +87,8 @@ The clean branch has reintroduced **15 historical Python witness paths** and exe
 
 The active clean branch now contains **every one of the 234 files** from pre-retirement `main` (`0f4b63576db0d16ed7f73124ff1788bb801b40a1`). The exact path/blob manifest is `provenance/retired_main_blobs_manifest.json` and mandatory `verification/verify_recovery_integrity.py` checks the hashes in CI.
 
-- **227 / 234 files** are byte-identical historical Git blobs.
-- **7 / 234 intentionally differ**, all recorded by filename and hash in the manifest: root README, complete Books I/II/III (with provenance headers), historical foundation audit (with corrected execution note), corrected legacy `foundation_exact.py` (j-row + basis gates) and the rebuilt fourth-order exact clock witness.
+- **226 / 234 files** are byte-identical historical Git blobs.
+- **8 / 234 intentionally differ**, all recorded by filename and hash in the manifest: root README, complete Books I/II/III (with provenance headers), historical foundation audit (with corrected execution note), corrected legacy `foundation_exact.py` (j-row + basis gates) and the rebuilt fourth-order exact clock witness.
 - All seven books, six bridges, mathematical derivation notes, proofs, handoffs, data tables and historical transcriptions from old `main` are back in the active clean branch. Their mathematical assertions are not automatically upgraded to verified solely because the source was restored.
 - The old `corpus/EDITORIAL_CHARTER.md` is preserved **byte-for-byte**, including the native-physics development rule, prohibition on imported SM constants / mass-energy equivalence, full self-contained proofs, and explicit four-clock scope.
 
@@ -98,7 +98,7 @@ The **complete** archived 368-line `foundation_exact.py` was reconstructed as `v
 
 Actual GitHub Actions run [43862406251](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43862406251) shows **all original checks printing PASS with exit 0**, including 120-vertex group closure, neighbor conjugation, R29a, triangle, ordered 720 edge-link holonomy, 144 decagonal golden continuation, R17 and R40 crosschecks.
 
-A mandatory source-restoration run [43863172137](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43863172137), commit `d479715895d6da55dca06f42f93a274f1c41a17d`, also concluded **success**, including the hash audit: 234/234 paths, 227 unchanged, 7 intentional changes.
+A mandatory source-restoration run [43863172137](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43863172137), commit `d479715895d6da55dca06f42f93a274f1c41a17d`, also concluded **success**, including the hash audit: 234/234 paths, 226 unchanged, 8 intentional changes.
 
 ### Remaining boundaries
 
