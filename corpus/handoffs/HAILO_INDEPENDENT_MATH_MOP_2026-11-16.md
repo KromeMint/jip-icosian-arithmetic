@@ -1,0 +1,38 @@
+# Hailo independent re-verification order — clean mathematical rebuild, 2026-11-16
+
+**Assignment:** independently attempt to break the newly reconstructed typed-field, native Hilbert-frame and Born-context mathematics. Do not accept prior PASS labels or source-provided expected values as evidence. The author wants a *second implementation*, not a re-run of Jip's assertions.
+
+**Branch:** `rebuild/clean-foundations-2026-11-16` in `KromeMint/jip-icosian-arithmetic`. Record the exact commit SHA before starting. Do not modify `main` or the preserved `archive/retired-uncertified-main-2026-11-16` branch.
+
+## Independent reproduction, in required order
+
+**Gate 0 — provenance, code correctness.** Verify the original 234 historical source blobs against `provenance/retired_main_blobs_manifest.json`; verify the eight documented exceptions have their exact reviewed blob hashes. Reproduce the old j-sign mutation counterexample and check a fresh, independently written Hamilton implementation against all 14,400 carrier products. Run all checks with assertions enabled and save actual command, code SHA, Python version, stdout/stderr and exit code.
+
+**Gate 1 — invariant bilinear space (R4).** Construct left multiplication by `i` and `j` as 4×4 real matrices and independently solve `L_g^T M L_g=M` over the **full 16-dimensional bilinear** matrix space. Expected target for *comparison after you calculate*: invariant dimension 4 (three skew, one symmetric); imposing `M^T=M` gives dimension 1. Explicitly demonstrate why the historical wording 'unique left-invariant bilinear form' needs 'symmetric'.
+
+**Gate 2 — covariant Fibonacci String (P-H.2).** Use noncommuting ordered quaternions `i,j,k` and independently chosen nonzero residuals; compare a forward direct recurrence to the closed Green/Fibonacci reconstruction. Repeat with local frame changes `h_n`. Deliberately reverse `U_(n+1)U_n`, drop one nonzero residual, or change one transporter without updating history and require divergence. Confirm the result is typed over an additive quaternion module and is not asserting a physical clock or edge-field law.
+
+**Gate 3 — all 25 inscribed 24-cells and eigenvalue -3.** From the original 120 exact quaternions, independently enumerate the five conjugate H24s and their left/right cosets. Construct `B(25×120)`, `Q=B^TB`, and 600-cell adjacency `A(120×120)`. Verify `Q²=30Q+90J` and `(A+3I)(Q-J)=0`, then compute `rank(A+3I)` independently over rational integers or a suitable finite prime. Target is `104` giving exactly **16** eigenvalue -3 vectors. Test `(4/5)Π f=(2/75)Qf` for arbitrary mean-zero test sources, where `Π=(Q-J)/30`. Demonstrate a nonzero source lost by 25 readouts.
+
+**Gate 4 — the 120→4 native coherent frame.** Reconstruct `F e_g=q_g` without calling Jip's vertex/frame routines. Verify `FF^T=30I_4` using exact golden pair sums. Compute the exact 120×120 Gram matrix `G=F^TF`, independently check `G²=30G`, `rank(G)=4`, and `dim ker(F)=116`. Exhibit `e_g+e_{-g}` as a nonzero regular-state vector killed by F, and exhibit distinct neighboring group labels with `<e_g,e_h>=0` but `Re(conj(q_g)q_h)=φ/2`. Test whether `W=F^T/√30` is an isometric embedding of the native 4D geometry. State precisely where an extra complexification is introduced.
+
+**Gate 5 — metric-compatible action vs native four clocks.** For several independent choices of `a,b∈2I`, show `C(q)=a q b` induces a 120-site permutation, preserves all 14,400 pairwise metric overlaps, and satisfies `FP_C=CF`. This does **not** identify C with the physical H30 four-clock succession. If an actual native four-clock source provides an independent transition map, evaluate it separately and either construct an intertwiner or exhibit a contradiction.
+
+**Gate 6 — the Born overlap and 75 native contexts.** Enumerate the 60 antipodal rays, their 75 mutually orthogonal tetrads, and verify exact Parseval sums on all 120 carrier vertices. Check the nine carrier overlap values and five squared values without floating point. Build the 75×60 integer incidence matrix and compute its exact rank; target **42**. Independently compute the rank of the 60×10 symmetric quadratic feature matrix over Q(φ); target **10**. Check an explicit nonquadratic positive rational normalized frame function: each of 60 entries strictly between zero and one, all 75 frame sums exactly one, augmented quadratic rank 11. The original deterministic check has SHA-256 `725e8135adbd995e8014be99550d78e81d8024ca6cd7719df996b8f9ce9e15ea` (inspect this only **after** generating your own witness; a different valid witness is fine). Do not confuse 'our quadratic projection is derived' with 'all positive discrete frame functions must be quadratic'.
+
+**Gate 7 — prove the probability hinge explicitly.** Start only with norm-one carrier vectors, the normalized left-invariant symmetric inner product and the explicitly defined rank-one orthogonal projector `E_v`. Derive `||E_v u||²=|<u,v>|²` in full. Distinguish (a) geometric squared projection; (b) a chosen rule that uses it as a measurement value; and (c) empirical frequency interpretation. Independently check the historical September and November primary documents before changing their claims.
+
+## Existing executables (for comparison AFTER the independent rederivation)
+
+- `verification/verify_foundation_clean.py`
+- `verification/verify_typed_bridge_exact.py`
+- `verification/verify_hilbert_frame_exact.py`
+- `verification/verify_hilbert_contexts_exact.py`
+- `corpus/audits/NATIVE_HILBERT_TYPED_BRIDGE_AUDIT_2026-11-16.md`
+- `seven-books/books/04-quantum/chapters/NATIVE_HILBERT_FRAME_AND_BORN_CONTEXTS.md` (complete proof also duplicated in Books I/II and Bridge III)
+
+**Report format for every gate:** source/commit, independent input definitions, full derivation or exact algorithm, positive observation, negative control, pass/fail and smallest reproducible counterexample if failed. Include exact counts and every unsupported assumption; do not silently correct an inherited source. Mark mathematical identity, test execution, and physical claim separately.
+
+## Acceptance rule
+
+A result is **not certified merely because both AI agents print PASS**. Independent arithmetic implementations must agree on the same typed object; proof steps must be written; and alleged physical consequences need their own measured input/output map. Report divergences in a separate review document without rewriting the archived manuscripts or silently patching the clean reconstruction.
