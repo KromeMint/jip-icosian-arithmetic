@@ -151,6 +151,28 @@ def audit():
     assert all(rtl_tick(q) in V for q in seeds)
     print("PASS independent-advance correctness condition: dynamic pairwise "+
           "invariants must be computed per phase pair or mode-labeled")
+    # Operational counterexample: zclock4 has four independent adv bits but
+    # its six CONJ outputs are *hard-coded*. They are correct for common-phase
+    # advances only. Advancing one clock invalidates their live semantics.
+    SHELL={(4,0):0,(0,2):1,(2,0):2,(-2,2):3,(0,0):4,
+           (2,-2):5,(-2,0):6,(0,-2):7,(-4,0):8}
+    initial=[SHELL[m.dot4(seeds[i],seeds[j])]
+             for i in range(4) for j in range(i+1,4)]
+    assert initial==[1,1,2,1,1,1] # zclock4.sv literal CONJ
+    exact_phase10=m.dot4(clocks[0][1],clocks[1][0])
+    assert exact_phase10==(2,-2) and SHELL[exact_phase10]==5
+    assert initial[0]==1 and SHELL[exact_phase10]!=initial[0]
+    print("PASS counterexample: adv[0]=1, adv[1]=0: live pair 0-1 shell=5, RTL constant shell=1")
+    shell_counts=[]
+    for a in range(4):
+        for b in range(a+1,4):
+            values={SHELL[m.dot4(x,y)] for x in clocks[a] for y in clocks[b]}
+            shell_counts.append(len(values))
+    assert shell_counts==[7,7,5,5,7,7],shell_counts
+    print("PASS asynchronously phased six clock pairs have distinct shell counts "+str(shell_counts))
+    # The constant optimization remains valid if all four phases are always
+    # lockstep; this conditional must be enforced by a temporal input contract
+    # or the shell outputs need live computation under independent adv.
     # Comparing the two unverified physical tick maps has to begin with the
     # actual state update. This only establishes Hailo's RTL-backed realization.
     for clock in clocks:
