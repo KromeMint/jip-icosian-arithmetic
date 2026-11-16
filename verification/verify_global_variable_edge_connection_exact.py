@@ -43,6 +43,8 @@ EDGES=tuple((u,v) for u in range(120) for v in ADJ[u] if u<v)
 assert len(EDGES)==720 and all(len(a)==12 for a in ADJ)
 TRI=tuple((a,b,c) for a in range(120) for b in ADJ[a] if b>a for c in ADJ[a]&ADJ[b] if c>b)
 assert len(TRI)==1200
+TETRA=tuple((a,b,c,d) for a,b,c in TRI for d in ADJ[a]&ADJ[b]&ADJ[c] if d>c)
+assert len(TETRA)==600, len(TETRA)
 EDGE=(EDGES[0][0],EDGES[0][1])
 assert sum(EDGE[0] in t and EDGE[1] in t for t in TRI)==5
 def rotor(t):
@@ -75,8 +77,22 @@ def audit():
             else:assert H==I,(tri,H)
         assert len(support)==5
         if not t:assert all(holonomy(tri,R)==I for tri in TRI)
+        # Nonabelian tetrahedron Bianchi identity, with all four face
+        # holonomies compared at the SAME based vertex a:
+        # H_adb H_acd H_abc = U_ba H_bcd U_ab.
+        for a,b,c,d in TETRA:
+            lhs=qa(qa(holonomy((a,d,b),R),holonomy((a,c,d),R)),
+                   holonomy((a,b,c),R))
+            rhs=qa(qa(connection(b,a,R),holonomy((b,c,d),R)),
+                   connection(a,b,R))
+            assert lhs==rhs,(a,b,c,d,t,lhs,rhs)
+
     print("PASS complete 720-edge reversible connection: one nontrivial edge creates exactly five nonflat triangular faces")
     print("PASS four source settings, 1200 faces each, exact loop norm and trace, no unintended curvature elsewhere")
+    assert sum(EDGE[0] in tet and EDGE[1] in tet for tet in TETRA)==5
+    print("PASS 600 tetrahedral 3-cells x four source settings: exact transported nonabelian Bianchi identity")
+    print("PASS exactly five tetrahedral cells incident on the one source edge")
+
     R=rotor(F(1,3))
     # An arbitrary, nonconstant Q(phi) unit frame gauge at every vertex.
     frames=[QV[(i*37+11)%120] for i in range(120)]
