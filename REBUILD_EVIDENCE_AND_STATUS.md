@@ -82,3 +82,26 @@ The clean branch has reintroduced **15 historical Python witness paths** and exe
 - `corpus/BOOK_III_B_H24_SUBSYSTEMS.md`: 24-element subgroup versus 25 24-cell cosets, 5×5 grid, 60 projective addresses and 216/49 shadow count, all scoped to finite witness code.
 
 **The recovery is still incomplete.** The remaining long-form seven-book research chapters, cross-book bridges, field equations and physical correspondence claims have **NOT** been migrated and should not be labeled PASS merely because the relevant finite verifier executes. These remain indexed with immutable blobs in the preserved old snapshot for staged reconciliation. The same is true for any HDL/fabric power and timing claim: no fresh silicon or RTL equivalence result was produced in this rebuild.
+
+## 2026-11-16 — Complete historical source recovery (not blanket certification)
+
+The active clean branch now contains **every one of the 234 files** from pre-retirement `main` (`0f4b63576db0d16ed7f73124ff1788bb801b40a1`). The exact path/blob manifest is `provenance/retired_main_blobs_manifest.json` and mandatory `verification/verify_recovery_integrity.py` checks the hashes in CI.
+
+- **227 / 234 files** are byte-identical historical Git blobs.
+- **7 / 234 intentionally differ**, all recorded by filename and hash in the manifest: root README, complete Books I/II/III (with provenance headers), historical foundation audit (with corrected execution note), corrected legacy `foundation_exact.py` (j-row + basis gates) and the rebuilt fourth-order exact clock witness.
+- All seven books, six bridges, mathematical derivation notes, proofs, handoffs, data tables and historical transcriptions from old `main` are back in the active clean branch. Their mathematical assertions are not automatically upgraded to verified solely because the source was restored.
+- The old `corpus/EDITORIAL_CHARTER.md` is preserved **byte-for-byte**, including the native-physics development rule, prohibition on imported SM constants / mass-energy equivalence, full self-contained proofs, and explicit four-clock scope.
+
+### Original full foundation audit — now executable
+
+The **complete** archived 368-line `foundation_exact.py` was reconstructed as `verification/foundation_exact.py`, with the specific incorrect j-row replaced by Hamilton's correct `wY-xZ+yW+zX` and a new 64-triple basis associativity/orientation gate at the very beginning of the executable's audit. No original downstream assertions were removed.
+
+Actual GitHub Actions run [43862406251](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43862406251) shows **all original checks printing PASS with exit 0**, including 120-vertex group closure, neighbor conjugation, R29a, triangle, ordered 720 edge-link holonomy, 144 decagonal golden continuation, R17 and R40 crosschecks.
+
+A mandatory source-restoration run [43863172137](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43863172137), commit `d479715895d6da55dca06f42f93a274f1c41a17d`, also concluded **success**, including the hash audit: 234/234 paths, 227 unchanged, 7 intentional changes.
+
+### Remaining boundaries
+
+Historical proof chapters, legacy field-equation narratives, physics interpretations, Born probability correspondence, actual RTL/fabric tests and empirical physics comparisons are all preserved as sources. A verified carrier/group/clock finite algebra **does not imply** verification of their complete physical content. These claims require their own derivative witness mapping and external comparison as appropriate. See the seven-book scope notice and recovery checklist.
+
+A distinct j-row defect in `fib-icosian-architecture/experiments/golden_compute_memory_integrated_test.py` is tracked independently in that repo; it must not be silently conflated with the 2I foundation bug.
