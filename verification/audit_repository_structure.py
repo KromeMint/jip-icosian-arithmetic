@@ -45,9 +45,12 @@ for name,p in PROGRAMS.items():
 # Links are checked only in authored README files. Historic sources may retain
 # deliberately stale links and are reported separately rather than judged.
 READMES=[p for p in DOCS if p.name=="README.md"]
+AUTHORED=[p for p in DOCS if "historical_transcriptions" not in p.parts]
+
 BROKEN=[]
+DUPLICATE_DIVERGENCE=[]
 linkpat=re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
-for p in READMES:
+for p in AUTHORED:
     rel=p.relative_to(ROOT).as_posix()
     body=p.read_text(encoding="utf-8")
     body=re.sub(r"```.*?```","",body,flags=re.S)
@@ -63,6 +66,22 @@ for p in READMES:
             continue
         if candidate not in REL and not resolved.is_dir():
             BROKEN.append({"file":rel,"target":raw,"reason":"not found"})
+# Full-text chapter duplication: each duplicate may have one distinct scope preface.
+# The subsequent complete mathematical body must stay byte-identical across books.
+CHAPTERS=defaultdict(list)
+for p in DOCS:
+    if "seven-books" in p.parts and "chapters" in p.parts:
+        CHAPTERS[p.name].append(p)
+for title,paths in CHAPTERS.items():
+    if len(paths)<2:continue
+    bodies=[]
+    for p in paths:
+        data=p.read_text(encoding="utf-8")
+        first,sep,body=data.partition("\\n")
+        if not sep:body=data
+        bodies.append(body)
+    if len(set(bodies))>1:
+        DUPLICATE_DIVERGENCE.append({"chapter":title,"copies":[x.relative_to(ROOT).as_posix() for x in paths]})
 SECTIONS=Counter("historical transcriptions" if "historical_transcriptions" in p.parts
                  else "seven-books" if "seven-books" in p.parts
                  else "other" for p in DOCS)
@@ -89,7 +108,9 @@ result={
     "assert_counts":ASSERT_COUNTS,
     "pass_print_before_last_assert":"Informational; a print can precede later gates",
     "pass_before_final_gate_candidates":EARLY_PASS,
-    "broken_readme_links":BROKEN,
+    "broken_authored_markdown_links":BROKEN,
+    "identical_duplicate_chapter_groups":sum(len(g)>1 for g in CHAPTERS.values())-len(DUPLICATE_DIVERGENCE),
+    "divergent_duplicate_chapter_groups":DUPLICATE_DIVERGENCE,
     "book_counts":books,
     "bridge_chapter_counts":bridges,
     "doc_counts":dict(SECTIONS),
@@ -97,5 +118,6 @@ result={
 print(json.dumps(result,indent=2))
 assert not NOT_IN_CI, "One or more verifiers are missing from all CI job matrices"
 assert not PARSE_ERRORS, "Unparseable Python verifier"
-assert not BROKEN, "Broken relative links in active README files"
-print("PASS repository wiring + active README relative links; NOT a proof of all claims")
+assert not BROKEN, "Broken relative links in authored Markdown files"
+assert not DUPLICATE_DIVERGENCE, "Shared mathematical chapter bodies have drifted across books"
+print("PASS verifier CI wiring + authored documentation links + cross-book shared proof text; NOT a proof of all claims")
