@@ -99,6 +99,24 @@ def audit():
     assert crossortho==[180,180,420,420,180,180],crossortho
     print("PASS six clock-pair synchronous invariants match RTL constants (5 golden, 1 half)")
     print("PASS exact 30x30 cross-clock orthogonality counts: "+str(crossortho))
+    # RTL zclock4 has *independent* adv[3:0] enables. When only one clock
+    # advances, pairwise overlap is not generally preserved. The synthesized
+    # CONJ constants are therefore only valid for synchronous/common-phase use.
+    mismatches=Counter()
+    for moving in range(4):
+        for stationary in range(4):
+            if moving==stationary:continue
+            a,b=sorted((moving,stationary))
+            prior=m.dot4(seeds[a],seeds[b])
+            changed=m.dot4(rtl_tick(seeds[moving]),seeds[stationary])
+            if changed!=prior:mismatches[(moving,stationary)]+=1
+    assert mismatches
+    print("PASS RTL independent-advance negative control: stale static CONJ for "+
+          str(len(mismatches))+"/12 directed one-clock-advance pairs")
+    # Guard that every independent clock step still individually stays on 2I.
+    assert all(rtl_tick(q) in V for q in seeds)
+    print("PASS independent-advance correctness condition: dynamic pairwise "+
+          "invariants must be computed per phase pair or mode-labeled")
     # Comparing the two unverified physical tick maps has to begin with the
     # actual state update. This only establishes Hailo's RTL-backed realization.
     for clock in clocks:
