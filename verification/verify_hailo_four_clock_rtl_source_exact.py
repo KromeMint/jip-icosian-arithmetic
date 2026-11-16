@@ -147,6 +147,18 @@ def audit():
     assert len(asynchronous)==6
     print("PASS 6 x 900 exact asynchronous phase pairs: all 9-shell-class distributions "+
           str({str(k):len(v) for k,v in asynchronous.items()}))
+    # Compressed phase-covariant conjoin: six 30-entry tables suffice for
+    # every 30x30 phase pair because the SAME isometry advances both clocks.
+    for a in range(4):
+        for b in range(a+1,4):
+            lut=[m.dot4(seeds[a],clocks[b][d]) for d in range(30)]
+            for ta in range(30):
+                for tb in range(30):
+                    d=(tb-ta)%30
+                    assert m.dot4(clocks[a][ta],clocks[b][tb])==lut[d]
+            assert lut[0]==m.dot4(seeds[a],seeds[b])
+    print("PASS phase-covariant 6x30 LUT reproduces all 5400 pair-phase overlaps EXACTLY")
+    print("PASS reduction: at most 180 pairwise phase values replace 5400 cases")
     # Guard that every independent clock step still individually stays on 2I.
     assert all(rtl_tick(q) in V for q in seeds)
     print("PASS independent-advance correctness condition: dynamic pairwise "+
