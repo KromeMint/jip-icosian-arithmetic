@@ -57,8 +57,8 @@ for p in AUTHORED:
     for hit in linkpat.finditer(body):
         raw=hit.group(1).split(" ")[0].strip("<>")
         if not raw or raw.startswith(("#","https:","http:","mailto:","data:")):continue
-        # Mathematics also uses [x](y) notation: treat only explicit file-like paths as links.
-        if not ("/" in raw or raw.endswith((".md",".py",".json",".csv",".yml",".yaml",".txt",".html",".svg",".png",".pdf",".docx"))):continue
+        # Mathematical expressions can look like Markdown [x](formula): require an explicit file extension or rooted relative path, never bare mathematical fraction expressions.
+        if not (raw.startswith(("./","../","corpus/","verification/","seven-books/")) or re.search(r"\.(md|py|json|csv|yml|yaml|txt|html|svg|png|pdf|docx)(?:[#?].*)?$",raw,re.I)): continue
         target=raw.split("#")[0].split("?")[0]
         if not target:continue
         resolved=(p.parent/target).resolve()
