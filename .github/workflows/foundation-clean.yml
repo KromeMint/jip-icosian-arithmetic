@@ -40,5 +40,7 @@ jobs:
         run: python -B verification/verify_hailo_four_clock_rtl_source_exact.py
       - name: Exact F2 support, F3 native walk and F15 full zero-mode rank proof
         run: python -B verification/verify_f2_f3_f15_native_modes_exact.py
+      - name: F3-F11 finite holonomy versus continuous source and variable-link candidate
+        run: python -B verification/verify_f3_f11_source_typed_necessity_exact.py
       - name: Historical bad-j-row mutation MUST fail
         run: python -B verification/test_mutated_j_row.py
