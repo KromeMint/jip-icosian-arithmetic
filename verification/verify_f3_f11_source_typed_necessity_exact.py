@@ -60,6 +60,46 @@ def exact_coset_trace_alphabet():
     print("PASS continuous KL edge sources: eight ordered exact-rational inputs force eight distinct centered scalar values")
     print("PASS no-go: finite 2I principal-angle-only curvature cannot satisfy F11 universally for arbitrary KL inputs")
 
+def f11_bounded_angle_constraints():
+    """Necessary conditions IF curv_e is a principal SO(3) angle in [0,pi].
+
+    FieldEquationsV_3 F11 defines:
+       Lambda=2pi/3; G_nat=2 phi^2 pi^2/9;
+       rhohat_e=S_e - average_e(S).
+    With bounded principal angle, -Lambda/G <= rhohat <= (pi-Lambda)/G.
+    """
+    # Factor out 1/(phi^2*pi), keeping only exact rational coefficients.
+    min_coeff,max_coeff=F(-3),F(3,2)
+    assert min_coeff < 0 < max_coeff
+    # Five possible 2I principal angles in units of pi:
+    theta=(F(0),F(2,5),F(2,3),F(4,5),F(1))
+    assert len(set(theta))==5
+    lambda_pi=F(2,3)
+    # (theta-Lambda)/G_nat = coeff/(phi^2*pi)
+    coeffs=tuple((x-lambda_pi)*F(9,2) for x in theta)
+    assert coeffs==(F(-3),F(-6,5),F(0),F(3,5),F(3,2)),coeffs
+    print("PASS F11 principal-angle capacity: rhohat in [-3, 3/2]/(phi^2*pi)")
+    print("PASS finite 2I-only case: five allowed F11 centered-source bins "+
+          str(tuple(map(str,coeffs))))
+    # Because rhohat is centered, sum_e rhohat_e=0; if G is fixed and nonzero,
+    # sum_e theta_e = 720*(2pi/3). This condition is necessary, not sufficient.
+    # Example of a nonconstant FIVE-CLASS counting solution:
+    # 2 edges theta=pi, 1 edge theta=0, 717 edges theta=2pi/3.
+    example=[theta[-1]]*2+[theta[0]]+[lambda_pi]*717
+    assert len(example)==720 and sum(example)==720*lambda_pi
+    assert sum((q-lambda_pi)*F(9,2) for q in example)==0
+    print("PASS F11 centered 720-edge sum rule with nontrivial quantized admissible count example")
+    # Strict impossibility of the F11 delta/Haar source if the angle is
+    # principal and rho is raw natural-log relative entropy:
+    # phi^2>2, pi>3 ==> upper source bound <3/(2*2*3)=1/4.
+    # 120>e ==> log 120>1, so delta/Haar centered special edge
+    # rhohat=(719/720)*log120>719/720>1/4.
+    assert F(719,720)>F(1,4)
+    print("PASS F11 delta/Haar source exceeds principal SO(3) angle capacity "
+          "(symbolic bounds, conditional on unscaled KL)")
+    # These are constraints on candidate F11 admissible states, not
+    # verification of a source-dependent connection or observed gravity.
+
 def exact_nonflat_transport():
     """Nonflat proper holonomy on an ACTUAL 600-cell pentagonal edge link."""
     # Quaternion coefficients in Q(phi), stored exactly as rational pairs;
@@ -151,5 +191,6 @@ def diffusion_vs_permutation():
 if __name__=="__main__":
     exact_coset_trace_alphabet()
     exact_nonflat_transport()
+    f11_bounded_angle_constraints()
     diffusion_vs_permutation()
     print("ALL F3/F11 SOURCE-TYPED NECESSITY AND CANDIDATE EXTENSION GATES PASSED")
