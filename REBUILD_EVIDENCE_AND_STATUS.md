@@ -163,3 +163,15 @@ A distinct j-row defect in `fib-icosian-architecture/experiments/golden_compute_
 **Source-bound executed receipts:** [F3/F11 no-go, 43871788161](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43871788161), [full phase observability, 43872506381](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43872506381), [pure-frame spatial/spacetime no-go, 43872697478](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43872697478), [600-cell exact global connection with Bianchi adversarial test, 43873869687](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43873869687). All listed runs concluded **success** on their respective committed verifier versions.
 
 **Remaining unresolved physical selection (explicitly NOT PASS):** derive, independently from observed data, the causal source law `p_e(t) -> A_{uv}(t)`; identify the actual edge-to-face or edge-to-curvature map `curv_e` with the correct version of F11; prove its lagged dynamics and quaternion orientation compatibility; and validate against independent physical observations or the intended Hailo silicon simulator. A mathematical variable-link construction is not itself a predictive field equation.
+
+## Exact identification of Hailo's tick-tangent curvature versus the later F11 equation
+
+**Cross-repo source:** `KromeMint/icosian-physics-general/host/tg_curvature.py` Git blob `953fb1181264ccf6ead076e5ad7d38a9724e702e`. The host code itself states that its normalized commutator is not the later F11 `curv_e` and identifies the 120-tick versus 720-nearest-edge graph mismatch.
+
+**Independently reconstructed exact witness:** `verification/verify_hailo_tangent_curvature_f11_exact.py` has no dependency on local `machine_init.hex`; it uses the earlier independent, source-exact `ztick8` reconstruction. It proves the quaternionic Lagrange identity `K=1−(X·Y)²/(|X|²|Y|²)` on every 120 element and gives the complete exact three-class census `(3−φ)/4 (30), 4/5 (60), 8/9 (30)`, with mean `(583−45φ)/720`. In particular `0≤K≤1`, whereas later F11's centered source requires `mean(curv_e)=Λ=2π/3>2`. So **this candidate K cannot be the later F11 curvature variable on a consistent domain**, regardless of source values. The theorem is conditional on the proposed identification; it does not reject an independently defined variable curvature.
+
+**Executed evidence:** [GitHub Actions 43874631301](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43874631301) and [43874759667](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43874759667), both success for the exact census and its mandatory gates.
+
+**Full mathematics:** [Book III — Hailo tick-tangent curvature F11 type boundary](seven-books/books/03-forces-fields/chapters/HAILO_TICK_TANGENT_CURVATURE_F11_TYPE_BOUNDARY.md). Complete matching copies also appear in Bridges II and III. Hailo's independent mop checklist now includes the original source SHA and a separate version-numbering gate.
+
+**Still missing:** the physically selected 720-edge source-to-connection/curvature dynamics, not an additional calculation of the wrong 120-tick scalar.
