@@ -110,3 +110,18 @@ The candidate phase-aware implementation can be reduced further by a direct grou
 **Source-SHA-bound execution:** [GitHub Actions run 43869836091](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869836091), commit `79fef62eee71d48ea177d251d9840ef366e690c9`, concluded **success**. Log records `PASS phase-covariant 6x30 LUT reproduces all 5400 pair-phase overlaps EXACTLY` and `PASS reduction: at most 180 pairwise phase values replace 5400 cases`.
 
 **Silicon boundary:** this is a **mathematical** 30-phase reduction, not an implemented LUT, bit count, or resource/synthesis report. Any future RTL fix must preserve signed golden arithmetic, validate the pairwise shell encoder, and choose its handling of independently enabled clocks explicitly.
+
+## Spinor-half-phase reduction: **90** exact signed values, not 180
+
+An additional exact structural reduction is available because this specific tick has `T^{15}=-I`, not merely `T^{30}=I`. Let `d=(t_b-t_a) mod 30`, define `r=d mod 15`, and `s=+1` if `0≤d<15`, `s=-1` otherwise. Then
+
+```
+⟨T^{t_a}s_a,T^{t_b}s_b⟩
+  = s · ⟨s_a,T^r s_b⟩.
+```
+
+**Proof:** `T^{r+15}s_b=-T^r s_b`, so the exact signed golden dot flips sign when the relative phase moves forward fifteen ticks. Thus six **15-entry** tables, together with the phase-half sign, reconstruct all six full phase grids.
+
+**New executable negative-control proof:** [GitHub Actions run 43870281004](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43870281004), commit `99f4cc64152abab4c6af1738525fdf34db29425e`, completed **success**. All **5,400** pairwise phase states agreed exactly with the 90-entry + sign-bit reconstruction; zero errors. The witness explicitly checks the central antipode so the compression does not discard spinor sign.
+
+**Hardware qualification:** this is an exact algebraic reduction of the underlying *signed overlap*. A shell encoder may map the sign-related values to different shell codes; it must receive the sign or its equivalent phase-half state. `90` is a bound on **phase table entries** for this design, not on FPGA LUT count, total storage bits, or clock network cost. See also the still-open `adv`-interface semantic repair above.
