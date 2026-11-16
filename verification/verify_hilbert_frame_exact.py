@@ -42,8 +42,8 @@ def frame():
     # There are 120 independent delta labels, but their quaternion images do not
     # form a 120D independent basis. The induced 120D Gram is semidefinite.
     a=next(q for q in V if q[0]==ONE)
-    b=next(q for q in V if dot4(a,q)==m.PHI)
-    assert a!=b and dot4(a,b)==m.PHI
+    b=next(q for q in V if dot4(a,q)==(0,2))
+    assert a!=b and dot4(a,b)==(0,2)
     # Two distinct regular delta states have <delta_a,delta_b>=0, while
     # their geometric images have <a,b>=phi/2.
     assert P[a]!=P[b]
