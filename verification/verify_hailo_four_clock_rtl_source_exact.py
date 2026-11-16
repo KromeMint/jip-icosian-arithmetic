@@ -132,6 +132,21 @@ def audit():
     assert mismatches
     print("PASS RTL independent-advance negative control: stale static CONJ for "+
           str(len(mismatches))+"/12 directed one-clock-advance pairs")
+    # Full asynchronous phase matrix: pairwise state is a function of two
+    # independently selected phase coordinates, not a scalar invariant.
+    asynchronous={}
+    for a in range(4):
+        for b in range(a+1,4):
+            classes=Counter(m.dot4(x,y) for x in clocks[a] for y in clocks[b])
+            assert sum(classes.values())==900
+            assert classes[m.Z]==crossortho[len(asynchronous)]
+            assert len(classes)>1
+            assert all(m.dot4(clocks[a][t],clocks[b][t])==pair_values[len(asynchronous)]
+                       for t in range(30))
+            asynchronous[(a,b)]=classes
+    assert len(asynchronous)==6
+    print("PASS 6 x 900 exact asynchronous phase pairs: all 9-shell-class distributions "+
+          str({str(k):len(v) for k,v in asynchronous.items()}))
     # Guard that every independent clock step still individually stays on 2I.
     assert all(rtl_tick(q) in V for q in seeds)
     print("PASS independent-advance correctness condition: dynamic pairwise "+
