@@ -159,6 +159,20 @@ def audit():
             assert lut[0]==m.dot4(seeds[a],seeds[b])
     print("PASS phase-covariant 6x30 LUT reproduces all 5400 pair-phase overlaps EXACTLY")
     print("PASS reduction: at most 180 pairwise phase values replace 5400 cases")
+    # Spinor double cover: T^15 = central antipode. The *signed* dot
+    # is therefore antiperiodic after 15; 15 entries plus a sign bit
+    # reconstruct each 30-phase pair function without dropping sign.
+    for a in range(4):
+        for b in range(a+1,4):
+            half=[m.dot4(seeds[a],clocks[b][d]) for d in range(15)]
+            for ta in range(30):
+                for tb in range(30):
+                    d=(tb-ta)%30
+                    reconstructed=(half[d] if d<15 else m.neg(half[d-15]))
+                    assert reconstructed==m.dot4(clocks[a][ta],clocks[b][tb])
+    print("PASS h30 double-cover compression: six 15-entry signed-phase tables "+
+          "reconstruct all 5400 overlap values")
+    print("PASS no sign-loss: T^15=-I manifests as exact antiperiodic phase relation")
     # Guard that every independent clock step still individually stays on 2I.
     assert all(rtl_tick(q) in V for q in seeds)
     print("PASS independent-advance correctness condition: dynamic pairwise "+
