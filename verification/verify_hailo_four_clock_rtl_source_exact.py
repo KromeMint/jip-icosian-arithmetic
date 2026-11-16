@@ -50,7 +50,6 @@ def orbit(seed):
         out.append(q)
         q=rtl_tick(q)
     assert q==seed and len(set(out))==30
-    assert out[15]==m.conj(seed) if False else True
     assert out[15]==tuple(m.neg(c) for c in seed)
     return out
 
