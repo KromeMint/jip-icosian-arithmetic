@@ -6,7 +6,7 @@ Generated against two immutable snapshots:
 
 A path listed below is a recovery candidate, **NOT** a proved claim or approved cherry-pick. The old snapshot and its Git blob SHA preserve exact historical contents. Reintroduce only after an independently executed source-SHA-bound verifier and a clean proof ledger.
 
-Total changed or added files after clean base: **208**.
+Total changed or added files after clean base: **208**. **15 Python verification sources** have now been reconstructed/replayed and freshly executed; the recovered Book I chapter remains only partially witnessed. Every other unchecked row remains a staged research candidate.
 
 ## Repository index (1)
 
@@ -141,7 +141,7 @@ Total changed or added files after clean base: **208**.
 - [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_INCIDENCE_STRING_CALCULUS.md` — archived blob `10939d14e8c8fe0f5df0e0bf4570047a5d76eb5a`
 - [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NATIVE_SHADOW_H12_H24_GATE_STRINGS_PHASE2.md` — archived blob `15d158127c1e0acf077daeca488c81f9aed31324`
 - [ ] **ADDED** `seven-books/books/01-mathematics/chapters/NESTED_HOLONOMY_OVERLAP.md` — archived blob `3c0d7d184e1a783ca9e62f5cd4ab0ec20bebc4d3`
-- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md` — archived blob `8c46d3d744c484388f30698dee35ba316745cbe7`
+- [ ] **ADDED** `seven-books/books/01-mathematics/chapters/PART_A_GOLDEN_STRING_GENERAL_MATHEMATICS.md` — archived blob `8c46d3d744c484388f30698dee35ba316745cbe7` — **RETAINED FOR REVIEW**: source restored with finite Book I witness; chapter-wide proof scope not certified
 - [ ] **ADDED** `seven-books/books/01-mathematics/chapters/PHYSICS_FIRST_ORDERING_SELECTION_NO_GO.md` — archived blob `15f2769f8da516472d350316d744019cf244ac3d`
 - [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_FOUNDATIONS_AND_23_INTERFACE_CHANNELS.md` — archived blob `82128939caf2ef02d58cab01764636458ce905f7`
 - [ ] **ADDED** `seven-books/books/01-mathematics/chapters/STRING_HOLONOMY_PART_III_FIBONACCI_NIELSEN.md` — archived blob `2d73cf626e63052660cfea3ae6f1e8a648ccbb96`
@@ -214,19 +214,19 @@ Total changed or added files after clean base: **208**.
 
 ## Exact verification scripts (16)
 
-- [ ] **ADDED** `verification/book1_golden_string_exact.py` — archived blob `d5b9d3a37ed2af96f9b7438ebe3f79c06271b4c3`
-- [ ] **ADDED** `verification/clock_bivector_5_3_exact.py` — archived blob `00a5f0e8ed2d46ee5f659996ab78bb77e36db6fe`
-- [ ] **ADDED** `verification/clock_eight_lane_rational_irreducible_exact.py` — archived blob `99c1aa02be2e2f24e033fb5673e04a7acd3043d5`
-- [ ] **ADDED** `verification/clock_galois_cyclotomic30_exact.py` — archived blob `ee6b92f3a6c6fd1316dff9930c84629b9c2eab68`
-- [ ] **ADDED** `verification/clock_invariant_planes_exact.py` — archived blob `1eb751641ba2f2907e69568adede077bd4eeb183`
-- [ ] **ADDED** `verification/clock_string_order4_exact.py` — archived blob `b980641a99632c59840277b45278cab4d8f692bf`
+- [x] **ADDED** `verification/book1_golden_string_exact.py` — archived blob `d5b9d3a37ed2af96f9b7438ebe3f79c06271b4c3` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/clock_bivector_5_3_exact.py` — archived blob `00a5f0e8ed2d46ee5f659996ab78bb77e36db6fe` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/clock_eight_lane_rational_irreducible_exact.py` — archived blob `99c1aa02be2e2f24e033fb5673e04a7acd3043d5` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/clock_galois_cyclotomic30_exact.py` — archived blob `ee6b92f3a6c6fd1316dff9930c84629b9c2eab68` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/clock_invariant_planes_exact.py` — archived blob `1eb751641ba2f2907e69568adede077bd4eeb183` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/clock_string_order4_exact.py` — archived blob `b980641a99632c59840277b45278cab4d8f692bf` — **REIMPLEMENTED** with bounded exact pairs; original blob retained in archive; rebuilt CI pass
 - [ ] **ADDED** `verification/foundation_exact.py` — archived blob `0eea6c04536840f5dbe243701e47b0b713ad667a`
-- [ ] **ADDED** `verification/galois_alternating_clock_seam_exact.py` — archived blob `f389f105437139e49233333fe78d512d65888eb4`
-- [ ] **ADDED** `verification/hurwitz_shadow_transport_three_binary_fields_exact.py` — archived blob `37501faf9593f02b0987e0a9edef920d6ad9534c`
-- [ ] **ADDED** `verification/hurwitz_subgroups_3_4_8_12_exact.py` — archived blob `9c66af71bc11a0be0e3c2c505ddad5b8eddfcaef`
-- [ ] **ADDED** `verification/native_icosian_exact.py` — archived blob `576a476ca560059ac88cc978267be4efebb862c4`
-- [ ] **ADDED** `verification/native_incidence_string_independent.py` — archived blob `2483b966ae4f83247f5986a7283678c5842847b5`
-- [ ] **ADDED** `verification/nested_24cell_lossless_parent_bus.py` — archived blob `85d75db153910350ccfeeb84d5e4df1634ea8fec`
-- [ ] **ADDED** `verification/quintet_5x6_standalone_exact.py` — archived blob `a404e5401281eaf4a8b7a6377d1105d837f6031f`
-- [ ] **ADDED** `verification/reference_24cell.py` — archived blob `ec0470c2e736ca43ba4fbd5ecaa3a070c8ad9b1e`
-- [ ] **ADDED** `verification/verify_string_proof_expansion_2026-11-11.py` — archived blob `b5350fe55dffbf08beb91ce1c454dbc4c208b374`
+- [x] **ADDED** `verification/galois_alternating_clock_seam_exact.py` — archived blob `f389f105437139e49233333fe78d512d65888eb4` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/hurwitz_shadow_transport_three_binary_fields_exact.py` — archived blob `37501faf9593f02b0987e0a9edef920d6ad9534c` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/hurwitz_subgroups_3_4_8_12_exact.py` — archived blob `9c66af71bc11a0be0e3c2c505ddad5b8eddfcaef` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/native_icosian_exact.py` — archived blob `576a476ca560059ac88cc978267be4efebb862c4` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/native_incidence_string_independent.py` — archived blob `2483b966ae4f83247f5986a7283678c5842847b5` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/nested_24cell_lossless_parent_bus.py` — archived blob `85d75db153910350ccfeeb84d5e4df1634ea8fec` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/quintet_5x6_standalone_exact.py` — archived blob `a404e5401281eaf4a8b7a6377d1105d837f6031f` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/reference_24cell.py` — archived blob `ec0470c2e736ca43ba4fbd5ecaa3a070c8ad9b1e` — **REPLAYED**; exact source blob and fresh CI witness
+- [x] **ADDED** `verification/verify_string_proof_expansion_2026-11-11.py` — archived blob `b5350fe55dffbf08beb91ce1c454dbc4c208b374` — **REPLAYED**; exact source blob and fresh CI witness
