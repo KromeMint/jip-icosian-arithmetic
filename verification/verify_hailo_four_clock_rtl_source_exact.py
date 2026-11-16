@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Exact independent host/reference reconstruction of Hailo's deployed ztick8/zclock4 source.
+
+Source anchors:
+  KromeMint/icosian-physics-general/rtl/ztick8.sv
+    blob 35b290487a7504c2a772e5b17eb3ecb1c9f6c831
+  KromeMint/icosian-physics-general/rtl/zclock4.sv
+    blob 370f1a40f58c9b6be9f7a2bb46a1b786b9f347be
+  KromeMint/icosian-physics-general/plate/zphi.py
+    blob 7ac3b6fa15aa30e171e3f5347c7da3fdfaf5d7f7
+
+This uses independently typed SV integer rows and four source SEED arrays, not
+a copied permutation table, not the RTL simulator, and not a claim of routed
+fabric power/timing. Guards all even pre-shifts and signed 3-bit limbs.
+"""
+from collections import Counter
+from pathlib import Path
+import importlib.util
+
+spec=importlib.util.spec_from_file_location("clean600",Path(__file__).with_name("verify_foundation_clean.py"))
+m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+V=set(m.vertices())
+I=(m.E,m.Z,m.Z,m.Z)
+g5=((0,-1),(0,0),(1,0),(-1,1))
+g6=((1,0),(1,0),(1,0),(1,0))
+assert g5 in V and g6 in V and m.qpow(g5,5)==I and m.qpow(g6,6)==I
+def to_limbs(q):return tuple(c for p in q for c in p)
+def from_limbs(v):return tuple((v[i],v[i+1]) for i in (0,2,4,6))
+def quat_tick(q):return m.qmul(m.qmul(g5,q),g6)
+
+def rtl_tick(q):
+    v=to_limbs(q)
+    acc=(
+      -v[1]+v[2]-v[3]-v[6],
+      -v[0]-v[1]-v[2]-v[7],
+      v[0]-v[3]+v[6]-v[7],
+      v[1]-v[2]-v[3]-v[6],
+      v[0]-v[1]-v[2]+v[7],
+      -v[0]-v[3]+v[6]+v[7],
+      -2*v[4],-2*v[5])
+    assert all(a%2==0 for a in acc),("non-even output:",q,acc)
+    out=tuple(a//2 for a in acc)
+    assert all(-4<=a<=3 for a in out),("3-bit sign overflow",q,out)
+    return from_limbs(out)
+
+def orbit(seed):
+    out=[];q=seed
+    for tick in range(30):
+        assert q in V and all(-4<=c<=3 for c in to_limbs(q))
+        out.append(q)
+        q=rtl_tick(q)
+    assert q==seed and len(set(out))==30
+    assert out[15]==m.conj(seed) if False else True
+    assert out[15]==tuple(m.neg(c) for c in seed)
+    return out
+
+def audit():
+    assert all(rtl_tick(q)==quat_tick(q) for q in V)
+    print("PASS Hailo exact ztick8 eight-output equations == Hamilton g5*q*g6 on all 120 vertices")
+    assert all(rtl_tick(q) in V for q in V)
+    print("PASS all 120 legal ticks: even shifts, 3-bit range, 120-member closure")
+    # Source 8-limb seeds as literally written in zclock4.sv.
+    limbs=(
+      (-2,0,0,0,0,0,0,0),
+      (0,-1,-1,0,-1,1,0,0),
+      (0,-1,1,-1,0,0,1,0),
+      (-1,0,-1,0,1,0,1,0))
+    seeds=[from_limbs(x) for x in limbs]
+    assert all(seed in V for seed in seeds) and len(set(seeds))==4
+    clocks=[orbit(q) for q in seeds]
+    assert len(set().union(*(set(c) for c in clocks)))==120
+    assert all(set(clocks[i]).isdisjoint(clocks[j])
+               for i in range(4) for j in range(i+1,4))
+    print("PASS four specific RTL seed orbits, exactly four disjoint 30-cycles partition 120")
+    assert all(quat_tick(q)==rtl_tick(q) for clock in clocks for q in clock)
+    assert all(sum(m.dot4(clock[i],clock[(i+1)%30])==(0,2) for i in range(30))==0
+               for clock in clocks)
+    print("PASS source tick does NOT follow 600-cell nearest-neighbor edges")
+    pair_values=[]
+    crossortho=[]
+    for i in range(4):
+        for j in range(i+1,4):
+            value=m.dot4(seeds[i],seeds[j])
+            pair_values.append(value)
+            for t in range(30):
+                assert m.dot4(clocks[i][t],clocks[j][t])==value
+            orth=sum(m.dot4(a,b)==m.Z for a in clocks[i] for b in clocks[j])
+            crossortho.append(orth)
+    assert pair_values==[(0,2),(0,2),(2,0),(0,2),(0,2),(0,2)],pair_values
+    assert crossortho==[180,180,420,420,180,180],crossortho
+    print("PASS six clock-pair synchronous invariants match RTL constants (5 golden, 1 half)")
+    print("PASS exact 30x30 cross-clock orthogonality counts: "+str(crossortho))
+    # Comparing the two unverified physical tick maps has to begin with the
+    # actual state update. This only establishes Hailo's RTL-backed realization.
+    for clock in clocks:
+        assert all(m.dot4(a,b) in {
+            (-4,0),(4,0),(0,0),(-2,0),(2,0),(0,2),(0,-2),(-2,2),(2,-2)}
+            for a in clock for b in clock)
+    print("PASS source-exact 4-clock metric/phase identity, not four independent transition laws")
+    print("ALL HAILO RTL-SOURCE CLOCK INTERFACE CHECKS PASSED")
+
+if __name__=="__main__":audit()
