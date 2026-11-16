@@ -18,6 +18,14 @@ The old [`main`](https://github.com/KromeMint/jip-icosian-arithmetic/blob/main/R
 
 [**SHA-bound CI execution receipts**](https://github.com/KromeMint/jip-icosian-arithmetic/actions/workflows/foundation-clean.yml) run on every change to this branch. Latest four-gate run: [43859801503](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859801503), **completed successfully**, commit `bdbb6a8f9dd5bc7d54a1ff575bcf5cd3ac858cd9`.
 
+## Further independent replay milestones (November 16)
+
+- **Six separately executed native stdlib witnesses:** [CI run 43860449805](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43860449805), all six jobs successful: quintet, H24 subgroup cuts, original/shadow seam, three-binary-field relative transport, incidence String, and nested bus (finite model only).
+- **Six separately executed exact symbolic witnesses:** [CI run 43861549547](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43861549547), all six jobs successful: native 5+3 bivector clock, Golden rational eight-lane operator, Galois cyclotomic-30, invariant planes, fourth-order clock Strings, and expanded String-proof products.
+- The fourth-order clock test now uses a **bounded exact Q(φ) pair-matrix implementation** replacing unbounded SymPy matrix-power expansion. Its former source hash and original text are retained in the archival branch.
+- [Rebuilt Book II comparative Strings](corpus/BOOK_II_COMPARATIVE_STRING_OPERATORS.md) and [Book III-B H24 subsystem geometry](corpus/BOOK_III_B_H24_SUBSYSTEMS.md) have been reconstructed with bounded, explicit mathematical claims.
+- **15 historical Python verification paths** re-executed on the active branch, backed by actual CI runs; 208 historical file changes remain individually itemized in the [replay inventory](REPLAY_INVENTORY_FROM_RETIRED_MAIN.md). The majority of long-form prose/physics claims are *not* recertified.
+
 ## Corpus status
 
 - [Rebuilt Book III, carrier-only certificate](corpus/BOOK_III_ICOSIAN_GEOMETRY.md): source-grounded native quaternion 2I facts and separate representation/amplitude-space boundary.
