@@ -94,3 +94,19 @@ python3 -B verification/verify_hailo_four_clock_rtl_source_exact.py
 [Committed CI run 43869548947](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869548947): exact source-factorization, common inner conjugation, all 120 carrier updates, four disjoint 30-orbits, all 5,400 asynchronous pair states, negative controls. Job result: **success**.
 
 **Further reviewer obligations:** derive the explicit `h` quaternion and verify the intertwining equation at each of 120 sites; independently derive the `30`-phase compressed conjoin tables for all six pairs; simulate the source RTL with non-lockstep `adv` and verify whether consumers interpret `shell` as live; compile the guarded `ZC4_LIVE_CONJOIN` variant; prove the actual native H30 physically selected transition rather than treating the two-sided permutation as the full original native clock architecture.
+
+## Exact phase-covariant conjoin resolution — added after 5,400-pair replay
+
+The candidate phase-aware implementation can be reduced further by a direct group-action identity. For any common orthogonal tick `T` with `T^{30}=I`, and any independent counters `t_a,t_b`:
+
+```
+⟨T^{t_a}s_a, T^{t_b}s_b⟩
+ = ⟨T^{-t_a}T^{t_a}s_a, T^{-t_a}T^{t_b}s_b⟩
+ = ⟨s_a,T^{(t_b-t_a) mod 30}s_b⟩.
+```
+
+**Verified construction:** for each unordered pair `a<b`, define an exact 30-entry `L_ab[d]=dot(s_a,T^d s_b)`. The witness checks **all 5,400 entries** of the full six 30×30 asynchronous phase grids against `L_ab[(t_b-t_a) mod 30]` and finds zero mismatches. The six original hardcoded `CONJ` values are precisely the `d=0` entries.
+
+**Source-SHA-bound execution:** [GitHub Actions run 43869836091](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869836091), commit `79fef62eee71d48ea177d251d9840ef366e690c9`, concluded **success**. Log records `PASS phase-covariant 6x30 LUT reproduces all 5400 pair-phase overlaps EXACTLY` and `PASS reduction: at most 180 pairwise phase values replace 5400 cases`.
+
+**Silicon boundary:** this is a **mathematical** 30-phase reduction, not an implemented LUT, bit count, or resource/synthesis report. Any future RTL fix must preserve signed golden arithmetic, validate the pairwise shell encoder, and choose its handling of independently enabled clocks explicitly.
