@@ -84,6 +84,35 @@ def audit():
     print("PASS local one-tick phase injection changes "+
           str(len(changed))+"/12 incident edges; all other edge overlaps unchanged")
     print("PASS after one injection the edge readout becomes stationary again")
+    # Exhaustive observability census. Scalar dot is just the real component
+    # of the FULL oriented relative quaternion. Test 120 independent local
+    # +1 phase injections over all 12 incident edges at a fixed tick.
+    scalar_detect=Counter()
+    full_detect=0
+    total_directed=0
+    for injected in range(N):
+        p0=9-depth[injected]
+        q0=state(injected,p0)
+        q1=state(injected,p0+1)
+        assert q1!=q0
+        caught=0
+        for neighbor in ADJ[injected]:
+            other=state(neighbor,9-depth[neighbor])
+            before_scalar=m.dot4(q0,other)
+            after_scalar=m.dot4(q1,other)
+            if after_scalar!=before_scalar:caught+=1
+            before_full=m.qmul(m.conj(q0),other)
+            after_full=m.qmul(m.conj(q1),other)
+            assert after_full!=before_full
+            full_detect+=1;total_directed+=1
+        scalar_detect[caught]+=1
+    assert total_directed==1440 and full_detect==1440
+    assert sum(scalar_detect.values())==120
+    assert any(c<12 for c in scalar_detect)
+    print("PASS 120-node scalar injection detectability census: "+
+          str(dict(sorted(scalar_detect.items()))))
+    print("PASS full oriented relative quaternion detects ALL 1440 directed incident-edge injections")
+    print("PASS scalar projection misses some phase changes; full transporter distinguishes them exactly")
     # Exact conclusion: static phase offsets cannot supply a persistent
     # time-variable F11 source; require evolving source, registration,
     # connection, or external forcing.
