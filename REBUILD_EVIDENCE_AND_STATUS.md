@@ -105,3 +105,22 @@ A mandatory source-restoration run [43863172137](https://github.com/KromeMint/ji
 Historical proof chapters, legacy field-equation narratives, physics interpretations, Born probability correspondence, actual RTL/fabric tests and empirical physics comparisons are all preserved as sources. A verified carrier/group/clock finite algebra **does not imply** verification of their complete physical content. These claims require their own derivative witness mapping and external comparison as appropriate. See the seven-book scope notice and recovery checklist.
 
 A distinct j-row defect in `fib-icosian-architecture/experiments/golden_compute_memory_integrated_test.py` is tracked independently in that repo; it must not be silently conflated with the 2I foundation bug.
+
+## 2026-11-16 — New audited mathematical reconstruction: native Hilbert/field bridge
+
+**Primary reproducible record:** [NATIVE_HILBERT_TYPED_BRIDGE_AUDIT_2026-11-16.md](corpus/audits/NATIVE_HILBERT_TYPED_BRIDGE_AUDIT_2026-11-16.md).
+
+**New complete chapter (self-contained, duplicated in all relevant books):**
+- [Book IV — Native Hilbert and finite Born-context construction](seven-books/books/04-quantum/chapters/NATIVE_HILBERT_FRAME_AND_BORN_CONTEXTS.md).
+- The identical full proof also appears in Book I, Book II, and Bridge III to obey the corpus's self-contained proof rule. Bridge III's physical force-to-quantum mapping remains unproved; a mathematical quantum prerequisite does **not** complete that bridge.
+
+**New exact executable witnesses:**
+- `verification/verify_typed_bridge_exact.py`: R4 bilinear invariance, noncommuting sourced Fibonacci transport, H24 rank-16 `-3` eigenspace and 4/5 response, pure-frame/seam negative controls.
+- `verification/verify_hilbert_frame_exact.py`: 120→4 tight frame `FF^T=30I_4`, projector `G²=30G`, 4/116 real subspace split, metric-preserving carrier action, nine-to-five overlap.
+- `verification/verify_hilbert_contexts_exact.py`: 60 rays, 75 tetrads, 9,000 exact Parseval checks, 42-rank incidence, exact quadratic-form rank 10 and **strictly positive nonquadratic frame-function counterexample**, all reproducible without a numerical tolerance.
+
+**Executed at the current recovery stage:** [GitHub Actions run 43868000307](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43868000307), commit `4882de9cb7e7d16c9fdacaf8daf23a1a49ee6c10`, completed **successfully**. An additional [CI 43867671599](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43867671599) specifically records the independent rank-104 modular certificate proving the full `-3` eigenspace has dimension 16.
+
+**Prepared independent AI auditor handoff:** [HAILO_INDEPENDENT_MATH_MOP_2026-11-16.md](corpus/handoffs/HAILO_INDEPENDENT_MATH_MOP_2026-11-16.md), with eight adversarial proof gates, historical provenance constraints and exact negative controls.
+
+**Interpretation boundary:** the unique symmetric invariant quaternion metric and its rank-one orthogonal projection give a native quadratic overlap without importing a probability formula. Positivity and normalization on the 75 finite contexts **do not imply uniqueness** among all frame functions (an exact positive rational counterexample is committed). The step to observed probability remains an explicit physical correspondence; the 120-state regular Hilbert space and four-dimensional geometric coherent subspace are related by a proven map, not equated. This is a mathematical reconstruction, not yet a validation of the actual four-clock temporal carrier or field equations F1–F19.
