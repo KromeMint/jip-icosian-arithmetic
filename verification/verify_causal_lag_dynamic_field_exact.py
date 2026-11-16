@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Native causal lag and time-varying edge-field necessity, exact finite test.
+
+Reuses independently audited Hailo ztick8 integer rows from this clean
+repository; never imports an asserted shell table. Distinguishes
+ a) synchronous common-phase
+ b) static vertex lag = BFS depth
+ c) gated causal wave max(0,t-depth)
+ d) an explicit local time-varying lag injection.
+A temporal phase change is mathematically demonstrable, but a sourced F11
+curvature and physical dynamics are NOT inferred from it.
+"""
+from collections import Counter,deque
+from pathlib import Path
+import importlib.util
+
+HERE=Path(__file__).resolve().parent
+spec=importlib.util.spec_from_file_location("native_clock",HERE/"verify_hailo_four_clock_rtl_source_exact.py")
+clock=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(clock)
+m=clock.m
+V=m.vertices()
+N=len(V)
+assert N==120
+INDEX={q:i for i,q in enumerate(V)}
+EDGES=[(i,j) for i,u in enumerate(V) for j,v in enumerate(V)
+       if j>i and m.dot4(u,v)==(0,2)]
+assert len(EDGES)==720
+ADJ=[[] for _ in range(N)]
+for i,j in EDGES:ADJ[i].append(j);ADJ[j].append(i)
+assert all(len(a)==12 for a in ADJ)
+start=0
+depth={start:0}
+queue=deque([start])
+while queue:
+    u=queue.popleft()
+    for v in ADJ[u]:
+        if v not in depth:
+            depth[v]=depth[u]+1;queue.append(v)
+assert len(depth)==120 and Counter(depth.values())==Counter({0:1,1:12,2:32,3:42,4:32,5:1})
+MAX_DEPTH=5
+TICK=[[q] for q in V]
+for j in range(N):
+    for k in range(30):
+        TICK[j].append(clock.rtl_tick(TICK[j][-1]))
+    assert TICK[j][15]==tuple(m.neg(c) for c in V[j])
+    assert TICK[j][30]==V[j]
+def state(v,phase):
+    return TICK[v][phase%30]
+def edge_readout(u,v,ta,tb):
+    return m.dot4(state(u,ta),state(v,tb))
+def edge_profile(t,phase):
+    return tuple(edge_readout(u,v,phase(u,t),phase(v,t)) for u,v in EDGES)
+def audit():
+    # Every common tick is a global isometry.
+    base=edge_profile(0,lambda v,t:t)
+    assert all(edge_profile(t,lambda v,t:t)==base for t in range(30))
+    print("PASS all 720 synchronous 600-cell edge overlaps invariant under 30 ticks")
+    # Any STATIC lag, even a wildly nonuniform lag depth(v), is also
+    # stationary since a common tick can factor out of every pair.
+    fixed=edge_profile(0,lambda v,t:t-depth[v])
+    assert all(edge_profile(t,lambda v,t:t-depth[v])==fixed for t in range(30))
+    assert any(fixed[k]!=base[k] for k in range(720))
+    print("PASS all 720 static BFS-lag edge overlaps time-invariant for all 30 ticks")
+    # CAUSAL FAN-OUT: no prehistory before reached, phase=max(0,t-depth).
+    profiles=[edge_profile(t,lambda v,t:max(0,t-depth[v])) for t in range(35)]
+    assert profiles[5]==fixed
+    assert all(profiles[t]==fixed for t in range(5,35))
+    assert any(profiles[t]!=profiles[t+1] for t in range(5))
+    print("PASS causal max(0,t-depth) is transient (ticks 0-4) and stationary from tick 5")
+    # A single local source event changes exactly one vertex phase
+    # registration after tick 9, with all others unchanged.
+    target=next(v for v in range(N) if depth[v]==3)
+    def injection_phase(v,t):
+        return t-depth[v]+(int(v==target and t>=9))
+    before=edge_profile(8,injection_phase)
+    after=edge_profile(9,injection_phase)
+    # For a no-injection reference the two readouts would be equal
+    # regardless of t, so any difference must come from the source step.
+    changed={k for k in range(720) if before[k]!=after[k]}
+    incident={k for k,(u,v) in enumerate(EDGES) if target in (u,v)}
+    assert changed and changed<=incident and len(incident)==12
+    assert all(edge_profile(t,injection_phase)==after for t in range(9,39))
+    print("PASS local one-tick phase injection changes "+
+          str(len(changed))+"/12 incident edges; all other edge overlaps unchanged")
+    print("PASS after one injection the edge readout becomes stationary again")
+    # Exact conclusion: static phase offsets cannot supply a persistent
+    # time-variable F11 source; require evolving source, registration,
+    # connection, or external forcing.
+    print("PASS no-go: static lags + common orthogonal tick cannot give ongoing variable curvature")
+    print("ALL CAUSAL-LAG TYPING AND PHASE-INJECTION TESTS PASSED")
+
+if __name__=="__main__":audit()
