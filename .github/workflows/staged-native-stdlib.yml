@@ -1,0 +1,27 @@
+name: Staged independent icosian witnesses
+on:
+  push:
+    branches:
+      - 'rebuild/clean-foundations-2026-11-16'
+  workflow_dispatch:
+jobs:
+  candidate-stdlib:
+    name: "${{ matrix.witness }}"
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        witness:
+          - verification/quintet_5x6_standalone_exact.py
+          - verification/hurwitz_subgroups_3_4_8_12_exact.py
+          - verification/galois_alternating_clock_seam_exact.py
+          - verification/hurwitz_shadow_transport_three_binary_fields_exact.py
+          - verification/native_incidence_string_independent.py
+          - verification/nested_24cell_lossless_parent_bus.py
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Independent exact candidate check
+        run: python -B "${{ matrix.witness }}"
