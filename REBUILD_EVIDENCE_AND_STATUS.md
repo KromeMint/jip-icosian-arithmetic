@@ -63,3 +63,22 @@ The finite 2I carrier closes under Hamilton multiplication. Its real/complex rep
 - **Latest README + four-gate CI:** [GitHub Actions run 43859953516](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43859953516), commit `1770213bb0e0fb198b99e5aa400ffbb95371ac9d`, completed with conclusion **success**.
 
 **Scope bound:** The Book I verifier witnesses finite identities; it does not independently certify every claim in the transferred 29 kB source chapter. All other old-main proof modules and most seven-book contents remain staged on the replay inventory pending independent tests.
+
+## 2026-11-16 — Independent H24, quintet, seam, string, and clock replay
+
+The clean branch has reintroduced **15 historical Python witness paths** and executed them afresh in three independent GitHub Actions groups. Historical source blob IDs appear in `REPLAY_INVENTORY_FROM_RETIRED_MAIN.md`; one extremely expensive historical symbolic clock witness was reimplemented in the same branch path with **bounded exact Q(φ) matrix arithmetic**, retaining its original hash and code in the archival branch.
+
+### SHA-bound GitHub Actions evidence (executed, not a PASS caption)
+
+1. **Core six-step proof suite:** [run 43860228290](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43860228290), commit `f63a55f6fa4e83e35a94c25a8aadfe61a328c7df`, concluded success. Includes rebuilt carrier, negative mutation control, rebuilt Book III, Book I Part A, independent native icosian source, and 25-cell H24/49-cell shadow witness.
+2. **Six separate stdlib witness jobs:** [run 43860449805](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43860449805), commit `5daaa4ff83e01e254e9207a762e727418b46cd0a`, concluded success for all six: 5×6 quintet, Hurwitz subgroup cuts, Galois seam, three-binary-field reconstruction, integer incidence String, and proposed nested-24-cell bus witness.
+3. **Six separate exact symbolic witness jobs:** [run 43861549547](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43861549547), commit `b8a95e4c6ded3727461eb8cfc8ca008234bbc7e2`, concluded success for all six: 5+3 bivector clock, rational eight lanes, Galois cyclotomic-30, invariant planes, fourth-order clock String, and full String-proof expansion. The fourth-order clock is the new exact bounded-algebra implementation, *not* the historical repeated `C**n` symbolic expansion.
+4. All of these workflow results were checked against GitHub's actual per-job execution statuses (not inferred from documentation).
+
+### Clean reconstructed authored chapters
+
+- `corpus/BOOK_II_COMPARATIVE_STRING_OPERATORS.md`: Golden lane arithmetic, Prime/Base/root/terminator/ghost, tuned `D_r=E-rI`, Fibonacci factorization and ordered noncommutative String differences.
+- `corpus/BOOK_III_ICOSIAN_GEOMETRY.md`: clean 2I carrier, closure, adjacency, directed edges, exact guards against projecting finite-group closure into amplitude space.
+- `corpus/BOOK_III_B_H24_SUBSYSTEMS.md`: 24-element subgroup versus 25 24-cell cosets, 5×5 grid, 60 projective addresses and 216/49 shadow count, all scoped to finite witness code.
+
+**The recovery is still incomplete.** The remaining long-form seven-book research chapters, cross-book bridges, field equations and physical correspondence claims have **NOT** been migrated and should not be labeled PASS merely because the relevant finite verifier executes. These remain indexed with immutable blobs in the preserved old snapshot for staged reconciliation. The same is true for any HDL/fabric power and timing claim: no fresh silicon or RTL equivalence result was produced in this rebuild.
