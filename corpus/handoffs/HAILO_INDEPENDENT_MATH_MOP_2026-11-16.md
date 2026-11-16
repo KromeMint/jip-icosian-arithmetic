@@ -50,3 +50,24 @@ The field/clock check produced an explicit issue requiring Hailo's own simulator
 **Hailo gate 10 — F5/F6 before F11.** Independently enumerate **1,200** triangular faces and **720** five-vertex edge links; verify chronological F5 transport returns identity in every case and index-ordered F6 returns `Re=φ/2` for triangles and `Re=-1/2` for edge links. Then inspect *primary* F11 to determine whether `curv_e` is independently defined as variable information curvature or merely the constant `Λ=2π/3` link development. The conditional test uses one edge with `rho_e=delta` and 719 edges with `rho_e=Haar`, producing exact centered information coefficients `(719/720,-1/720,...)` times `ln120`. **Do not declare the physical F11 model refuted** until the admissibility of such edge distributions and its actual evolution law are grounded in source.
 
 These are new findings from the clean mathematical audit, **not** claims about routed silicon or physical field measurements. Submit exact code SHA, input, observed state, waveform or alternative independent arithmetic, status, and smallest counterexample; preserve old and new generators and both the proper and index transport conventions.
+
+## ADDITIONAL PRIORITY — four-clock RTL and F11 source-field counterexamples (new November 16 audits)
+
+**Sources and findings:** [Four-clock source/async conjoin audit](../audits/HAILO_FOUR_CLOCK_SOURCE_AND_ASYNC_CONJOIN_AUDIT_2026-11-16.md) and full [F5/F6/F11 chapter](../../seven-books/books/03-forces-fields/chapters/F5_F6_F11_NATIVE_TRANSPORT_FIELD_BOUNDARY.md).
+
+**Clock Gate C1 — independent generators, not a copied source label.** Reconstruct `rtl/ztick8.sv` directly as an 8×8 rational integer map, factor it into exact `a q b`, and explicitly compare to the earlier M157 mathematical generator pair. The literal maps mismatch on 120/120 original labels but are related by common quaternion inner conjugation `h`; independently find `h` and `-h` and verify every state. Test whether an alternate handedness/normalization changes the answer.
+
+**Clock Gate C2 — independent phases.** Do not simply re-run the 30-tick lockstep orbit. Drive the four `adv[3:0]` independently in an RTL simulation. Compare `shell[0:5]` with recomputed `zdot` from the actual four state words. We predict all twelve directed one-clock-advance pair comparisons expose nonconstant overlap while RTL's `CONJ` outputs remain fixed. Preserve the smallest actual mismatching phase pair, output code and golden dot pair.
+
+**Clock Gate C3 — 180-value relative phase construction.** Independently prove `dot(T^a x,T^b y)=dot(x,T^(b-a)y)`, build six 30-entry exact shell lookup strings and check against all 5,400 phase-pair combinations. Derive a self-consistent dynamic `shell` implementation and compare area/timing against an explicit lockstep-only validity bit. Do **not** silently modify RTL; return a patch proposal for review.
+
+**Field Gate C4 — all faces, proper vs indexed product.** Independently enumerate 1,200 triangles and 720 pentagonal edge links. Require `q_(n-1)...q_0=I`, `Re(q_0...q_(n-1))=φ/2` on triangles, `=-1/2` on pentagonal links. Adversarially reverse path order, rotate the choice of first vertex and change orientation; report exactly which claims remain invariant under which operations.
+
+**Field Gate C5 — variable F11 definition.** The F6 pentagonal trace-derived principal SO(3) development is uniform `2π/3`. The archived F11 uses `(curv_e-Λ)=G_nat rho_hat_e`. Independently produce a nonuniform centered edge entropy field `rho_hat` and determine whether a **separately defined dynamical `curv_e`** exists in the historical source, or whether the equation is a restricting/defining relation. Do not call the uniform F6 angle a variable source field without an additional explicitly tested map.
+
+**Independent executed references (for checking after your rederivations):**
+- [CI 43869282841](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869282841): original exact 1,200/720 F5/F6 calculation and conditional F11 negative control.
+- [CI 43869548947](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869548947): 120-state source-RTL factorization, common inner conjugation, 5,400 asymmetric clock pair states.
+- [CI 43869836091](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43869836091): exact six 30-entry relative-phase LUTs matching all 5,400 asynchronous states.
+
+Any failure of these gates must include actual failing numerical/source input, not only an assessment that the user's physics model violates an external convention. Any success remains confined to the explicitly defined typed mathematical object and revision.
