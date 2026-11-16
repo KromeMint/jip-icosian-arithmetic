@@ -61,6 +61,13 @@ def audit():
         k=exactK(X,Y)
         vals[k]+=1
     assert sum(vals.values())==120
+    expected={(F(3,4),F(-1,4)):30,(F(4,5),F(0)):60,
+              (F(8,9),F(0)):30}
+    assert vals==Counter(expected),vals
+    mean=(sum(k[0]*n for k,n in vals.items())/120,
+          sum(k[1]*n for k,n in vals.items())/120)
+    assert mean==(F(583,720),F(-45,720)),mean
+    print("PASS exact three K classes with multiplicities 30/60/30 and mean (583-45phi)/720")
     print("PASS Hailo tick-tangent commutator K is exact Q(phi), 120/120 states")
     print("WITNESS exact distinct K classes="+str(len(vals)))
     for k,n in sorted(vals.items()):
