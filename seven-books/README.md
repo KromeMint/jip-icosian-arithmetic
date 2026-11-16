@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **COMPLETE SOURCE RESTORATION / SCOPED VERIFICATION — 2026-11-16.**
+> All seven books, six bridges, and their historical chapters from the retired `main` snapshot have been restored at their original Git blob hashes. This is **not** a declaration that every physical interpretation or all cross-book derivations have been recertified.
+> The corrected full `foundation_exact.py` and the additional independent golden, H24, subgroup, quintet, clock and String verifiers have passed actual GitHub Actions runs. For precisely what each program establishes, see [the clean-branch verification ledger](../REBUILD_EVIDENCE_AND_STATUS.md) and [234-source integrity manifest](../provenance/retired_main_blobs_manifest.json).
+> A historical document's prose label `PASS` should not be treated as executable proof without an identified verifier and clean-rebuild execution receipt. The finite 2I carrier and its higher-dimensional representation/amplitude spaces have different closure conditions.
+
+---
+
 # Seven Books and Six Bridges
 
 This is the **author-defined seven-section structure** of the Prime Framework, adopted for General Icosian Compute on 2026-11-10.
