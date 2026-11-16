@@ -113,6 +113,45 @@ def audit():
           str(dict(sorted(scalar_detect.items()))))
     print("PASS full oriented relative quaternion detects ALL 1440 directed incident-edge injections")
     print("PASS scalar projection misses some phase changes; full transporter distinguishes them exactly")
+    # Critical distinction: time-varying vertex frames do NOT create proper
+    # connection curvature. Every instantaneous edge link remains the
+    # exact coboundary q_(u->v)(t)=q_v(t)*q_u(t)^-1.
+    I=(m.E,m.Z,m.Z,m.Z)
+    frames={}
+    for t in (8,9):
+        frames[t]=[state(i,injection_phase(i,t)) for i in range(N)]
+    def transporter(u,v,t):
+        return m.qmul(frames[t][v],m.conj(frames[t][u]))
+    for t in (8,9):
+        pentagons=0
+        for a,b in EDGES:
+            C=set(ADJ[a])&set(ADJ[b])
+            assert len(C)==5
+            c=min(C);d=min(set(ADJ[c])&C);ring=[c,d]
+            while len(ring)<5:
+                options=(set(ADJ[ring[-1]])&C)-{ring[-2]}
+                assert len(options)==1
+                ring.append(next(iter(options)))
+            assert ring[0] in ADJ[ring[-1]]
+            proper=I
+            for k in range(5):
+                proper=m.qmul(transporter(ring[k],ring[(k+1)%5],t),proper)
+            assert proper==I
+            pentagons+=1
+        assert pentagons==720
+    print("PASS all 720 proper pentagon holonomies remain identity BEFORE/AFTER phase injection")
+    # The induced temporal edge q_i(t)->q_i(t+1) is also a pure
+    # coboundary. Every space-time square remains flat even if the phase
+    # changed at a particular vertex at t=9.
+    for u,v in EDGES:
+        e0=transporter(u,v,8)
+        tv=m.qmul(frames[9][v],m.conj(frames[8][v]))
+        e1back=transporter(v,u,9)
+        tuback=m.qmul(frames[8][u],m.conj(frames[9][u]))
+        square=m.qmul(tuback,m.qmul(e1back,m.qmul(tv,e0)))
+        assert square==I
+    print("PASS all 720 space-time plaquettes pure-frame flat across injected tick")
+    print("PASS no-go: varying only vertex frames/lag does not produce proper curvature; independent edge-link DOF required")
     # Exact conclusion: static phase offsets cannot supply a persistent
     # time-variable F11 source; require evolving source, registration,
     # connection, or external forcing.
