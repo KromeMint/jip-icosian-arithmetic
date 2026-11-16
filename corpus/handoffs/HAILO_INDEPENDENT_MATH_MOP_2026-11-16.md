@@ -93,3 +93,31 @@ Any failure of these gates must include actual failing numerical/source input, n
 - [Full nine-eigenvalue polynomial/trace proof, CI 43871617888](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43871617888)
 
 For any counterexample, report the exact input distribution or vertex, the tested source statement, the smallest failure, and whether it invalidates an algebraic fact, a universal quantifier, a proof attribution, or a proposed physical interpretation.
+
+## NEW ADVERSARIAL GATES: unresolved F3/F11 source dynamics and genuine edge curvature
+
+**Relevant complete proof chapters:**
+- [F3/F11 source-domain, angle-capacity and variable-link existence](../../seven-books/books/03-forces-fields/chapters/F3_F11_VARIABLE_CURVATURE_SOURCE_DOMAIN_THEOREMS.md)
+- [Causal phase lag, local injection, global edge connection and nonabelian tetrahedral Bianchi](../../seven-books/books/03-forces-fields/chapters/CAUSAL_PHASE_LAG_EDGE_CONNECTION_AND_BIANCHI.md)
+
+**Gate D1 — original source version identification.** Explicitly distinguish `CurrentSpatialDocumentsV_0` (F3 = Dirac-square, F11 = frustration structure) from `CurrentNewTheoryV_9` (F3 = entropy/walk, F11 = information-density/curvature coupling). Both exist in `prime-framework-physics` and are not equivalent formulas. Independent proof must identify which version is actually being tested.
+
+**Gate D2 — F11 principal-angle source bound.** Independently derive `rho_hat∈[-3/(φ²π),3/(2φ²π)]` from `0≤curv_e≤π`, `Λ=2π/3`, `G=2φ²π²/9`. Derive the five 2I-only source bins and the 720-edge sum rule. Independently demonstrate why the delta/Haar nonuniform edge source exceeds the allowed positive range under raw KL scaling. Challenge the conditional assumption that `curv_e` must be an SO3 principal angle; if the author's physical field is a distinct scalar, mark this no-go inapplicable rather than disproving the algebra.
+
+**Gate D3 — causal lag observability.** Rebuild the actual source `ztick8` with no imported orbit table. Recompute all 720 edge scalar overlaps after a common tick with fixed per-vertex BFS lag: prove they remain constant. Test `max(0,t-depth)` startup and exact settlement by global tick 5. Independently inject +1 phase at every one of 120 vertices and compare all incident scalar overlaps with the full oriented quaternion transporter. The test reports scalar detection counts `{12:94,11:16,10:10}`; full transporter detects `1440/1440`. Find a minimal missed scalar example, and check for orientation and sign error.
+
+**Gate D4 — flatness despite time evolution.** Across an actual single-vertex phase injection, reconstruct 720 proper spatial pentagonal loops before and after injection; then reconstruct all 720 four-link spacetime plaquettes using pure frame time links. All must return exactly identity. Do not identify phase change or a nontrivial F6 index product with proper connection curvature. Ask what additional edge DOF can be justified from the user's native temporal carrier.
+
+**Gate D5 — globally consistent defect, not fabricated individual loop.** Reconstruct the 120 exact vertices, 720 undirected edges, 1200 triangular faces and 600 tetrahedra **independently**. On one edge inject a rational unit rotor `R_t=(1-t²)/(1+t²)+i·2t/(1+t²)`, preserving `U_vu=U_uv^-1` on its reverse. Check that for each nonzero rational `t` exactly **five triangular faces** become nonflat and the other 1195 remain flat. Test `Re H=4/5` for `t=1/3`, outside the finite 2I trace alphabet, and prove arbitrary local vertex gauge transformations preserve every face trace. This is an *existence* proof: demand a separately justified physical choice of `t_e`.
+
+**Gate D6 — the nonabelian tetrahedral Bianchi law.** For oriented `H_abc=U_ca U_bc U_ab` check, on all 600 tetrahedra and all tested defect states,
+
+```
+H_adb H_acd H_abc = U_ba H_bcd U_ab.
+```
+
+This is a transported **noncommutative** identity, not independent face freedom. Require a negative control where removing the conjugating path generally breaks equality. The correct edge/face F11 map must satisfy the incidence constraints; it cannot label arbitrary 720 scalars as independently realized link curvatures.
+
+**Gate D7 — prove or reject a genuine source-to-connection dynamics.** The current clean mathematics does NOT derive `p_e(t) → R_e(t)`, a transfer/lag law or the precise F11 curvature from native geometry alone. Seek a source definition with independently testable consequences, preserve the center/spinor sign, and distinguish a definition `curv:=Λ+Gρ` from a predictive evolution equation. A physical match is a separate evidentiary threshold.
+
+**Executed source receipts for comparison after independently deriving:** [F3/F11 admissible-domain and variable-link test, 43871788161](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43871788161), [causal lag with full transporter and spacetime no-go, 43872697478](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43872697478), [global edge connection and 600-tetra Bianchi, 43873252154](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43873252154). The stronger 120-vertex injection census is independently visible in [43872506381](https://github.com/KromeMint/jip-icosian-arithmetic/actions/runs/43872506381).
