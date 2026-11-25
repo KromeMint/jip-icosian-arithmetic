@@ -61,3 +61,36 @@ The new source-faithful, **self-contained** research expansion is committed in a
 - [Independent proof-status ledger](corpus/status/STRING_HOLONOMY_FULL_PROOF_LEDGER_2026-11-11.md) and [SHA-256/provenance certificate](corpus/provenance/STRING_HOLONOMY_FULL_PROOFS_VERIFICATION_2026-11-11.md)
 
 All eight primary mathematical manuscripts, the original foundational and Part A chapters, and Book III/Bridge II's typed edge chapter now contain the detailed proofs in situ, not just synopsis links. The four-clock/1080 physical correspondence and routed performance remain explicitly unproved.
+
+## 2026-11-11 — Nested Dic5 / quintet / quark / mass / lag integration
+
+The [Book III proof chapter](seven-books/books/03-forces-fields/chapters/NESTED_QUINTET_MASS_QUARK_AND_LAG_2026-11-11.md) connects the historically defined F3/R26/R40 mathematical field and mass registers, the quark-seating Codex, and the exact new 5×6×4 subgroup decomposition. It proves the six rank-five local Dic5 quintet frame, its 6/5 global synthesis, all fifteen 1/25 equi-isoclinic projector products, all six five-of-six recovery maps, and the five Q8 matchings. The [exact SymPy checker](verification/verify_nested_quintet_mass_2026_11_11.py) reproduces the finite-group results without floating geometry. The [claim-by-claim status ledger](corpus/status/NESTED_QUINTET_MASS_QUARK_LAG_STATUS_2026-11-11.md) distinguishes exact group results, historical corpus claims, mathematical candidate operators, implemented RTL lag, and still-open physical identification.
+
+**Critical type distinctions:** the one-hop causal F3 field tick, noninvertible R6 average, and nonlocal order-30 arithmetic clock are distinct operations; the four-stage 216-plate readout delay and post-tick injection age are implementation details, not the physical lag. No new FPGA area, timing, power, quark mass or physical coupling measurement is claimed. The earlier R40 universal golden pair-law and quark one-phase mass snapshot remain flagged as invalid/superseded where appropriate.
+
+- [Independent symbolic R26/R40 mass and persistence witness](verification/verify_native_mass_register_exact_2026_11_11.py): exact golden-conjugate matter invariants and negative controls for the superseded general persistence law.
+
+
+## 2026-11-11 — Dic5 forbidden-pair theorem and lagged quintet observability
+
+- [Full group-theoretic derivation](corpus/research/DIC5_FORBIDDEN_COSET_PAIRS_AND_LAGGED_QUINTET_ERASURE_2026-11-11.md): two distinct Dic5 quotient subgroups meet in C2; their 6×6 cross-coset incidence has exactly one forbidden partner per row/column, `B_i^T B_j=2(J-S_ij)`. This yields a purely combinatorial proof of the 1/5 isoclinic quintet channel angle.
+- [Executable exact A5 witness](verification/verify_dic5_phase_lag_2026_11_11.py): all 15 cross-family exclusion matrices, projective order-3 conjugation action, all 63 nonempty subsets of six local families and an explicit lag-induced observation-rank drop, verified without floating-point arithmetic.
+- **New timing theorem:** After correcting lagged observations to a common C-clock phase, five-of-six reconstruction requires at least five *distinct aligned Dic5 families*. A constructed 6-observer lag schedule `(0,0,1,1,2,2)` collapses the family coverage from rank 25 to rank 10, without changing the underlying carrier state. This is a mathematically exact negative control, **not** a measured physical field lag or RTL readout defect.
+
+
+## 2026-11-11 — forbidden Dic5 coset connection: flatness and Q8 distinction
+
+- [Exact flat connection and Q8 triangle separation](corpus/research/DIC5_FORBIDDEN_PAIR_FLAT_CONNECTION_Q8_TRIANGLE_SEPARATION_2026-11-11.md): the 15 six-coset forbidden-pair permutations have a canonical six-point relabeling; all 20 K6 triangular holonomies are identity. Five Q8 matchings colour the 15 K6 edges, but their central commutator -1 belongs to the distinct 300-triangle 60-ray orthogonality geometry.
+- [Dependency-free exact verifier](verification/verify_dic5_forbidden_connection_2026_11_11.py): enumerates A5, D5/A4 subgroup incidences, canonical labels, all ordered triangle and square return tests, and the S6 abstract swap closure. **Flatness of this index connection does not prove flatness of IAM's physical field.**
+
+
+## 2026-11-11 — signed C4 interfaces: central spinor and half-clock ambiguity
+
+- [Exact signed C4 commutator/clock-lag theorem](corpus/research/SIGNED_C4_SPINOR_COMMUTATOR_AND_HALF_CLOCK_LAG_2026-11-11.md): all 300 orthogonal-ray triangle commutators are -1 while path loops telescope +1; 450 signed C4 interface measurements detect a nonzero odd component, whereas even measurements do not. **C^15=-1** creates an exact observational ambiguity between a central commutator and a fifteen-tick phase offset.
+- [Stdlib golden verifier](verification/verify_signed_c4_spinor_lag_2026_11_11.py): exact golden quaternions, 300 commutators, 450 readouts, even/odd negative controls, connected nonbipartite incidence-rank theorem, 120-vertex half-clock check. No inference of a physical source law or synthesized RTL.
+
+
+## 2026-11-11 — two-arm clock event-history discriminator
+
+- [Forward/inverse clock and Q8 event-history no-go](corpus/research/FORWARD_INVERSE_CLOCK_SPINOR_EVENT_HISTORY_NO_GO_2026-11-11.md): both C^t and C^-t fail to distinguish a **completed** central commutator from a 15-step phase offset because C^15=-1 is central. A separately recorded four-stage Q8 history differs at intermediate stages 1–3. The order-4 quaternion steps are **not** nearest-neighbor causal hops.
+- [Exact native golden arithmetic witness](verification/verify_forward_inverse_spinor_history_2026_11_11.py): 300 Q8 triangle commutators, 120 signed vertices over 31 phases in each clock arm, and signed/unsigned C4 readout controls. Physical F3 lag and event-provenance acquisition remain open.
