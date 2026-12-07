@@ -1,0 +1,6 @@
+Golden norm: 50,625 exact ordered pair norm/division identities passed; ramified 5, split 11 and inert 2 controls passed.
+R11a: 72 exact sparse-series countdown/terminal unit checks in 8 characteristics; largest valuation 720.
+R11b: 96 residual-polynomial/unit-derivative checks passed, including p=2.
+R11c: 296,803 exact p-independence value-class comparisons passed.
+R11e: 96 tame/wild unit-root derivative controls passed.
+All bounded checks passed; the proofs are algebraic. No assertion of nondiscrete uniformization or general global resolution.
