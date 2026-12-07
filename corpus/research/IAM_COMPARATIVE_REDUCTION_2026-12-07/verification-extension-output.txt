@@ -1,0 +1,6 @@
+R7/R8: 4 unimodular cones, 16 face identities, 4,108 finite-field stratum evaluations passed.
+R9: 910 height-one primitive segments verified.
+R9: 230 weighted height-one slices, 4,341 lattice points, 5,945 triangles verified unimodular.
+Example weights (2,3,5), n=1: (21, 30)
+Negative control: face x^p-y^p has a vanishing logarithmic gradient on the diagonal in 8 characteristics.
+All bounded exact checks passed; higher-dimensional KMW theorem and universal termination are not established by these tests.
