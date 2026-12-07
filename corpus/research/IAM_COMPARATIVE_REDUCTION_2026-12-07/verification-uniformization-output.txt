@@ -1,0 +1,5 @@
+R10b: 10,290 quotient-minimum/full-value selections verified.
+R10b: comparative reconciliation identities hold symbolically and in 8 prime characteristics.
+R10e negative control: blowup (x^2,y) creates embedding dimension 3, dimension 2, in all 8 tested characteristics.
+Rank-one transcendence-defect example: 112 exact sparse-series residual valuation checks passed.
+All bounded checks passed. Rank-one uniformization with transcendence defect and unconditional global descent remain unproved here.
