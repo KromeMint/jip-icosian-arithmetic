@@ -1,0 +1,8 @@
+PASS: integral Laurent-polynomial chart identities, rational inverse, two negative controls, split-product identities m=1..12
+PASS: 120 vertices, 14,400 ordered pairs, 261 distinct trace triples
+Native J levels (a,b): pair counts = [((0, 0), 120), ((1, 0), 720), ((1, 1), 720), ((2, -1), 720), ((2, 0), 1920), ((2, 1), 2400), ((3, -1), 2400), ((3, 0), 4320), ((4, 0), 1080)]
+PASS: 82,150 full trace triples across 11 prime fields
+PASS: 229,588 chart and factorization comparisons across 8 prime fields
+PASS: 1,274 unit-index staircase simplices, dimensions 1..4, n=1..5
+PASS: Hasse-Frobenius exact formal polynomial comparisons in five prime characteristics
+ALL BOUNDED CHECKS PASSED. No claim of unrestricted singularity resolution.
