@@ -1,0 +1,23 @@
+PASS 5000 canonical lifts, 320 lossless h30 folds, 1920 modular depth checks, 72 fold products, 24964 phase sum/difference identities
+h30 step (514229, 832040) turn increment (514228, 832040) L15 1364
+quadratic offset -9 primes 1427 of 20000
+quadratic offset -7 primes 2584 of 20000
+quadratic offset -5 primes 2110 of 20000
+quadratic offset -3 primes 1829 of 20000
+quadratic offset -1 primes 3994 of 20000
+quadratic offset 1 primes 2580 of 20000
+quadratic offset 3 primes 1147 of 20000
+quadratic offset 5 primes 2176 of 20000
+quadratic offset 7 primes 2603 of 20000
+quadratic offset 9 primes 1044 of 20000
+quartic constant -3 primes 0 of 20000
+quartic constant -1 primes 2183 of 20000
+quartic constant 0 primes 0 of 20000
+quartic constant 1 primes 2505 of 20000
+quartic constant 3 primes 0 of 20000
+quartic constant 5 primes 529 of 20000
+PASS 165 quartic factor pattern and golden split checks [((1, (1, 1, 1, 1)), 18), ((7, (4,)), 24), ((11, (2, 2)), 22), ((13, (4,)), 20), ((17, (4,)), 22), ((19, (2, 2)), 18), ((23, (4,)), 21), ((29, (1, 1, 1, 1)), 20)]
+PASS 1229 prime sector counts; 609 split prime generators
+PASS 378 split semiprime reduced-pair counts and proper factor recoveries
+PASS 56 three-split-prime reduced-sector counts
+N 209 reps [(14, 1), (13, 5)] common index 19
