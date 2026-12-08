@@ -1,0 +1,27 @@
+polynomial parametric curves: 104/104; split/reverse/lift/shadow/translate: 520/520
+asymmetric polynomial diamond enclosed area: (1/4,1/12) (1/4+phi/12)
+crossing cubic graph signed area 0; unsigned area (1/32,0)
+discontinuous step graph: explicit vertical connectors, unsigned area 5+2phi
+bow-tie: signed area 0; two disjoint lobe interiors total area 2
+disconnected unit loops: geometric total 2; opposite orientation signed total 0
+polynomial/boundary tests 7.823s
+eccentric/sheared/off-center ellipses: 9/9 full loops; 36/36 open arcs; axis ratio phi^320
+asymmetric harmonic curve, cardioid, Lissajous: 3/3; randomized Fourier loops/split/reverse: 16/16
+cardioid signed area 6*pi; asymmetric harmonic signed area pi*(1+2phi/25); Lissajous signed area 0
+Fourier ellipse and closed curve tests 22.046s
+native h30: state and derivative 120/120; independent six-component full loops 4/4; exact interval/reversal/antipode 3720; alternate-route closure 3480; projected y dx 3600
+native h30 test 9.154s
+shadow h30: state and derivative 120/120; independent six-component full loops 4/4; exact interval/reversal/antipode 3720; alternate-route closure 3480; projected y dx 3600
+shadow h30 test 9.877s
+mixed and discontinuous curved boundaries: two arcs + chord pi/3+sqrt(3)/4; semicircle + parabola pi/2+4/3; annulus exact
+inverse prescribed-area solves: ellipse minor axis 80/80; asymmetric polynomial amplitude 80/80
+mixed/inverse tests 0.275s
+native commuting factor diamonds: 2400/2400 endpoint closure; 2400 nonzero / 0 zero swept bivectors; 120/120 antipodal; independent Fourier arc checks 64/64
+  exact Hodge split and norm factorization 2400/2400; 35 distinct squared norms / pi^2; 1x1 seeds 1:(773/3375,-557/6750), 3:(989/6750,8/125), 5:(989/6750,8/125), 19:(773/3375,-557/6750)
+native factor diamonds 9.875s
+shadow commuting factor diamonds: 2400/2400 endpoint closure; 2400 nonzero / 0 zero swept bivectors; 120/120 antipodal; independent Fourier arc checks 64/64
+  exact Hodge split and norm factorization 2400/2400; 35 distinct squared norms / pi^2; 1x1 seeds 1:(341/6750,233/6750), 3:(449/6750,-2/125), 5:(449/6750,-2/125), 19:(341/6750,233/6750)
+shadow factor diamonds 8.776s
+golden logarithmic spiral: 5/5 exact endpoint evaluations; lifted h30/shadow 32/32 split/reverse/scale/reality; modes [-24, -12, -10, 0, 10, 12, 24]
+golden lifted curve tests 2.874s
+PASS: all exact equalities; timing only uses float.
