@@ -1,0 +1,2 @@
+PARITY_FOLD 400 complete nullspaces preserved
+PERIODIC_SCORE 400 full arrays and packed rank maps verified

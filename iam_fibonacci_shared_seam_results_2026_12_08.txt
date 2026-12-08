@@ -1,0 +1,3 @@
+EXHAUSTIVE 27 charts 24080 distinct compatible pairs and exact unit hyperbolas
+SEAMS 2400 checks {'nonadjacent_nonunit': 69, 'trace_shared_two': 391}
+KERNEL_EXAMPLE (8, 2) s,t 8 2584
