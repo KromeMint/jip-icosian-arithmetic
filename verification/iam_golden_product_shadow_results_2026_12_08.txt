@@ -1,0 +1,7 @@
+exact tile site checks 37996
+canonical product checks 5000; transported dual modes 15000; phase floor/strip checks 20000; Fibonacci jump checks 5000; root rail checks 31200; primitive scaling checks 1000
+blind 12 N=2773 factors=59,47 scanned=19 square_filter=1 exact_squares=1 wall=0.000080
+blind 20 N=828389 factors=821,1009 scanned=660 square_filter=2 exact_squares=1 wall=0.000269
+blind 28 N=144896749 factors=15073,9613 scanned=1311 square_filter=8 exact_squares=1 wall=0.000485
+blind 36 N=53746063043 factors=209717,256279 scanned=100064 square_filter=556 exact_squares=1 wall=0.060133
+blind 40 N=911485031971 factors=940157,969503 scanned=4938 square_filter=35 exact_squares=1 wall=0.002425
