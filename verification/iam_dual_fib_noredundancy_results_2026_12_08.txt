@@ -1,0 +1,4 @@
+Family residue quotient and reflected gauge checks: 2500
+Exact compiled rectangle coefficient checks across 30 scales: 15000 (up to 512-bit inputs)
+Square-scaled/sign-folded duplicate checks: 892
+Distinct normalized orientations giving exact nontrivial factors: 446
