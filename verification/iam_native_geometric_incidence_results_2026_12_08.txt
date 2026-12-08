@@ -1,0 +1,199 @@
+left action exact closure 14400/14400; every node equivalent
+identity node 120 affine planes through node 3931 global 144962
+global affine circle vertex-count census {3: 112800, 4: 29250, 5: 1440, 6: 1400, 10: 72}
+global great circles (radius squared 1) {10: 72, 6: 200, 4: 450}
+radius and polygon area-squared classes: 36 37
+ circle 3 r2 (1/3,0) count 2400 example [120, 91, 88]
+ circle 3 r2 (1/3,1/3) count 1200 example [120, 40, 34]
+ circle 3 r2 (4/7,0) count 7200 example [120, 51, 46]
+ circle 3 r2 (35/61,15/61) count 3600 example [120, 8, 2]
+ circle 3 r2 (24/41,4/41) count 7200 example [120, 53, 34]
+ circle 3 r2 (2/3,-1/3) count 1200 example [120, 109, 108]
+ circle 3 r2 (28/41,-4/41) count 7200 example [120, 47, 46]
+ circle 3 r2 (20/29,4/29) count 7200 example [120, 2, 53]
+ circle 3 r2 (30/41,5/41) count 3600 example [120, 3, 2]
+ circle 3 r2 (4/5,0) count 7200 example [120, 56, 14]
+ circle 3 r2 (9/11,0) count 7200 example [120, 17, 14]
+ circle 3 r2 (50/61,-15/61) count 3600 example [120, 77, 76]
+ circle 3 r2 (198/241,24/241) count 7200 example [120, 27, 2]
+ circle 3 r2 (90/109,9/109) count 3600 example [120, 29, 14]
+ circle 3 r2 (24/29,-4/29) count 7200 example [120, 55, 46]
+ circle 3 r2 (35/41,-5/41) count 3600 example [120, 34, 77]
+ circle 3 r2 (9/10,0) count 7200 example [120, 23, 14]
+ circle 3 r2 (99/109,-9/109) count 3600 example [120, 15, 14]
+ circle 3 r2 (10/11,0) count 7200 example [120, 2, 49]
+ circle 3 r2 (222/241,-24/241) count 7200 example [120, 52, 14]
+ circle 3 r2 (15/16,0) count 7200 example [120, 21, 2]
+ circle 4 r2 (1/2,0) count 1800 example [120, 93, 46, 90]
+ circle 4 r2 (1/2,1/4) count 1800 example [120, 100, 2, 35]
+ circle 4 r2 (26/41,8/41) count 3600 example [120, 40, 2, 52]
+ circle 4 r2 (3/4,-1/4) count 1800 example [120, 113, 76, 88]
+ circle 4 r2 (3/4,0) count 5400 example [120, 114, 14, 34]
+ circle 4 r2 (34/41,-8/41) count 3600 example [120, 95, 46, 76]
+ circle 4 r2 (51/61,3/61) count 3600 example [120, 103, 2, 14]
+ circle 4 r2 (6/7,0) count 3600 example [120, 39, 14, 49]
+ circle 4 r2 (54/61,-3/61) count 3600 example [120, 37, 14, 78]
+ circle 4 r2 (1,0) count 450 example [120, 75, 1, 46]
+ circle 5 r2 (2/5,1/5) count 720 example [120, 95, 35, 34, 94]
+ circle 5 r2 (3/5,-1/5) count 720 example [120, 111, 89, 88, 110]
+ circle 6 r2 (2/3,0) count 1200 example [120, 100, 59, 34, 46, 109]
+ circle 6 r2 (1,0) count 200 example [120, 107, 33, 1, 14, 88]
+ circle 10 r2 (1,0) count 72 example [120, 119, 87, 45, 13, 1, 2, 34, 76, 108]
+area squared census (vertices, radius2, area2, count):
+   3 (1/3,0) (3/16,0) 2400
+   3 (1/3,1/3) (3/8,9/16) 1200
+   3 (4/7,0) (7/16,0) 7200
+   3 (35/61,15/61) (7/16,1/4) 3600
+   3 (24/41,4/41) (3/8,5/16) 7200
+   3 (2/3,-1/3) (15/16,-9/16) 1200
+   3 (28/41,-4/41) (11/16,-5/16) 7200
+   3 (20/29,4/29) (11/16,3/16) 7200
+   3 (30/41,5/41) (7/16,-1/16) 3600
+   3 (4/5,0) (15/16,0) 7200
+   3 (9/11,0) (11/16,0) 7200
+   3 (50/61,-15/61) (11/16,-1/4) 3600
+   3 (198/241,24/241) (7/8,5/16) 7200
+   3 (90/109,9/109) (5/8,9/16) 3600
+   3 (24/29,-4/29) (7/8,-3/16) 7200
+   3 (35/41,-5/41) (3/8,1/16) 3600
+   3 (9/10,0) (5/4,0) 7200
+   3 (99/109,-9/109) (19/16,-9/16) 3600
+   3 (10/11,0) (11/16,0) 7200
+   3 (222/241,-24/241) (19/16,-5/16) 7200
+   3 (15/16,0) (1,0) 7200
+   4 (1/2,0) (1,0) 1800
+   4 (1/2,1/4) (1,1) 1800
+   4 (26/41,8/41) (15/16,23/16) 3600
+   4 (3/4,-1/4) (2,-1) 1800
+   4 (3/4,0) (1,0) 1800
+   4 (3/4,0) (2,0) 3600
+   4 (34/41,-8/41) (3/8,5/16) 3600
+   4 (51/61,3/61) (5/8,13/16) 3600
+   4 (6/7,0) (35/16,0) 3600
+   4 (54/61,-3/61) (11/16,15/16) 3600
+   4 (1,0) (4,0) 450
+   5 (2/5,1/5) (15/16,5/4) 720
+   5 (3/5,-1/5) (15/16,-5/16) 720
+   6 (2/3,0) (15/8,9/16) 1200
+   6 (1,0) (27/4,0) 200
+   10 (1,0) (75/4,-25/4) 72
+strict interior chord crossings through identity 2419 global chord pairs 72570 distinct local intersection points 701
+distinct interior intersection locations 14041 left action orbits 118
+intersection chord multiplicity census {2: 9120, 3: 1800, 4: 1800, 7: 960, 11: 120, 13: 240, 60: 1}
+intersection squared radius classes 20
+ intersection r2 (1/3,0) chords 2 locations 1200
+ intersection r2 (2/5,1/5) chords 2 locations 720
+ intersection r2 (3/5,-1/5) chords 2 locations 720
+ intersection r2 (5/4,-1/2) chords 2 locations 1440
+ intersection r2 (7/5,-4/5) chords 2 locations 720
+ intersection r2 (13/5,-6/5) chords 2 locations 1440
+ intersection r2 (12,-7) chords 2 locations 1440
+ intersection r2 (23,-14) chords 2 locations 1440
+ intersection r2 (1/2,0) chords 3 locations 600
+ intersection r2 (3/5,0) chords 3 locations 1200
+ intersection r2 (2/5,0) chords 4 locations 600
+ intersection r2 (4,-2) chords 4 locations 600
+ intersection r2 (10,-6) chords 4 locations 600
+ intersection r2 (1/4,1/4) chords 7 locations 120
+ intersection r2 (1/2,-1/4) chords 7 locations 120
+ intersection r2 (7,-4) chords 7 locations 720
+ intersection r2 (1/4,0) chords 11 locations 120
+ intersection r2 (2,-1) chords 13 locations 120
+ intersection r2 (5,-3) chords 13 locations 120
+ intersection r2 (0,0) chords 60 locations 1
+max non-origin chord multiplicity example (120, 13, G(a=Fraction(5, 1), b=Fraction(-3, 1))) [(-2,1), (0,0), (0,0), (0,0)]
+exact radially scaled copies of all 120 vertices:
+  scale (-1/2,1/2) incident chords per scaled node 7 orthogonal direction pairs 6
+  scale (2,-1) incident chords per scaled node 13 orthogonal direction pairs 0
+  scale (1/2,0) incident chords per scaled node 11 orthogonal direction pairs 10
+  scale (-1,1) incident chords per scaled node 13 orthogonal direction pairs 0
+  scale (0,1/2) incident chords per scaled node 7 orthogonal direction pairs 6
+direction sets shared by phi^-1 and phi^-2 shells 1
+pairwise radial direction overlap (scales):
+  (-1/2,1/2) (2,-1) 1
+  (-1/2,1/2) (1/2,0) 1
+  (-1/2,1/2) (-1,1) 1
+  (-1/2,1/2) (0,1/2) 7
+  (2,-1) (1/2,0) 1
+  (2,-1) (-1,1) 1
+  (2,-1) (0,1/2) 1
+  (1/2,0) (-1,1) 1
+  (1/2,0) (0,1/2) 1
+  (-1,1) (0,1/2) 1
+circle and intersection tests seconds 18.937
+rank-two gcd norm census {1: 4992, 4: 1794, 16: 180, 20: 36, 36: 10, 64: 9}
+rank-three gcd norm census {0: 2419, 4: 222836, 16: 31368, 20: 7044, 36: 1992, 44: 960, 64: 4720, 80: 1632, 144: 488, 176: 240, 256: 96, 320: 24}
+possible odd characteristic new collinearity primes [3, 5]
+possible odd characteristic new coplanarity primes [3, 5, 11]
+prime incidence 3 root None new collinear triples at node 10 new rank<=2 quadruples at node 2480
+prime incidence 5 root 3 new collinear triples at node 36 new rank<=2 quadruples at node 8700
+prime incidence 11 root 4 new collinear triples at node 0 new rank<=2 quadruples at node 600
+prime incidence 11 root 8 new collinear triples at node 0 new rank<=2 quadruples at node 600
+possible odd characteristic metric degeneracy primes [3, 5, 7, 11, 29, 41, 61, 109, 241]
+prime metric 3 root None collapsed original planes 0 rank2 metric-degenerate 370 ordinary 3561
+prime metric 5 root 3 collapsed original planes 0 rank2 metric-degenerate 786 ordinary 3145
+prime metric 7 root None collapsed original planes 0 rank2 metric-degenerate 300 ordinary 3631
+prime metric 11 root 4 collapsed original planes 0 rank2 metric-degenerate 360 ordinary 3571
+prime metric 11 root 8 collapsed original planes 0 rank2 metric-degenerate 360 ordinary 3571
+prime metric 29 root 6 collapsed original planes 0 rank2 metric-degenerate 180 ordinary 3751
+prime metric 29 root 24 collapsed original planes 0 rank2 metric-degenerate 180 ordinary 3751
+prime metric 41 root 7 collapsed original planes 0 rank2 metric-degenerate 390 ordinary 3541
+prime metric 41 root 35 collapsed original planes 0 rank2 metric-degenerate 390 ordinary 3541
+prime metric 61 root 18 collapsed original planes 0 rank2 metric-degenerate 210 ordinary 3721
+prime metric 61 root 44 collapsed original planes 0 rank2 metric-degenerate 210 ordinary 3721
+prime metric 109 root 11 collapsed original planes 0 rank2 metric-degenerate 90 ordinary 3841
+prime metric 109 root 99 collapsed original planes 0 rank2 metric-degenerate 90 ordinary 3841
+prime metric 241 root 52 collapsed original planes 0 rank2 metric-degenerate 180 ordinary 3751
+prime metric 241 root 190 collapsed original planes 0 rank2 metric-degenerate 180 ordinary 3751
+rank and metric certificates seconds 1.179
+regular 600-cell: vertices 120 edges 720 faces 1200 cells 600
+edge length squared (2,-1) triangle area squared (15/16,-9/16) tetrahedron volume squared (13/72,-1/9)
+all 600 determinants abs (-1/4,1/4) unit at every odd prime; exact total four-volume (-25/4,25/4)
+scalar-lifted four-volume determinant checks 5/5
+regular-cell geometry seconds 2.241
+radial recursive depth 1 exact-depth scales 5 cumulative 6 carrier nodes 720
+radial recursive depth 2 exact-depth scales 12 cumulative 15 carrier nodes 1800
+radial recursive depth 5 exact-depth scales 51 cumulative 66 carrier nodes 7920
+radial recursive depth 10 exact-depth scales 176 cumulative 231 carrier nodes 27720
+radial recursive depth 20 exact-depth scales 651 cumulative 861 carrier nodes 103320
+recursive cross-scale chord solve checks 25
+first generation radial shell alias primes [3, 5, 11]
+  radial aliases 3 None [('(1,0)', '(1/2,0)'), ('(-1,1)', '(-1/2,1/2)')]
+  radial aliases 5 3 [('(1,0)', '(0,1/2)'), ('(1,0)', '(2,-1)'), ('(1,0)', '(-1/2,1/2)'), ('(0,1/2)', '(2,-1)'), ('(0,1/2)', '(-1/2,1/2)'), ('(-1,1)', '(1/2,0)'), ('(2,-1)', '(-1/2,1/2)')]
+  radial aliases 11 4 [('(0,1/2)', '(2,-1)')]
+  radial aliases 11 8 [('(0,1/2)', '(-1,1)'), ('(1/2,0)', '(2,-1)')]
+cross-shell radial intersections: direction groups 31 scales 32 new vs first generation 28 outside five-scale multiplicative monoid 21
+  cross radius (7/5,-4/5) field norm (1/5,0) old monoid None witness (2,-1) 76 (-1/2,1/2) 87 fraction (6/5,-2/5)
+  cross radius (-3/2,1) field norm (-1/4,0) old monoid (-3, 1) witness (1/2,0) 76 (-1/2,1/2) 87 fraction (-1,1)
+  cross radius (2/3,-1/3) field norm (1/9,0) old monoid None witness (-1,1) 76 (-1/2,1/2) 87 fraction (2/3,0)
+  cross radius (-5/11,4/11) field norm (-1/11,0) old monoid None witness (1/2,0) 76 (2,-1) 87 fraction (3/11,2/11)
+  cross radius (3/10,-1/10) field norm (1/20,0) old monoid None witness (0,1/2) 76 (-1/2,1/2) 87 fraction (2/5,1/5)
+  cross radius (5,-3) field norm (1,0) old monoid (-4, 0) witness (1,0) 76 (-1/2,1/2) 87 fraction (4,-2)
+  cross radius (-1/4,1/4) field norm (-1/16,0) old monoid (-1, 2) witness (0,1/2) 34 (-1/2,1/2) 119 fraction (0,1/2)
+  cross radius (5/11,-2/11) field norm (1/11,0) old monoid None witness (1,0) 34 (-1/2,1/2) 119 fraction (6/11,2/11)
+  cross radius (-4/5,3/5) field norm (-1/5,0) old monoid None witness (1,0) 76 (2,-1) 87 fraction (2/5,1/5)
+  cross radius (-3/19,4/19) field norm (-1/19,0) old monoid None witness (0,1/2) 34 (2,-1) 119 fraction (5/19,6/19)
+  cross radius (1,-1/2) field norm (1/4,0) old monoid (-2, 1) witness (1,0) 34 (2,-1) 119 fraction (0,1/2)
+  cross radius (-1/3,1/3) field norm (-1/9,0) old monoid None witness (1,0) 76 (1/2,0) 87 fraction (2/3,0)
+  cross radius (4/11,-1/11) field norm (1/11,0) old monoid None witness (0,1/2) 76 (-1,1) 87 fraction (3/11,2/11)
+  cross radius (-1/10,1/5) field norm (-1/20,0) old monoid None witness (0,1/2) 34 (1/2,0) 119 fraction (2/5,1/5)
+  cross radius (-3,2) field norm (-1,0) old monoid (-3, 0) witness (1,0) 34 (1/2,0) 119 fraction (4,-2)
+  cross radius (1/4,0) field norm (1/16,0) old monoid (0, 2) witness (0,1/2) 76 (-1/2,1/2) 119 fraction (0,1/2)
+  cross radius (-2/11,3/11) field norm (-1/11,0) old monoid None witness (1,0) 76 (-1/2,1/2) 119 fraction (6/11,2/11)
+  cross radius (3/5,-1/5) field norm (1/5,0) old monoid None witness (1,0) 34 (-1,1) 119 fraction (2/5,1/5)
+  cross radius (4/19,1/19) field norm (1/19,0) old monoid None witness (0,1/2) 76 (2,-1) 119 fraction (5/19,6/19)
+  cross radius (-1/2,1/2) field norm (-1/4,0) old monoid (-1, 1) witness (1,0) 76 (2,-1) 119 fraction (0,1/2)
+  cross radius (1/3,0) field norm (1/9,0) old monoid None witness (1,0) 34 (0,1/2) 119 fraction (2/3,0)
+  cross radius (-1/11,3/11) field norm (-1/11,0) old monoid None witness (1,0) 108 (0,1/2) 45 fraction (8/11,-2/11)
+  cross radius (1/5,1/10) field norm (1/20,0) old monoid None witness (0,1/2) 76 (1/2,0) 119 fraction (2/5,1/5)
+  cross radius (2,-1) field norm (1,0) old monoid (-2, 0) witness (1,0) 76 (1/2,0) 119 fraction (4,-2)
+  cross radius (0,1/4) field norm (-1/16,0) old monoid (1, 2) witness (0,1/2) 108 (1/2,0) 87 fraction (1/2,0)
+  cross radius (3/11,1/11) field norm (1/11,0) old monoid None witness (0,1/2) 76 (-1,1) 119 fraction (1/11,4/11)
+  cross radius (-1/5,2/5) field norm (-1/5,0) old monoid None witness (1,0) 76 (-1,1) 119 fraction (2/5,1/5)
+  cross radius (1/2,0) field norm (1/4,0) old monoid (0, 1) witness (1,0) 108 (-1,1) 87 fraction (1/2,0)
+  cross radius (0,1/3) field norm (-1/9,0) old monoid None witness (1,0) 76 (0,1/2) 119 fraction (2/3,0)
+  cross radius (3/11,2/11) field norm (1/11,0) old monoid None witness (1,0) 108 (0,1/2) 87 fraction (8/11,-2/11)
+  cross radius (-1,1) field norm (-1,0) old monoid (-1, 0) witness (1,0) 108 (-1,1) 119 fraction (-1,1)
+  cross radius (2/5,1/5) field norm (1/5,0) old monoid None witness (1,0) 108 (0,1/2) 119 fraction (6/5,-2/5)
+recursive and cross-shell geometry seconds 0.565
+PASS, elapsed 25.064s (mathematics exact).
