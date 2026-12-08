@@ -1,0 +1,437 @@
+field 3 None q 9 curve order 10 2*5 invariants 1 10 seed order 10 2*5 CRT components [2, 5] phase checks 10 generator orders [10] independent generators (6, 4) None
+singular 5 3
+field 7 None q 49 curve order 55 5*11 invariants 1 55 seed order 55 5*11 CRT components [5, 11] phase checks 55 generator orders [55] independent generators (13, 39) None
+field 11 4 q 11 curve order 9 3^2 invariants 1 9 seed order 9 3^2 CRT components [9] phase checks 9 generator orders [9] independent generators (0, 1) None
+field 11 8 q 11 curve order 17 17 invariants 1 17 seed order 17 17 CRT components [17] phase checks 17 generator orders [17] independent generators (0, 1) None
+field 13 None q 169 curve order 172 2^2*43 invariants 2 86 seed order 86 2*43 CRT components [2, 43] phase checks 86 generator orders [86, 86] independent generators (69, 33) (56, 0)
+field 17 None q 289 curve order 274 2*137 invariants 1 274 seed order 274 2*137 CRT components [2, 137] phase checks 274 generator orders [274] independent generators (273, 236) None
+field 19 5 q 19 curve order 16 2^4 invariants 2 8 seed order 4 2^2 CRT components [4] phase checks 4 generator orders [4, 2, 8] independent generators (16, 4) (2, 0)
+field 19 15 q 19 curve order 25 5^2 invariants 1 25 seed order 25 5^2 CRT components [25] phase checks 25 generator orders [25] independent generators (0, 1) None
+field 23 None q 529 curve order 549 3^2*61 invariants 1 549 seed order 183 3*61 CRT components [3, 61] phase checks 183 generator orders [183, 549] independent generators (454, 348) None
+field 29 6 q 29 curve order 24 2^3*3 invariants 1 24 seed order 12 2^2*3 CRT components [4, 3] phase checks 12 generator orders [12, 24] independent generators (11, 21) None
+field 29 24 q 29 curve order 33 3*11 invariants 1 33 seed order 33 3*11 CRT components [3, 11] phase checks 33 generator orders [33] independent generators (20, 10) None
+field 31 13 q 31 curve order 39 3*13 invariants 1 39 seed order 13 13 CRT components [13] phase checks 13 generator orders [13, 39] independent generators (9, 17) None
+field 31 19 q 31 curve order 24 2^3*3 invariants 1 24 seed order 12 2^2*3 CRT components [4, 3] phase checks 12 generator orders [12, 24] independent generators (28, 17) None
+field 37 None q 1369 curve order 1426 2*23*31 invariants 1 1426 seed order 31 31 CRT components [31] phase checks 31 generator orders [31, 1426] independent generators (1110, 648) None
+field 41 7 q 41 curve order 37 37 invariants 1 37 seed order 37 37 CRT components [37] phase checks 37 generator orders [37] independent generators (0, 1) None
+field 41 35 q 41 curve order 32 2^5 invariants 1 32 seed order 16 2^4 CRT components [16] phase checks 16 generator orders [16, 32] independent generators (10, 11) None
+field 43 None q 1849 curve order 1872 2^4*3^2*13 invariants 3 624 seed order 624 2^4*3*13 CRT components [16, 3, 13] phase checks 99 generator orders [624, 624] independent generators (597, 1608) (497, 902)
+field 47 None q 2209 curve order 2177 7*311 invariants 1 2177 seed order 2177 7*311 CRT components [7, 311] phase checks 99 generator orders [2177] independent generators (221, 614) None
+field 53 None q 2809 curve order 2830 2*5*283 invariants 1 2830 seed order 1415 5*283 CRT components [5, 283] phase checks 99 generator orders [1415, 566] independent generators (417, 390) None
+field 59 26 q 59 curve order 66 2*3*11 invariants 1 66 seed order 66 2*3*11 CRT components [2, 3, 11] phase checks 66 generator orders [66] independent generators (11, 5) None
+field 59 34 q 59 curve order 57 3*19 invariants 1 57 seed order 57 3*19 CRT components [3, 19] phase checks 57 generator orders [57] independent generators (17, 51) None
+field 61 18 q 61 curve order 60 2^2*3*5 invariants 1 60 seed order 20 2^2*5 CRT components [4, 5] phase checks 20 generator orders [20, 60] independent generators (58, 46) None
+field 61 44 q 61 curve order 68 2^2*17 invariants 1 68 seed order 17 17 CRT components [17] phase checks 17 generator orders [17, 34, 68] independent generators (29, 30) None
+field 67 None q 4489 curve order 4364 2^2*1091 invariants 2 2182 seed order 2182 2*1091 CRT components [2, 1091] phase checks 99 generator orders [2182, 2182] independent generators (1376, 722) (797, 0)
+field 71 9 q 71 curve order 60 2^2*3*5 invariants 1 60 seed order 30 2*3*5 CRT components [2, 3, 5] phase checks 30 generator orders [30, 60] independent generators (51, 25) None
+field 71 63 q 71 curve order 82 2*41 invariants 1 82 seed order 82 2*41 CRT components [2, 41] phase checks 82 generator orders [82] independent generators (47, 70) None
+field 73 None q 5329 curve order 5349 3*1783 invariants 1 5349 seed order 1783 1783 CRT components [1783] phase checks 99 generator orders [1783, 5349] independent generators (299, 4664) None
+field 79 30 q 79 curve order 76 2^2*19 invariants 2 38 seed order 38 2*19 CRT components [2, 19] phase checks 38 generator orders [38, 38] independent generators (50, 38) (41, 0)
+field 79 50 q 79 curve order 70 2*5*7 invariants 1 70 seed order 70 2*5*7 CRT components [2, 5, 7] phase checks 70 generator orders [70] independent generators (34, 2) None
+field 83 None q 6889 curve order 6812 2^2*13*131 invariants 1 6812 seed order 3406 2*13*131 CRT components [2, 13, 131] phase checks 99 generator orders [3406, 6812] independent generators (5996, 4181) None
+field 89 10 q 89 curve order 99 3^2*11 invariants 1 99 seed order 9 3^2 CRT components [9] phase checks 9 generator orders [9, 33] independent generators (45, 23) None
+field 89 80 q 89 curve order 84 2^2*3*7 invariants 1 84 seed order 84 2^2*3*7 CRT components [4, 3, 7] phase checks 84 generator orders [84] independent generators (8, 68) None
+field 97 None q 9409 curve order 9232 2^4*577 invariants 1 9232 seed order 4616 2^3*577 CRT components [8, 577] phase checks 99 generator orders [4616, 9232] independent generators (5898, 7790) None
+field 101 23 q 101 curve order 108 2^2*3^3 invariants 2 54 seed order 18 2*3^2 CRT components [2, 9] phase checks 18 generator orders [18, 18, 54] independent generators (79, 82) (43, 0)
+field 101 79 q 101 curve order 120 2^3*3*5 invariants 1 120 seed order 40 2^3*5 CRT components [8, 5] phase checks 40 generator orders [40, 120] independent generators (78, 37) None
+field 103 None q 10609 curve order 10744 2^3*17*79 invariants 1 10744 seed order 1343 17*79 CRT components [17, 79] phase checks 99 generator orders [1343, 5372, 10744] independent generators (8447, 4488) None
+field 107 None q 11449 curve order 11535 3*5*769 invariants 1 11535 seed order 11535 3*5*769 CRT components [3, 5, 769] phase checks 99 generator orders [11535] independent generators (8369, 7073) None
+field 109 11 q 109 curve order 126 2*3^2*7 invariants 1 126 seed order 63 3^2*7 CRT components [9, 7] phase checks 63 generator orders [63, 126] independent generators (107, 25) None
+field 109 99 q 109 curve order 103 103 invariants 1 103 seed order 103 103 CRT components [103] phase checks 103 generator orders [103] independent generators (0, 1) None
+field 113 None q 12769 curve order 12815 5*11*233 invariants 1 12815 seed order 2563 11*233 CRT components [11, 233] phase checks 99 generator orders [2563, 12815] independent generators (938, 4937) None
+field 127 None q 16129 curve order 16109 89*181 invariants 1 16109 seed order 16109 89*181 CRT components [89, 181] phase checks 99 generator orders [16109] independent generators (4119, 1295) None
+field 131 12 q 131 curve order 119 7*17 invariants 1 119 seed order 119 7*17 CRT components [7, 17] phase checks 119 generator orders [119] independent generators (59, 5) None
+field 131 120 q 131 curve order 144 2^4*3^2 invariants 1 144 seed order 16 2^4 CRT components [16] phase checks 16 generator orders [16, 144] independent generators (127, 51) None
+field 137 None q 18769 curve order 18871 113*167 invariants 1 18871 seed order 18871 113*167 CRT components [113, 167] phase checks 99 generator orders [18871] independent generators (2824, 17314) None
+field 139 64 q 139 curve order 153 3^2*17 invariants 1 153 seed order 51 3*17 CRT components [3, 17] phase checks 51 generator orders [51, 153] independent generators (129, 53) None
+field 139 76 q 139 curve order 144 2^4*3^2 invariants 3 48 seed order 12 2^2*3 CRT components [4, 3] phase checks 12 generator orders [12, 48] independent generators (110, 42) (59, 35)
+field 149 41 q 149 curve order 156 2^2*3*13 invariants 2 78 seed order 78 2*3*13 CRT components [2, 3, 13] phase checks 78 generator orders [78, 78] independent generators (136, 20) (68, 0)
+field 149 109 q 149 curve order 147 3*7^2 invariants 1 147 seed order 147 3*7^2 CRT components [3, 49] phase checks 147 generator orders [147] independent generators (83, 35) None
+field 151 28 q 151 curve order 143 11*13 invariants 1 143 seed order 143 11*13 CRT components [11, 13] phase checks 143 generator orders [143] independent generators (130, 32) None
+field 151 124 q 151 curve order 128 2^7 invariants 2 64 seed order 64 2^6 CRT components [64] phase checks 64 generator orders [64, 32] independent generators (0, 1) (81, 0)
+field 157 None q 24649 curve order 24704 2^7*193 invariants 4 6176 seed order 6176 2^5*193 CRT components [32, 193] phase checks 99 generator orders [6176, 772] independent generators (8533, 4567) (4649, 10723)
+field 163 None q 26569 curve order 26496 2^7*3^2*23 invariants 2 13248 seed order 4416 2^6*3*23 CRT components [64, 3, 23] phase checks 99 generator orders [4416, 13248] independent generators (6342, 12154) (10032, 0)
+field 167 None q 27889 curve order 27896 2^3*11*317 invariants 1 27896 seed order 3487 11*317 CRT components [11, 317] phase checks 99 generator orders [3487, 6974, 27896] independent generators (11694, 11604) None
+field 173 None q 29929 curve order 29770 2*5*13*229 invariants 1 29770 seed order 14885 5*13*229 CRT components [5, 13, 229] phase checks 99 generator orders [14885, 29770] independent generators (2255, 23539) None
+field 179 75 q 179 curve order 189 3^3*7 invariants 1 189 seed order 21 3*7 CRT components [3, 7] phase checks 21 generator orders [21, 27] independent generators (123, 59) None
+field 179 105 q 179 curve order 166 2*83 invariants 1 166 seed order 166 2*83 CRT components [2, 83] phase checks 166 generator orders [166] independent generators (167, 134) None
+field 181 14 q 181 curve order 199 199 invariants 1 199 seed order 199 199 CRT components [199] phase checks 199 generator orders [199] independent generators (0, 1) None
+field 181 168 q 181 curve order 203 7*29 invariants 1 203 seed order 203 7*29 CRT components [7, 29] phase checks 203 generator orders [203] independent generators (144, 50) None
+field 191 89 q 191 curve order 202 2*101 invariants 1 202 seed order 101 101 CRT components [101] phase checks 101 generator orders [101, 202] independent generators (178, 64) None
+field 191 103 q 191 curve order 200 2^3*5^2 invariants 10 20 seed order 10 2*5 CRT components [2, 5] phase checks 10 generator orders [10, 20, 20] independent generators (22, 51) (5, 91)
+field 193 None q 37249 curve order 37570 2*5*13*17^2 invariants 1 37570 seed order 37570 2*5*13*17^2 CRT components [2, 5, 13, 289] phase checks 99 generator orders [37570] independent generators (33410, 12303) None
+field 197 None q 38809 curve order 39045 3*5*19*137 invariants 1 39045 seed order 7809 3*19*137 CRT components [3, 19, 137] phase checks 99 generator orders [7809, 13015] independent generators (7668, 19883) None
+field 199 62 q 199 curve order 191 191 invariants 1 191 seed order 191 191 CRT components [191] phase checks 191 generator orders [191] independent generators (0, 1) None
+field 199 138 q 199 curve order 192 2^6*3 invariants 1 192 seed order 192 2^6*3 CRT components [64, 3] phase checks 192 generator orders [192] independent generators (141, 8) None
+field 211 33 q 211 curve order 202 2*101 invariants 1 202 seed order 202 2*101 CRT components [2, 101] phase checks 202 generator orders [202] independent generators (207, 207) None
+field 211 179 q 211 curve order 225 3^2*5^2 invariants 3 75 seed order 25 5^2 CRT components [25] phase checks 25 generator orders [25, 15, 75] independent generators (66, 193) (152, 97)
+field 223 None q 49729 curve order 49808 2^4*11*283 invariants 2 24904 seed order 12452 2^2*11*283 CRT components [4, 11, 283] phase checks 99 generator orders [12452, 24904, 24904] independent generators (19541, 3205) (2691, 0)
+field 227 None q 51529 curve order 51485 5*7*1471 invariants 1 51485 seed order 51485 5*7*1471 CRT components [5, 7, 1471] phase checks 99 generator orders [51485] independent generators (13532, 42969) None
+singular 229 82
+field 229 148 q 229 curve order 244 2^2*61 invariants 2 122 seed order 122 2*61 CRT components [2, 61] phase checks 122 generator orders [122, 122] independent generators (125, 169) (23, 0)
+twin181 exact primary phase period 1211910 factors 2*3*5*7*29*199 components [(2, 605955), (3, 807940), (5, 727146), (7, 1038780), (29, 41790), (199, 414120)]
+  E conjugate seed components [(7, (136, 93)), (29, (60, 115))]
+field total smooth 69 singular [(5, 3), (229, 82)] phase reconstruction checks 5556 twin split clocks 21 twin reconstruction checks 903 cyclic curves 54 seed generates full group 29 seconds 5.22
+torsion polynomial 3 None ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 3 None ell 5 degree 12 factor degrees {1: 4, 2: 4} linear roots 4 rational nonidentity torsion 4
+torsion polynomial 3 None ell 7 degree 24 factor degrees {6: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 7 None ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 7 None ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 7 None ell 5 degree 12 factor degrees {1: 4, 2: 4} linear roots 4 rational nonidentity torsion 4
+torsion polynomial 11 4 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 11 4 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 11 4 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 0
+torsion polynomial 11 4 ell 7 degree 24 factor degrees {3: 1, 21: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 11 8 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 11 8 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 11 8 ell 5 degree 12 factor degrees {2: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 11 8 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 13 None ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 13 None ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 13 None ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 13 None ell 7 degree 24 factor degrees {1: 3, 7: 3} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 17 None ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 17 None ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 17 None ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 17 None ell 7 degree 24 factor degrees {12: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 19 5 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+  exact monic factors [(8, 1), (13, 1), (17, 1)]
+torsion polynomial 19 5 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 19 5 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 19 5 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 19 15 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 19 15 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 19 15 ell 5 degree 12 factor degrees {1: 4, 2: 4} linear roots 4 rational nonidentity torsion 4
+  exact monic factors [(4, 1), (7, 1), (12, 1), (17, 1), (5, 12, 1), (7, 7, 1), (10, 1, 1), (11, 16, 1)]
+torsion polynomial 19 15 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 23 None ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 23 None ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 23 None ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 23 None ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 29 6 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 29 6 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 29 6 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 29 6 ell 7 degree 24 factor degrees {3: 8} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 29 24 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 29 24 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 29 24 ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 29 24 ell 7 degree 24 factor degrees {4: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 31 13 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 31 13 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 31 13 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 0
+torsion polynomial 31 13 ell 7 degree 24 factor degrees {3: 2, 6: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 31 19 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 31 19 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 31 19 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 0
+torsion polynomial 31 19 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 37 None ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 37 None ell 3 degree 4 factor degrees {1: 4} linear roots 4 rational nonidentity torsion 0
+torsion polynomial 37 None ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 37 None ell 7 degree 24 factor degrees {6: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 7 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 7 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 7 ell 5 degree 12 factor degrees {2: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 7 ell 7 degree 24 factor degrees {3: 2, 6: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 35 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 41 35 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 35 ell 5 degree 12 factor degrees {2: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 41 35 ell 7 degree 24 factor degrees {8: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 43 None ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 43 None ell 3 degree 4 factor degrees {1: 4} linear roots 4 rational nonidentity torsion 8
+torsion polynomial 43 None ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 43 None ell 7 degree 24 factor degrees {3: 8} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 59 26 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 59 26 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 59 26 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 59 26 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 59 34 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 59 34 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 59 34 ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 59 34 ell 7 degree 24 factor degrees {1: 3, 3: 1, 6: 3} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 61 18 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 61 18 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 61 18 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 4
+torsion polynomial 61 18 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 61 44 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 61 44 ell 3 degree 4 factor degrees {2: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 61 44 ell 5 degree 12 factor degrees {3: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 61 44 ell 7 degree 24 factor degrees {1: 3, 3: 1, 6: 3} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 71 9 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 71 9 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 71 9 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 4
+torsion polynomial 71 9 ell 7 degree 24 factor degrees {1: 3, 7: 3} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 71 63 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 71 63 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 71 63 ell 5 degree 12 factor degrees {2: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 71 63 ell 7 degree 24 factor degrees {4: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 79 30 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 79 30 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 79 30 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 79 30 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 79 50 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 79 50 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 79 50 ell 5 degree 12 factor degrees {1: 4, 2: 4} linear roots 4 rational nonidentity torsion 4
+torsion polynomial 79 50 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 6
+torsion polynomial 89 10 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 89 10 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 89 10 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 89 10 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 89 80 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 89 80 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 89 80 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 89 80 ell 7 degree 24 factor degrees {1: 3, 3: 1, 6: 3} linear roots 3 rational nonidentity torsion 6
+torsion polynomial 101 23 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 101 23 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 101 23 ell 5 degree 12 factor degrees {3: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 101 23 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 101 79 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 101 79 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 101 79 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 4
+torsion polynomial 101 79 ell 7 degree 24 factor degrees {1: 3, 3: 1, 6: 3} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 109 11 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 109 11 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 109 11 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 109 11 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 6
+torsion polynomial 109 99 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 109 99 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 109 99 ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 109 99 ell 7 degree 24 factor degrees {6: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 131 12 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 131 12 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 131 12 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 0
+torsion polynomial 131 12 ell 7 degree 24 factor degrees {1: 3, 3: 1, 6: 3} linear roots 3 rational nonidentity torsion 6
+torsion polynomial 131 120 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 131 120 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 131 120 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 0
+torsion polynomial 131 120 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 139 64 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 139 64 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 139 64 ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 139 64 ell 7 degree 24 factor degrees {8: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 139 76 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 139 76 ell 3 degree 4 factor degrees {1: 4} linear roots 4 rational nonidentity torsion 8
+torsion polynomial 139 76 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 139 76 ell 7 degree 24 factor degrees {8: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 149 41 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 149 41 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 149 41 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 149 41 ell 7 degree 24 factor degrees {3: 1, 21: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 149 109 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 149 109 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 149 109 ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 149 109 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 6
+torsion polynomial 151 28 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 151 28 ell 3 degree 4 factor degrees {2: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 151 28 ell 5 degree 12 factor degrees {3: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 151 28 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 151 124 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 151 124 ell 3 degree 4 factor degrees {2: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 151 124 ell 5 degree 12 factor degrees {3: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 151 124 ell 7 degree 24 factor degrees {3: 1, 21: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 173 None ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 173 None ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 173 None ell 5 degree 12 factor degrees {1: 4, 2: 4} linear roots 4 rational nonidentity torsion 4
+torsion polynomial 173 None ell 7 degree 24 factor degrees {12: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 179 75 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 179 75 ell 3 degree 4 factor degrees {1: 2, 2: 1} linear roots 2 rational nonidentity torsion 2
+torsion polynomial 179 75 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 179 75 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 6
+torsion polynomial 179 105 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 179 105 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 179 105 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 179 105 ell 7 degree 24 factor degrees {6: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 181 14 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 181 14 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 181 14 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 0
+torsion polynomial 181 14 ell 7 degree 24 factor degrees {8: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 181 168 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 181 168 ell 3 degree 4 factor degrees {2: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 181 168 ell 5 degree 12 factor degrees {3: 4} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 181 168 ell 7 degree 24 factor degrees {1: 6, 2: 9} linear roots 6 rational nonidentity torsion 6
+  exact monic factors [(45, 1), (66, 1), (67, 1), (71, 1), (82, 1), (122, 1), (10, 67, 1), (19, 67, 1), (53, 149, 1), (66, 30, 1), (112, 131, 1), (114, 40, 1), (125, 91, 1), (143, 28, 1), (164, 30, 1)]
+torsion polynomial 191 89 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 191 89 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 191 89 ell 5 degree 12 factor degrees {2: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 191 89 ell 7 degree 24 factor degrees {1: 3, 3: 7} linear roots 3 rational nonidentity torsion 0
+torsion polynomial 191 103 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 191 103 ell 3 degree 4 factor degrees {4: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 191 103 ell 5 degree 12 factor degrees {1: 12} linear roots 12 rational nonidentity torsion 24
+torsion polynomial 191 103 ell 7 degree 24 factor degrees {3: 1, 21: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 199 62 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 199 62 ell 3 degree 4 factor degrees {2: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 199 62 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 199 62 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 199 138 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 199 138 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 2
+torsion polynomial 199 138 ell 5 degree 12 factor degrees {6: 2} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 199 138 ell 7 degree 24 factor degrees {24: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 211 33 ell 2 degree 3 factor degrees {1: 1, 2: 1} linear roots 1 rational nonidentity torsion 1
+torsion polynomial 211 33 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 211 33 ell 5 degree 12 factor degrees {2: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 211 33 ell 7 degree 24 factor degrees {4: 6} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 211 179 ell 2 degree 3 factor degrees {3: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 211 179 ell 3 degree 4 factor degrees {1: 4} linear roots 4 rational nonidentity torsion 8
+torsion polynomial 211 179 ell 5 degree 12 factor degrees {1: 2, 5: 2} linear roots 2 rational nonidentity torsion 4
+torsion polynomial 211 179 ell 7 degree 24 factor degrees {3: 8} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 229 148 ell 2 degree 3 factor degrees {1: 3} linear roots 3 rational nonidentity torsion 3
+torsion polynomial 229 148 ell 3 degree 4 factor degrees {1: 1, 3: 1} linear roots 1 rational nonidentity torsion 0
+torsion polynomial 229 148 ell 5 degree 12 factor degrees {2: 1, 10: 1} linear roots 0 rational nonidentity torsion 0
+torsion polynomial 229 148 ell 7 degree 24 factor degrees {3: 2, 6: 3} linear roots 0 rational nonidentity torsion 0
+torsion polynomial total 202 irreducible factors 659 linear roots 216 rational torsion point checks 215 seconds 4.027
+exact curve string 1 (1, 0) norm 1 absolute norm factors 1
+exact curve string 2 (2, 0) norm 4 absolute norm factors 2^2
+exact curve string 3 (-1, -1) norm 1 absolute norm factors 1
+exact curve string 4 (-36, -8) norm 1520 absolute norm factors 2^4*5*19
+exact curve string 5 (-283, -56) norm 92801 absolute norm factors 92801
+exact curve string 6 (1678, 2110) norm 1904164 absolute norm factors 2^2*476041
+exact curve string 7 (110023, 81072) norm 14452176001 absolute norm factors 9059*1595339
+curve string width 15 pair bits 83 norm bits 156
+curve string width 30 pair bits 333 norm bits 631
+curve string width 199 pair bits 14711 norm bits 27819
+curve string width 203 pair bits 15308 norm bits 28950
+curve string width 512 pair bits 97386 norm bits 184167
+curve string width 1024 pair bits 389548 norm bits 736665
+norm alias gcd indices 199,203 181 index gcd 1 labelled residues [[(14, 0), (168, 68)], [(14, 111), (168, 0)]]
+curve string tests 4692 closed 176 finite coordinate checks 4516 labelled gcd checks 70656 seconds 0.487
+closure tick 4 absolute norm factors 2^4*5*19
+  bad reduction 5 3
+  closure prime 19 root 5 exact order 4 primitive tick True
+closure tick 5 absolute norm factors 92801
+  closure prime 92801 root 31481 exact order 5 primitive tick True
+closure tick 6 absolute norm factors 2^2*476041
+  closure prime 476041 root 209367 exact order 6 primitive tick True
+closure tick 7 absolute norm factors 9059*1595339
+  closure prime 9059 root 7779 exact order 7 primitive tick True
+  closure prime 1595339 root 1228952 exact order 7 primitive tick True
+closure tick 8 absolute norm factors 2^6*5*19*1049*1795049
+  bad reduction 5 3
+  closure prime 19 root 5 exact order 4 primitive tick False
+  closure prime 1049 root 326 exact order 8 primitive tick True
+  closure prime 1795049 root 424728 exact order 8 primitive tick True
+closure tick 9 absolute norm factors 11*89*991*12894706309
+  closure prime 11 root 4 exact order 9 primitive tick True
+  closure prime 89 root 10 exact order 9 primitive tick True
+  closure prime 991 root 32 exact order 9 primitive tick True
+  closure prime 12894706309 root 8406485907 exact order 9 primitive tick True
+closure tick 10 absolute norm factors 2^2*3^2*191*92801*743129*1827271
+  closure prime 3 root None exact order 10 primitive tick True
+  closure prime 191 root 103 exact order 10 primitive tick True
+  closure prime 92801 root 31481 exact order 5 primitive tick False
+  closure prime 743129 root 658530 exact order 10 primitive tick True
+  closure prime 1827271 root 837082 exact order 10 primitive tick True
+closure tick 12 absolute norm factors 2^4*5*19*29*31*139*271*6551*39929*62801*476041
+  bad reduction 5 3
+  closure prime 19 root 5 exact order 4 primitive tick False
+  closure prime 29 root 6 exact order 12 primitive tick True
+  closure prime 31 root 19 exact order 12 primitive tick True
+  closure prime 139 root 76 exact order 12 primitive tick True
+  closure prime 271 root 17 exact order 12 primitive tick True
+  closure prime 6551 root 1257 exact order 12 primitive tick True
+  closure prime 39929 root 16228 exact order 12 primitive tick True
+  closure prime 62801 root 13235 exact order 12 primitive tick True
+  closure prime 476041 root 209367 exact order 6 primitive tick False
+closure prime certificates 26 exact first closure ticks 22 singular occurrences excluded 3
+witness N 31313 bound 32 golden A=phi ('nonunit chord denominator', 181, 57, 58, 29, (17282, 15879))
+same composite division-string witness (factor,stage,recurrence cache size) (181, 29, 1310)
+  witness reduction p 181 root 14 denominator 125 zero False
+  witness reduction p 181 root 168 denominator 0 zero True
+  witness reduction p 173 root None denominator (155,136) zero False
+equal curve count families [(0, 1), (0, -1), (1, 1), (-1, -1), (1, 2), (-1, -2), (2, 3), (-2, -3)] [(1, 0), (-1, 0), (2, 0), (-2, 0), (3, 0), (-3, 0), (5, 0), (-5, 0)] stage1 B 64
+synthetic composite {'bits': 16, 'type': 'split+split', 'N': 31309, 'golden': (131, 1, 4, 5, {'nonunit chord denominator': 1}), 'rational': (131, 1, 6, 7, {'nonunit chord denominator': 1}), 'conic': (131, 13), 'golden-string': (131, 1, 24)}
+synthetic composite {'bits': 16, 'type': 'split+split', 'N': 31571, 'golden': (131, 1, 4, 5, {'nonunit chord denominator': 1}), 'rational': (131, 1, 6, 7, {'nonunit chord denominator': 1}), 'conic': (241, 5), 'golden-string': (131, 1, 24)}
+synthetic composite {'bits': 16, 'type': 'split+split', 'N': 32881, 'golden': (131, 1, 4, 5, {'nonunit chord denominator': 1}), 'rational': (131, 1, 6, 7, {'nonunit chord denominator': 1}), 'conic': (131, 13), 'golden-string': (131, 1, 24)}
+synthetic composite {'bits': 16, 'type': 'split+split', 'N': 38009, 'golden': (199, 1, 8, 9, {'nonunit chord denominator': 1}), 'rational': (191, 1, 69, 70, {'nonunit chord denominator': 1}), 'conic': (199, 11), 'golden-string': (199, 1, 65)}
+synthetic composite {'bits': 16, 'type': 'split+inert', 'N': 31243, 'golden': (199, 1, 8, 9, {'nonunit chord denominator': 1}), 'rational': (157, 1, 47, 48, {'nonunit chord denominator': 1}), 'conic': (199, 11), 'golden-string': (199, 1, 65)}
+synthetic composite {'bits': 16, 'type': 'split+inert', 'N': 17947, 'golden': (131, 1, 4, 5, {'nonunit chord denominator': 1}), 'rational': (131, 1, 6, 7, {'nonunit chord denominator': 1}), 'conic': (131, 13), 'golden-string': (131, 1, 24)}
+synthetic composite {'bits': 16, 'type': 'split+inert', 'N': 20567, 'golden': (131, 1, 4, 5, {'nonunit chord denominator': 1}), 'rational': (131, 1, 6, 7, {'nonunit chord denominator': 1}), 'conic': (131, 13), 'golden-string': (131, 1, 24)}
+synthetic composite {'bits': 16, 'type': 'split+inert', 'N': 56153, 'golden': (241, 1, 26, 27, {'nonunit chord denominator': 1}), 'rational': (241, 1, 31, 32, {'nonunit chord denominator': 1}), 'conic': (241, 5), 'golden-string': (241, 1, 256)}
+synthetic composite {'bits': 16, 'type': 'inert+inert', 'N': 36349, 'golden': (163, 1, 19, 20, {'nonunit chord denominator': 1}), 'rational': (163, 1, 26, 27, {'nonunit chord denominator': 1}), 'conic': (223, 7), 'golden-string': (163, 1, 1237)}
+synthetic composite {'bits': 16, 'type': 'inert+inert', 'N': 27221, 'golden': (163, 1, 19, 20, {'nonunit chord denominator': 1}), 'rational': (167, 1, 13, 14, {'nonunit chord denominator': 1}), 'conic': (167, 7), 'golden-string': (163, 1, 1237)}
+synthetic composite {'bits': 16, 'type': 'inert+inert', 'N': 37001, 'golden': (163, 1, 19, 20, {'nonunit chord denominator': 1}), 'rational': (163, 1, 26, 27, {'nonunit chord denominator': 1}), 'conic': (227, 19), 'golden-string': (163, 1, 1237)}
+synthetic composite {'bits': 16, 'type': 'inert+inert', 'N': 31459, 'golden': (163, 1, 19, 20, {'nonunit chord denominator': 1}), 'rational': (163, 1, 26, 27, {'nonunit chord denominator': 1}), 'conic': (163, 41), 'golden-string': (163, 1, 1237)}
+synthetic composite {'bits': 24, 'type': 'split+split', 'N': 9386381, 'golden': (3929, 1, 11, 12, {'nonunit chord denominator': 1}), 'rational': (3929, 1, 20, 21, {'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (2389, 1, 391)}
+synthetic composite {'bits': 24, 'type': 'split+split', 'N': 7763141, 'golden': (2339, 1, 26, 27, {'nonunit chord denominator': 1}), 'rational': (2339, 1, 69, 70, {'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (2339, 1, 256)}
+synthetic composite {'bits': 24, 'type': 'split+split', 'N': 8167279, 'golden': (2971, 1, 69, 70, {'nonunit chord denominator': 1}), 'rational': (2971, 2, 167, 169, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (2971, 11), 'golden-string': (2971, 1, 1885)}
+synthetic composite {'bits': 24, 'type': 'split+split', 'N': 10877239, 'golden': (2939, 1, 91, 92, {'nonunit chord denominator': 1}), 'rational': (2939, 2, 167, 169, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (3701, 37), 'golden-string': (2939, 1, 3119)}
+synthetic composite {'bits': 24, 'type': 'split+inert', 'N': 10856753, 'golden': (3181, 1, 83, 84, {'nonunit chord denominator': 1}), 'rational': (3413, 1, 83, 84, {'nonunit chord denominator': 1}), 'conic': (3181, 53), 'golden-string': (3181, 1, 2671)}
+synthetic composite {'bits': 24, 'type': 'split+inert', 'N': 6730723, 'golden': (2969, 2, 152, 154, {'no hit': 1, 'nonunit chord denominator': 1}), 'rational': (2267, 1, 69, 70, {'nonunit chord denominator': 1}), 'conic': (2267, 7), 'golden-string': (2969, 2, 5667)}
+synthetic composite {'bits': 24, 'type': 'split+inert', 'N': 7054717, 'golden': (2389, 1, 31, 32, {'nonunit chord denominator': 1}), 'rational': (2389, 2, 157, 159, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (2389, 1, 391)}
+synthetic composite {'bits': 24, 'type': 'split+inert', 'N': 14924347, 'golden': (3719, 2, 195, 197, {'no hit': 1, 'nonunit chord denominator': 1}), 'rational': (4013, 2, 158, 159, {'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (3719, 2, 7296)}
+synthetic composite {'bits': 24, 'type': 'inert+inert', 'N': 12529679, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (3847, 1, 117, 118, {'nonunit chord denominator': 1}), 'conic': (3847, 37), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 24, 'type': 'inert+inert', 'N': 9859211, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (2543, 2, 195, 197, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (2543, 53), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 24, 'type': 'inert+inert', 'N': 7152421, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (3467, 2, 173, 175, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (2063, 43), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 24, 'type': 'inert+inert', 'N': 4579591, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (2143, 2, 173, 175, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 32, 'type': 'split+split', 'N': 1769603179, 'golden': (47431, 1, 36, 37, {'nonunit chord denominator': 1}), 'rational': (37309, 2, 180, 182, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (47431, 31), 'golden-string': (37309, 3, 14436)}
+synthetic composite {'bits': 32, 'type': 'split+split', 'N': 1762539781, 'golden': (35671, 1, 45, 46, {'nonunit chord denominator': 1}), 'rational': (49411, 3, 321, 324, {'no hit': 2, 'nonunit chord denominator': 1}), 'conic': (35671, 41), 'golden-string': (49411, 1, 5411)}
+synthetic composite {'bits': 32, 'type': 'split+split', 'N': 2139451859, 'golden': (54151, 1, 36, 37, {'nonunit chord denominator': 1}), 'rational': (39509, 2, 187, 189, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (54151, 6, 28040)}
+synthetic composite {'bits': 32, 'type': 'split+split', 'N': 1900305469, 'golden': (34519, 1, 47, 48, {'nonunit chord denominator': 1}), 'rational': (55051, 3, 299, 302, {'no hit': 2, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (34519, 1, 985)}
+synthetic composite {'bits': 32, 'type': 'split+inert', 'N': 1831015513, 'golden': (32999, 1, 69, 70, {'nonunit chord denominator': 1}), 'rational': (32999, 1, 126, 127, {'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (32999, 1, 1885)}
+synthetic composite {'bits': 32, 'type': 'split+inert', 'N': 1897320883, 'golden': (53381, 1, 41, 42, {'nonunit chord denominator': 1}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (None, None), 'golden-string': (53381, 1, 759)}
+synthetic composite {'bits': 32, 'type': 'split+inert', 'N': 2374283147, 'golden': (52259, 3, 268, 271, {'no hit': 2, 'nonunit chord denominator': 1}), 'rational': (52259, 5, 416, 420, {'no hit': 3, 'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (52259, 53), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 32, 'type': 'split+inert', 'N': 2168709427, 'golden': (55541, 3, 352, 355, {'no hit': 2, 'nonunit chord denominator': 1}), 'rational': (39047, 3, 313, 316, {'no hit': 2, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (55541, 3, 14436)}
+synthetic composite {'bits': 32, 'type': 'inert+inert', 'N': 3990360691, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (63467, 43), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 32, 'type': 'inert+inert', 'N': 2477822159, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (52937, 1, 117, 118, {'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 32, 'type': 'inert+inert', 'N': 1941274019, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (40037, 2, 217, 219, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (48487, 29), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 32, 'type': 'inert+inert', 'N': 3605430421, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'split+split', 'N': 677915206609, 'golden': (758431, 4, 484, 488, {'no hit': 3, 'nonunit chord denominator': 1}), 'rational': (893839, 1, 76, 77, {'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'split+split', 'N': 359796421879, 'golden': (569831, 2, 173, 175, {'no hit': 1, 'nonunit chord denominator': 1}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (None, None), 'golden-string': (569831, 2, 6396)}
+synthetic composite {'bits': 40, 'type': 'split+split', 'N': 527357289931, 'golden': (651019, 5, 565, 570, {'no hit': 4, 'nonunit chord denominator': 1}), 'rational': (810049, 7, 749, 755, {'no hit': 5, 'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (651019, 5, 23189)}
+synthetic composite {'bits': 40, 'type': 'split+split', 'N': 558302190241, 'golden': (1024481, 3, 335, 338, {'no hit': 2, 'nonunit chord denominator': 1}), 'rational': (1024481, 2, 226, 228, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (1024481, 3, 13493)}
+synthetic composite {'bits': 40, 'type': 'split+inert', 'N': 333020710573, 'golden': (626741, 2, 217, 219, {'no hit': 1, 'nonunit chord denominator': 1}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (None, None), 'golden-string': (626741, 2, 8530)}
+synthetic composite {'bits': 40, 'type': 'split+inert', 'N': 759121553077, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (955987, 7, 747, 753, {'no hit': 5, 'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'split+inert', 'N': 463620786103, 'golden': (648859, 1, 100, 101, {'nonunit chord denominator': 1}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (None, None), 'golden-string': (648859, 1, 3614)}
+synthetic composite {'bits': 40, 'type': 'split+inert', 'N': 832004350153, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (926437, 7, 679, 685, {'no hit': 5, 'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'inert+inert', 'N': 518759590039, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (901067, 2, 231, 233, {'no hit': 1, 'nonunit chord denominator': 1}), 'conic': (575717, 61), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'inert+inert', 'N': 427347438391, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (None, 8, 884, 891, {'no hit': 7, 'global infinity': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'inert+inert', 'N': 722719427461, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (795077, 6, 597, 602, {'no hit': 4, 'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+synthetic composite {'bits': 40, 'type': 'inert+inert', 'N': 579154986329, 'golden': (None, 8, 1008, 1016, {'no hit': 8}), 'rational': (819037, 6, 623, 628, {'no hit': 4, 'global infinity': 1, 'nonunit chord denominator': 1}), 'conic': (None, None), 'golden-string': (None, 8, 43288)}
+batch conic {'cases': 48, 'hits': 25}
+batch golden {'cases': 48, 'hits': 34, 'chords': 17676, 'gcd_calls': 17839, 'curves': 163}
+batch golden-string {'cases': 48, 'hits': 32, 'cached_terms': 840912, 'curves': 179}
+batch golden:16 {'cases': 12, 'hits': 12}
+batch golden:24 {'cases': 12, 'hits': 8}
+batch golden:32 {'cases': 12, 'hits': 8}
+batch golden:40 {'cases': 12, 'hits': 6}
+batch golden:inert+inert {'cases': 16, 'hits': 4}
+batch golden:split+inert {'cases': 16, 'hits': 14}
+batch golden:split+split {'cases': 16, 'hits': 16}
+batch rational {'cases': 48, 'hits': 41, 'chords': 14108, 'gcd_calls': 14241, 'curves': 147}
+batch rational:16 {'cases': 12, 'hits': 12}
+batch rational:24 {'cases': 12, 'hits': 12}
+batch rational:32 {'cases': 12, 'hits': 9}
+batch rational:40 {'cases': 12, 'hits': 8}
+batch rational:inert+inert {'cases': 16, 'hits': 13}
+batch rational:split+inert {'cases': 16, 'hits': 13}
+batch rational:split+split {'cases': 16, 'hits': 15}
+batch total 48 seconds 5.997
+extended blind synthetic batch cases 360 same cap 8 curves, B=64 (nominal widths)
+extended conic {'cases': 360, 'hits': 132}
+extended golden {'cases': 360, 'hits': 204, 'chords': 201181, 'gcd_calls': 202889, 'curves': 1706, 'conic_or_curve': 220}
+extended golden:16 {'cases': 72, 'hits': 72, 'chords': 6897, 'gcd_calls': 7005, 'curves': 108, 'conic_or_curve': 72}
+extended golden:24 {'cases': 72, 'hits': 53, 'chords': 25714, 'gcd_calls': 25948, 'curves': 232, 'conic_or_curve': 63}
+extended golden:32 {'cases': 72, 'hits': 44, 'chords': 42159, 'gcd_calls': 42513, 'curves': 354, 'conic_or_curve': 47}
+extended golden:40 {'cases': 72, 'hits': 25, 'chords': 59011, 'gcd_calls': 59486, 'curves': 475, 'conic_or_curve': 28}
+extended golden:48 {'cases': 72, 'hits': 10, 'chords': 67400, 'gcd_calls': 67937, 'curves': 537, 'conic_or_curve': 10}
+extended golden:inert+inert {'cases': 120, 'hits': 29, 'chords': 100187, 'gcd_calls': 100997, 'curves': 810, 'conic_or_curve': 41}
+extended golden:split+inert {'cases': 120, 'hits': 78, 'chords': 57871, 'gcd_calls': 58371, 'curves': 500, 'conic_or_curve': 81}
+extended golden:split+split {'cases': 120, 'hits': 97, 'chords': 43123, 'gcd_calls': 43521, 'curves': 396, 'conic_or_curve': 98}
+extended hybrid {'cases': 360, 'hits': 241, 'chords': 155109, 'gcd_calls': 156459, 'curves': 1483, 'conic_or_curve': 245}
+extended hybrid:16 {'cases': 72, 'hits': 72, 'chords': 2884, 'gcd_calls': 2957, 'curves': 76, 'conic_or_curve': 72}
+extended hybrid:24 {'cases': 72, 'hits': 70, 'chords': 11039, 'gcd_calls': 11163, 'curves': 126, 'conic_or_curve': 70}
+extended hybrid:32 {'cases': 72, 'hits': 58, 'chords': 34136, 'gcd_calls': 34430, 'curves': 315, 'conic_or_curve': 60}
+extended hybrid:40 {'cases': 72, 'hits': 30, 'chords': 47993, 'gcd_calls': 48382, 'curves': 433, 'conic_or_curve': 32}
+extended hybrid:48 {'cases': 72, 'hits': 11, 'chords': 59057, 'gcd_calls': 59527, 'curves': 533, 'conic_or_curve': 11}
+extended hybrid:inert+inert {'cases': 120, 'hits': 68, 'chords': 58189, 'gcd_calls': 58683, 'curves': 548, 'conic_or_curve': 69}
+extended hybrid:split+inert {'cases': 120, 'hits': 81, 'chords': 51607, 'gcd_calls': 52056, 'curves': 492, 'conic_or_curve': 82}
+extended hybrid:split+split {'cases': 120, 'hits': 92, 'chords': 45313, 'gcd_calls': 45720, 'curves': 443, 'conic_or_curve': 94}
+extended rational {'cases': 360, 'hits': 250, 'chords': 147832, 'gcd_calls': 149132, 'curves': 1462, 'conic_or_curve': 255}
+extended rational:16 {'cases': 72, 'hits': 72, 'chords': 2872, 'gcd_calls': 2944, 'curves': 75, 'conic_or_curve': 72}
+extended rational:24 {'cases': 72, 'hits': 72, 'chords': 10170, 'gcd_calls': 10289, 'curves': 123, 'conic_or_curve': 72}
+extended rational:32 {'cases': 72, 'hits': 65, 'chords': 29198, 'gcd_calls': 29457, 'curves': 292, 'conic_or_curve': 66}
+extended rational:40 {'cases': 72, 'hits': 30, 'chords': 47238, 'gcd_calls': 47624, 'curves': 441, 'conic_or_curve': 34}
+extended rational:48 {'cases': 72, 'hits': 11, 'chords': 58354, 'gcd_calls': 58818, 'curves': 531, 'conic_or_curve': 11}
+extended rational:inert+inert {'cases': 120, 'hits': 82, 'chords': 49517, 'gcd_calls': 49948, 'curves': 485, 'conic_or_curve': 83}
+extended rational:split+inert {'cases': 120, 'hits': 88, 'chords': 48523, 'gcd_calls': 48954, 'curves': 484, 'conic_or_curve': 89}
+extended rational:split+split {'cases': 120, 'hits': 80, 'chords': 49792, 'gcd_calls': 50230, 'curves': 493, 'conic_or_curve': 83}
+extended batch seconds 4.556
+PASS seconds 20.415
