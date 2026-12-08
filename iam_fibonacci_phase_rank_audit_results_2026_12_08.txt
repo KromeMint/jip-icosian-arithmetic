@@ -1,0 +1,4 @@
+48 160 address_median 0.17292 hypothesis_median 0.47583 null_address_median 0.17865 null_hypotheses_median 0.48486 true_first_decile 17 null_first_decile 26
+64 160 address_median 0.17587 hypothesis_median 0.47778 null_address_median 0.20055 null_hypotheses_median 0.52441 true_first_decile 19 null_first_decile 22
+128 160 address_median 0.22948 hypothesis_median 0.58008 null_address_median 0.15577 null_hypotheses_median 0.45654 true_first_decile 11 null_first_decile 13
+256 160 address_median 0.21892 hypothesis_median 0.56006 null_address_median 0.18817 null_hypotheses_median 0.50684 true_first_decile 14 null_first_decile 19

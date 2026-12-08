@@ -1,0 +1,1 @@
+EXHAUSTIVE 100 complete charts, 45168 unique CRT pairs, seam equality and brute intersection passed
