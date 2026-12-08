@@ -1,0 +1,5 @@
+PASS 30000 common prime-support / orthogonal checks including ramified 5
+PASS 11565 exact ideal-index strong divisibility comparisons (observed, not a general theorem) 5.683 s
+alias 181: scalar common gcd 181 joint index 1 wedge mod181 179
+composite scan {'scalar': 190} first joint None
+conditioned full-norm aliases resolved by joint wedge 478 first (209, 11, 19, 36, 68, (58, 167), (144, 70), 19)
