@@ -1,0 +1,7 @@
+full small chart/rank/defect set comparisons 1500 address sites 1057303
+narrow direct navigation 64 addresses 7395409662 rows 7 located 16 navigation_wall 7.6e-05 oracle_wall 0.012007
+narrow direct navigation 128 addresses 35127041925936709604 rows 7 located 17 navigation_wall 9.7e-05 oracle_wall 0.052403
+narrow direct navigation 256 addresses 526970117409216809745339047914733145859 rows 8 located 17 navigation_wall 0.000182 oracle_wall 0.236583
+narrow direct navigation 512 addresses 242986509376165443714095215651940475713536383408198917284593989169339604793538 rows 7 located 16 navigation_wall 0.000749 oracle_wall 1.318329
+narrow direct navigation 1024 addresses 25686452690444906717157752241723814696200818507151354544671401446872825721936177141337464219677134249139173086146315052573038832044215852645934541818339846 rows 6 located 17 navigation_wall 0.001324 oracle_wall 9.026435
+exact phase singleton witness charts through 256-bit targets (phase supplied, not blind)

@@ -1,0 +1,4 @@
+48 n 160 phase percentile mean/median 0.23742 0.18003 address order mean/median 0.5086 0.49093 D/N median 0.09367 hits radius s/2^[4,6,8,12,16] [88, 34, 7, 1, 0]
+64 n 160 phase percentile mean/median 0.21643 0.14325 address order mean/median 0.48449 0.48248 D/N median 0.10793 hits radius s/2^[4,6,8,12,16] [95, 36, 17, 4, 0]
+128 n 160 phase percentile mean/median 0.24791 0.18378 address order mean/median 0.49416 0.48392 D/N median 0.07955 hits radius s/2^[4,6,8,12,16] [83, 41, 14, 2, 0]
+256 n 160 phase percentile mean/median 0.22013 0.16037 address order mean/median 0.47152 0.47126 D/N median 0.10319 hits radius s/2^[4,6,8,12,16] [94, 42, 16, 2, 0]
