@@ -1,0 +1,18 @@
+area weights k=0..8: 1, 1/2, -1/12, 1/24, -19/720, 3/160, -863/60480, 275/24192, -33953/3628800
+polynomials degree 0..24: 200/200; conjugation 200/200; golden lifts 200/200; interval additivity 200/200
+polynomial checks: 2.210s
+native clock: 120/120 recurrence, 120/120 discrete primitive, 120/120 continuous area coefficients, 120/120 polygon check, 120/120 antipodal area, 120/120 continuous endpoint primitive
+clock seed, m, projected wx coefficient of pi/sqrt(3-p), pi/sqrt(3):
+  1: (0,-1), (-8,-2), (-1/2,-4)
+  3: (-2,1), (-4,-2), (-3/2,-2)
+  5: (2,-1), (-8,2), (3/2,-3)
+  19: (0,1), (-4,2), (1/2,-1)
+native clock checks: 6.732s
+shadow clock: 120/120 recurrence, 120/120 discrete primitive, 120/120 continuous area coefficients, 120/120 polygon check, 120/120 antipodal area, 120/120 continuous endpoint primitive
+clock seed, m, projected wx coefficient of pi/sqrt(3-p), pi/sqrt(3):
+  1: (-1,1), (-5,1), (-9/2,4)
+  3: (-1,-1), (-3,1), (-7/2,2)
+  5: (1,1), (-3,-1), (-3/2,3)
+  19: (1,-1), (-1,-1), (-1/2,1)
+shadow clock checks: 6.949s
+PASS: all equalities exact (Fraction golden pairs); timing only uses float.
