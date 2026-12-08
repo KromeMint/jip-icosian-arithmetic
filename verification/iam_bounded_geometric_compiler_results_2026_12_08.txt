@@ -1,0 +1,46 @@
+strict native setup meets 556 phi (0,1)
+constant, negative and zero seed constructions passed
+expr phi*phi-phi-1 value (0,0) dag (3, 3) strict meets 712 seconds 0.316
+expr (phi+1)/(phi-1) value (1,2) dag (3, 2) strict meets 664 seconds 0.299
+expr (phi-1)**-7 value (8,13) dag (6, 5) strict meets 1040 seconds 0.469
+expr (2*phi+3)*(7-phi)/(5+2*phi) value (115/31,7/31) dag (12, 7) strict meets 1572 seconds 0.677
+expr (phi+1)*(phi+1)+(phi+1)/(phi-1) value (3,5) dag (5, 3) strict meets 1136 seconds 0.492
+expr 0*phi value (0,0) dag (1, 1) strict meets 136 seconds 0.057
+expr phi*0 value (0,0) dag (1, 1) strict meets 136 seconds 0.058
+expr 0/phi value (0,0) dag (1, 1) strict meets 136 seconds 0.058
+expr -phi+phi value (0,0) dag (2, 2) strict meets 84 seconds 0.037
+expr (1/3-2/5)/(phi+1) value (-2/15,1/15) dag (9, 6) strict meets 1248 seconds 0.558
+expr (phi-2)**9 value (-4181,2584) dag (6, 6) strict meets 988 seconds 0.428
+expr ((phi+1)/(phi-1))**3 value (21,34) dag (5, 4) strict meets 960 seconds 0.403
+expr (7-4*phi)/(3+2*phi) value (43/11,-26/11) dag (10, 6) strict meets 996 seconds 0.407
+expr (123+phi)/(56-phi) value (6766/3079,179/3079) dag (16, 13) strict meets 1732 seconds 0.712
+expr ((5)+(3)*phi)*((-6)-(3)*phi)/(1+phi) value (-36,-3) dag (12, 7) strict meets 1164 seconds 0.488
+expr ((-7)+(1)*phi)*((-6)-(-8)*phi)/(1+phi) value (154,-104) dag (16, 8) strict meets 1888 seconds 0.763
+expr ((-6)+(1)*phi)*((7)-(1)*phi)/(1+phi) value (-98,55) dag (11, 7) strict meets 1560 seconds 0.634
+expr ((-2)+(-2)*phi)*((-4)-(-2)*phi)/(1+phi) value (8,-4) dag (10, 6) strict meets 1260 seconds 0.528
+expr ((0)+(8)*phi)*((1)-(1)*phi)/(1+phi) value (-16,8) dag (10, 7) strict meets 1564 seconds 0.641
+expr ((3)+(-3)*phi)*((-5)-(-4)*phi)/(1+phi) value (-69,42) dag (14, 7) strict meets 1612 seconds 0.681
+expr ((2)+(-4)*phi)*((-1)-(3)*phi)/(1+phi) value (10,0) dag (12, 7) strict meets 1636 seconds 0.695
+expr ((5)+(-2)*phi)*((-3)-(-6)*phi)/(1+phi) value (-78,51) dag (15, 8) strict meets 1876 seconds 0.793
+expr ((4)+(4)*phi)*((-1)-(-2)*phi)/(1+phi) value (-4,8) dag (11, 6) strict meets 1324 seconds 0.547
+expr ((-3)+(-3)*phi)*((7)-(5)*phi)/(1+phi) value (-21,15) dag (14, 7) strict meets 1960 seconds 0.833
+expr ((8)+(2)*phi)*((-7)-(-4)*phi)/(1+phi) value (-122,74) dag (15, 8) strict meets 1756 seconds 0.746
+expr ((5)+(-5)*phi)*((-2)-(-8)*phi)/(1+phi) value (-110,60) dag (14, 8) strict meets 1792 seconds 0.748
+compiled exact programs 26 zero division rejects 4/4
+carrier-transported frame programs 5/5 (each four rotated copies)
+width 8 dag (15, 13) strict meets 1808 scalar lifts 64 seconds 0.714 max coefficient bits 21
+width 16 dag (29, 27) strict meets 2792 scalar lifts 104 seconds 1.099 max coefficient bits 27
+width 32 dag (51, 49) strict meets 4256 scalar lifts 160 seconds 1.855 max coefficient bits 43
+width 64 dag (105, 103) strict meets 8000 scalar lifts 310 seconds 3.411 max coefficient bits 75
+width 128 dag (186, 184) strict meets 13292 scalar lifts 508 seconds 5.881 max coefficient bits 139
+same DAG prime residue projective backends 20 /20 passed
+strict native provenance replay 1220 crossings 521 unique points value (1,2)
+PASS elapsed seconds 35.824
+replay (G(a=Fraction(1, 1), b=Fraction(2, 1)), 521) first-witness layer schedule (layers,max width,new points) (31, 44, 401)
+wide 256 dag (390, 388) strict meets 27356 scalar lifts 1068 seconds 13.759 max coefficient bits 267
+wide 512 dag (757, 755) strict meets 52040 scalar lifts 2024 seconds 22.23 max coefficient bits 523
+Initial wide run: 1024-bit plan hit Python recursion limit before execution; fixed dependency traversal to iterative stack, rerun below.
+wide 1024 dag (1541, 1539) strict meets 105608 scalar lifts 4136 seconds 50.858 max coefficient bits 1035
+PASS extended width seconds 50.86
+replay (G(a=Fraction(1, 1), b=Fraction(2, 1)), 521) first-witness layer schedule (layers,max width,new points) (31, 44, 401)
+homogeneous replay (result, raw coordinate max bits, total points) (G(a=Fraction(1, 1), b=Fraction(2, 1)), 21, 521)
